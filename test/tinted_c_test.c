@@ -34,6 +34,8 @@ int main() {
     printf("Name: %s\n", base16_dracula.name);
     assert(base16_dracula.system == 16);
     assert(base24_dracula.system == 24);
+    assert(base16_tomorrow.variant == TINTED_VARIANT_LIGHT);
+    assert(base24_dracula.variant == TINTED_VARIANT_DARK);
 
     /* Iterate through every available scheme. */
     assert(TINTED_COUNT > 500);
