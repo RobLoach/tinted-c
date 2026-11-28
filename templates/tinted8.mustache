@@ -109,6 +109,7 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
         .bright = { .r = {{palette.brown.bright.rgb.r}}, .g = {{palette.brown.bright.rgb.g}}, .b = {{palette.brown.bright.rgb.b}} },
         .dim = { .r = {{palette.brown.dim.rgb.r}}, .g = {{palette.brown.dim.rgb.g}}, .b = {{palette.brown.dim.rgb.b}} }
     },
+{{! The ui variables use tinted-builder-rust 0.21.0's names, like ui.global.background.normal. Newer builders follow the Styling spec's names instead, like ui.global.normal.background.default, so rename them when upgrading. The C field names already follow the spec. }}
     .ui = {
         .accent = {
             .normal = { .r = {{ui.accent.normal.rgb.r}}, .g = {{ui.accent.normal.rgb.g}}, .b = {{ui.accent.normal.rgb.b}} }
