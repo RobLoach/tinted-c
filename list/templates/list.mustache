@@ -61,6 +61,20 @@ enum {
  */
 extern const tinted_scheme* const tinted_schemes[TINTED_COUNT];
 
+/**
+ * Finds a scheme in tinted_schemes by its system and slug.
+ *
+ * Base16 and Base24 schemes can share a slug, such as "dracula", so give the
+ * system too. Saving the system and slug keeps a chosen scheme even as
+ * schemes are added.
+ *
+ * @param system Either 16 or 24, or 0 for whichever comes first.
+ * @param slug The scheme's slug, such as "catppuccin-mocha".
+ *
+ * @return The scheme, or NULL when there's no match.
+ */
+const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug);
+
 #endif /* TINTED_C_H__ */
 
 #if (defined(TINTED_IMPLEMENTATION) || defined(BASE16_IMPLEMENTATION)) && !defined(TINTED_HEADER_ONLY)
@@ -80,6 +94,25 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
 {{/schemes}}
 #undef TINTED_SCHEMES_ARRAY_ENTRY
 };
+
+const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug) {
+    int i, j;
+    if (slug == 0) {
+        return 0;
+    }
+    for (i = 0; i < TINTED_COUNT; i++) {
+        const char* other = tinted_schemes[i]->slug;
+        if (system != 0 && tinted_schemes[i]->system != system) {
+            continue;
+        }
+        for (j = 0; other[j] != 0 && other[j] == slug[j]; j++) {
+        }
+        if (other[j] == slug[j]) {
+            return tinted_schemes[i];
+        }
+    }
+    return 0;
+}
 
 #endif /* TINTED_LIST_IMPLEMENTATION_ONCE */
 #endif /* TINTED_IMPLEMENTATION */

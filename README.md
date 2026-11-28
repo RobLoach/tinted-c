@@ -60,6 +60,16 @@ int main() {
 }
 ```
 
+To save a chosen scheme, keep its `system` and `slug`, and find it again with
+`tinted_find_scheme()`. Base16 and Base24 schemes can share a slug, so the
+system tells them apart; pass `0` for whichever comes first:
+
+``` c
+const tinted_scheme* scheme = tinted_find_scheme(16, "catppuccin-mocha");
+```
+
+`tinted8_find_scheme()` does the same for Tinted8 schemes.
+
 ### Using only specific schemes
 
 Scheme data is only compiled for the headers you actually include, so to keep

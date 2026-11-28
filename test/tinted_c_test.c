@@ -48,6 +48,15 @@ int main() {
     }
     printf("Schemes: %d\n", TINTED_COUNT);
 
+    /* Find schemes by their system and slug. */
+    assert(tinted_find_scheme(16, "dracula") == &base16_dracula);
+    assert(tinted_find_scheme(24, "dracula") == &base24_dracula);
+    assert(tinted_find_scheme(0, "dracula") != NULL);
+    assert(tinted_find_scheme(16, "drac") == NULL);
+    assert(tinted_find_scheme(16, "draculas") == NULL);
+    assert(tinted_find_scheme(16, "missing") == NULL);
+    assert(tinted_find_scheme(16, NULL) == NULL);
+
     /* Tinted8 */
     printf("Name: %s\n", tinted8_gruvbox_dark.name);
     assert(tinted8_gruvbox_dark.black.normal.r == 40); /* #282828 */
@@ -69,6 +78,11 @@ int main() {
         assert(tinted8_schemes[i]->variant == TINTED_VARIANT_DARK || tinted8_schemes[i]->variant == TINTED_VARIANT_LIGHT);
     }
     printf("Tinted8 Schemes: %d\n", TINTED8_COUNT);
+
+    /* Find Tinted8 schemes by their slug. */
+    assert(tinted8_find_scheme("gruvbox-dark") == &tinted8_gruvbox_dark);
+    assert(tinted8_find_scheme("gruvbox") == NULL);
+    assert(tinted8_find_scheme(NULL) == NULL);
 
     return 0;
 }
