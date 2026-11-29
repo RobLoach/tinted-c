@@ -97,7 +97,7 @@ const tinted8_scheme tinted8_nord = {
     .orange = {
         .normal = { .r = 208, .g = 135, .b = 112 },
         .bright = { .r = 223, .g = 174, .b = 158 },
-        .dim = { .r = 223, .g = 174, .b = 158 }
+        .dim = { .r = 197, .g = 94, .b = 61 }
     },
     .gray = {
         .normal = { .r = 97, .g = 110, .b = 136 },
@@ -218,8 +218,3 @@ const tinted8_scheme tinted8_nord = {
 
 #endif  /* TINTED8_nord_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED8_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted8.h re-includes this header to build tinted8_schemes[]. */
-&tinted8_nord,
-#endif  /* TINTED8_SCHEMES_ARRAY_ENTRY */

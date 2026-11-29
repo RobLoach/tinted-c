@@ -4,7 +4,7 @@
 
 ### Dependencies
 
-- `>=0.21.0` [tinted-builder-rust]
+- [tinted-builder-rust] newer than 0.21.0, for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
 
 ### Usage for template editing
 
@@ -25,8 +25,6 @@
     ```sh
     tinted-builder-rust build ./list8
     ```
-
-The headers are built with tinted-builder-rust 0.21.0. Its Tinted8 `ui` variable names predate the current Styling spec, so check `templates/tinted8.mustache` when upgrading.
 
 If you have more questions about [tinted-builder-rust], have a look at
 the information on the GitHub page.

@@ -53,30 +53,30 @@ const tinted_scheme base16_github = {
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 246, .g = 248, .b = 250 },
-        { .r = 175, .g = 184, .b = 193 },
-        { .r = 140, .g = 149, .b = 159 },
-        { .r = 110, .g = 119, .b = 129 },
-        { .r = 66, .g = 74, .b = 83 },
-        { .r = 50, .g = 56, .b = 63 },
+        { .r = 209, .g = 217, .b = 224 },
+        { .r = 129, .g = 139, .b = 152 },
+        { .r = 89, .g = 99, .b = 110 },
+        { .r = 69, .g = 76, .b = 84 },
+        { .r = 37, .g = 41, .b = 46 },
         { .r = 31, .g = 35, .b = 40 },
-        { .r = 149, .g = 56, .b = 0 },
-        { .r = 5, .g = 80, .b = 174 },
-        { .r = 191, .g = 135, .b = 0 },
-        { .r = 10, .g = 48, .b = 105 },
-        { .r = 17, .g = 99, .b = 41 },
-        { .r = 130, .g = 80, .b = 223 },
         { .r = 207, .g = 34, .b = 46 },
-        { .r = 130, .g = 7, .b = 30 },
+        { .r = 149, .g = 56, .b = 0 },
+        { .r = 154, .g = 103, .b = 0 },
+        { .r = 17, .g = 99, .b = 41 },
+        { .r = 27, .g = 124, .b = 131 },
+        { .r = 9, .g = 105, .b = 218 },
+        { .r = 130, .g = 80, .b = 223 },
+        { .r = 164, .g = 14, .b = 38 },
 
         /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
         { .r = 255, .g = 255, .b = 255 },
         { .r = 255, .g = 255, .b = 255 },
-        { .r = 149, .g = 56, .b = 0 },
-        { .r = 191, .g = 135, .b = 0 },
-        { .r = 10, .g = 48, .b = 105 },
+        { .r = 207, .g = 34, .b = 46 },
+        { .r = 154, .g = 103, .b = 0 },
         { .r = 17, .g = 99, .b = 41 },
-        { .r = 130, .g = 80, .b = 223 },
-        { .r = 207, .g = 34, .b = 46 }
+        { .r = 27, .g = 124, .b = 131 },
+        { .r = 9, .g = 105, .b = 218 },
+        { .r = 130, .g = 80, .b = 223 }
     },
     .system = 16,
     .variant = TINTED_VARIANT_LIGHT
@@ -84,8 +84,3 @@ const tinted_scheme base16_github = {
 
 #endif  /* BASE16_github_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base16_github,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

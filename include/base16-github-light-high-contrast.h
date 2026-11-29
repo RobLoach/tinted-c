@@ -52,31 +52,31 @@ const tinted_scheme base16_github_light_high_contrast = {
     .slug = "github-light-high-contrast",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
-        { .r = 231, .g = 236, .b = 240 },
-        { .r = 172, .g = 182, .b = 192 },
-        { .r = 136, .g = 146, .b = 157 },
-        { .r = 102, .g = 112, .b = 123 },
-        { .r = 52, .g = 59, .b = 67 },
-        { .r = 32, .g = 37, .b = 44 },
-        { .r = 14, .g = 17, .b = 22 },
-        { .r = 112, .g = 44, .b = 0 },
-        { .r = 2, .g = 59, .b = 149 },
-        { .r = 149, .g = 100, .b = 0 },
-        { .r = 3, .g = 37, .b = 99 },
-        { .r = 2, .g = 76, .b = 26 },
-        { .r = 98, .g = 44, .b = 188 },
+        { .r = 246, .g = 248, .b = 250 },
+        { .r = 209, .g = 217, .b = 224 },
+        { .r = 129, .g = 139, .b = 152 },
+        { .r = 89, .g = 99, .b = 110 },
+        { .r = 69, .g = 76, .b = 84 },
+        { .r = 37, .g = 41, .b = 46 },
+        { .r = 1, .g = 4, .b = 9 },
         { .r = 160, .g = 17, .b = 31 },
-        { .r = 110, .g = 1, .b = 26 },
+        { .r = 112, .g = 44, .b = 0 },
+        { .r = 96, .g = 55, .b = 0 },
+        { .r = 2, .g = 76, .b = 26 },
+        { .r = 27, .g = 124, .b = 131 },
+        { .r = 3, .g = 73, .b = 180 },
+        { .r = 98, .g = 44, .b = 188 },
+        { .r = 134, .g = 6, .b = 29 },
 
         /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
         { .r = 255, .g = 255, .b = 255 },
         { .r = 255, .g = 255, .b = 255 },
-        { .r = 112, .g = 44, .b = 0 },
-        { .r = 149, .g = 100, .b = 0 },
-        { .r = 3, .g = 37, .b = 99 },
+        { .r = 160, .g = 17, .b = 31 },
+        { .r = 96, .g = 55, .b = 0 },
         { .r = 2, .g = 76, .b = 26 },
-        { .r = 98, .g = 44, .b = 188 },
-        { .r = 160, .g = 17, .b = 31 }
+        { .r = 27, .g = 124, .b = 131 },
+        { .r = 3, .g = 73, .b = 180 },
+        { .r = 98, .g = 44, .b = 188 }
     },
     .system = 16,
     .variant = TINTED_VARIANT_LIGHT
@@ -84,8 +84,3 @@ const tinted_scheme base16_github_light_high_contrast = {
 
 #endif  /* BASE16_github_light_high_contrast_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base16_github_light_high_contrast,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

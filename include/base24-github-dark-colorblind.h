@@ -52,31 +52,31 @@ const tinted_scheme base24_github_dark_colorblind = {
     .slug = "github-dark-colorblind",
     .base = {
         { .r = 13, .g = 17, .b = 23 },
-        { .r = 22, .g = 27, .b = 34 },
-        { .r = 72, .g = 79, .b = 88 },
-        { .r = 110, .g = 118, .b = 129 },
-        { .r = 139, .g = 148, .b = 158 },
-        { .r = 201, .g = 209, .b = 217 },
+        { .r = 21, .g = 27, .b = 35 },
+        { .r = 47, .g = 55, .b = 66 },
+        { .r = 101, .g = 108, .b = 118 },
+        { .r = 145, .g = 152, .b = 161 },
+        { .r = 209, .g = 215, .b = 224 },
         { .r = 240, .g = 246, .b = 252 },
         { .r = 255, .g = 255, .b = 255 },
-        { .r = 253, .g = 172, .b = 84 },
-        { .r = 121, .g = 192, .b = 255 },
-        { .r = 187, .g = 128, .b = 9 },
-        { .r = 165, .g = 214, .b = 255 },
-        { .r = 165, .g = 214, .b = 255 },
-        { .r = 210, .g = 168, .b = 255 },
-        { .r = 236, .g = 142, .b = 44 },
-        { .r = 253, .g = 172, .b = 84 },
+        { .r = 240, .g = 136, .b = 62 },
+        { .r = 255, .g = 166, .b = 87 },
+        { .r = 210, .g = 153, .b = 34 },
+        { .r = 88, .g = 166, .b = 255 },
+        { .r = 57, .g = 197, .b = 207 },
+        { .r = 88, .g = 166, .b = 255 },
+        { .r = 190, .g = 143, .b = 255 },
+        { .r = 255, .g = 166, .b = 87 },
 
         /* Base24 */
         { .r = 1, .g = 4, .b = 9 },
         { .r = 0, .g = 0, .b = 0 },
-        { .r = 236, .g = 142, .b = 44 },
-        { .r = 210, .g = 153, .b = 34 },
-        { .r = 88, .g = 166, .b = 255 },
-        { .r = 51, .g = 179, .b = 174 },
-        { .r = 88, .g = 166, .b = 255 },
-        { .r = 188, .g = 140, .b = 255 }
+        { .r = 255, .g = 166, .b = 87 },
+        { .r = 227, .g = 179, .b = 65 },
+        { .r = 121, .g = 192, .b = 255 },
+        { .r = 86, .g = 212, .b = 221 },
+        { .r = 121, .g = 192, .b = 255 },
+        { .r = 210, .g = 168, .b = 255 }
     },
     .system = 24,
     .variant = TINTED_VARIANT_DARK
@@ -84,8 +84,3 @@ const tinted_scheme base24_github_dark_colorblind = {
 
 #endif  /* BASE24_github_dark_colorblind_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base24_github_dark_colorblind,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

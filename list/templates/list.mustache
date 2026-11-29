@@ -81,18 +81,10 @@ const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug);
 #ifndef TINTED_LIST_IMPLEMENTATION_ONCE
 #define TINTED_LIST_IMPLEMENTATION_ONCE
 
-/*
- * Each scheme header ends with a section guarded by TINTED_SCHEMES_ARRAY_ENTRY
- * that expands to "&<system>_<slug>," and nothing else. Re-including the
- * headers here therefore fills the array; every other part of the headers is
- * skipped by their include guards.
- */
 const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
-#define TINTED_SCHEMES_ARRAY_ENTRY
 {{#schemes}}
-#include "{{system}}-{{slug}}.h"
+    &{{system}}_{{slug-underscored}},
 {{/schemes}}
-#undef TINTED_SCHEMES_ARRAY_ENTRY
 };
 
 const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug) {

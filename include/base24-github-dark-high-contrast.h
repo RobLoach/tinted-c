@@ -51,32 +51,32 @@ const tinted_scheme base24_github_dark_high_contrast = {
     .name = "Github Dark High Contrast",
     .slug = "github-dark-high-contrast",
     .base = {
-        { .r = 10, .g = 12, .b = 16 },
-        { .r = 39, .g = 43, .b = 51 },
-        { .r = 122, .g = 130, .b = 142 },
-        { .r = 158, .g = 167, .b = 179 },
-        { .r = 189, .g = 196, .b = 204 },
-        { .r = 240, .g = 243, .b = 246 },
+        { .r = 13, .g = 17, .b = 23 },
+        { .r = 21, .g = 27, .b = 35 },
+        { .r = 47, .g = 55, .b = 66 },
+        { .r = 101, .g = 108, .b = 118 },
+        { .r = 145, .g = 152, .b = 161 },
+        { .r = 209, .g = 215, .b = 224 },
+        { .r = 240, .g = 246, .b = 252 },
         { .r = 255, .g = 255, .b = 255 },
-        { .r = 255, .g = 255, .b = 255 },
-        { .r = 255, .g = 183, .b = 87 },
-        { .r = 145, .g = 203, .b = 255 },
-        { .r = 224, .g = 155, .b = 19 },
-        { .r = 173, .g = 220, .b = 255 },
-        { .r = 114, .g = 240, .b = 136 },
-        { .r = 219, .g = 183, .b = 255 },
         { .r = 255, .g = 148, .b = 146 },
+        { .r = 255, .g = 183, .b = 87 },
+        { .r = 240, .g = 183, .b = 47 },
+        { .r = 40, .g = 215, .b = 81 },
+        { .r = 57, .g = 197, .b = 207 },
+        { .r = 113, .g = 183, .b = 255 },
+        { .r = 203, .g = 158, .b = 255 },
         { .r = 255, .g = 177, .b = 175 },
 
         /* Base24 */
         { .r = 1, .g = 4, .b = 9 },
         { .r = 0, .g = 0, .b = 0 },
-        { .r = 255, .g = 148, .b = 146 },
-        { .r = 240, .g = 183, .b = 47 },
-        { .r = 38, .g = 205, .b = 77 },
-        { .r = 51, .g = 179, .b = 174 },
-        { .r = 113, .g = 183, .b = 255 },
-        { .r = 203, .g = 158, .b = 255 }
+        { .r = 255, .g = 177, .b = 175 },
+        { .r = 247, .g = 200, .b = 67 },
+        { .r = 74, .g = 225, .b = 104 },
+        { .r = 86, .g = 212, .b = 221 },
+        { .r = 145, .g = 203, .b = 255 },
+        { .r = 219, .g = 183, .b = 255 }
     },
     .system = 24,
     .variant = TINTED_VARIANT_DARK
@@ -84,8 +84,3 @@ const tinted_scheme base24_github_dark_high_contrast = {
 
 #endif  /* BASE24_github_dark_high_contrast_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base24_github_dark_high_contrast,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

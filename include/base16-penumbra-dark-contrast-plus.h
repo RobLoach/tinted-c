@@ -1,7 +1,7 @@
 /**
- * Base16 Penumbra Dark Contrast Plus A mathematically balanced colour scheme constructed in a perceptually uniform colour space, by Neal McKee. https://github.com/nealmckee/penumbra
+ * Base16 Penumbra Dark Contrast Plus Perceptually uniform colour scheme modelled after natural sunlight and shade (Revised CAM16-UCS + H-K). https://github.com/nealmckee/penumbra
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Penumbra Dark Contrast Plus scheme.
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  */
 extern const tinted_scheme base16_penumbra_dark_contrast_plus;
 
@@ -51,32 +51,32 @@ const tinted_scheme base16_penumbra_dark_contrast_plus = {
     .name = "Penumbra Dark Contrast Plus",
     .slug = "penumbra-dark-contrast-plus",
     .base = {
-        { .r = 24, .g = 27, .b = 31 },
-        { .r = 36, .g = 39, .b = 43 },
-        { .r = 62, .g = 64, .b = 68 },
-        { .r = 99, .g = 99, .b = 99 },
-        { .r = 158, .g = 158, .b = 158 },
-        { .r = 206, .g = 206, .b = 206 },
-        { .r = 255, .g = 247, .b = 237 },
-        { .r = 255, .g = 253, .b = 251 },
-        { .r = 223, .g = 127, .b = 120 },
-        { .r = 206, .g = 144, .b = 66 },
-        { .r = 156, .g = 167, .b = 72 },
-        { .r = 80, .g = 181, .b = 132 },
-        { .r = 0, .g = 179, .b = 194 },
-        { .r = 97, .g = 163, .b = 230 },
-        { .r = 164, .g = 143, .b = 225 },
-        { .r = 208, .g = 128, .b = 182 },
+        { .r = 29, .g = 32, .b = 36 },
+        { .r = 41, .g = 43, .b = 48 },
+        { .r = 64, .g = 66, .b = 70 },
+        { .r = 91, .g = 93, .b = 98 },
+        { .r = 127, .g = 127, .b = 129 },
+        { .r = 153, .g = 153, .b = 153 },
+        { .r = 186, .g = 184, .b = 180 },
+        { .r = 239, .g = 232, .b = 221 },
+        { .r = 205, .g = 107, .b = 118 },
+        { .r = 197, .g = 129, .b = 69 },
+        { .r = 163, .g = 151, .b = 32 },
+        { .r = 88, .g = 160, .b = 97 },
+        { .r = 0, .g = 152, .b = 148 },
+        { .r = 0, .g = 143, .b = 198 },
+        { .r = 125, .g = 130, .b = 192 },
+        { .r = 172, .g = 114, .b = 178 },
 
         /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
-        { .r = 24, .g = 27, .b = 31 },
-        { .r = 24, .g = 27, .b = 31 },
-        { .r = 223, .g = 127, .b = 120 },
-        { .r = 156, .g = 167, .b = 72 },
-        { .r = 80, .g = 181, .b = 132 },
-        { .r = 0, .g = 179, .b = 194 },
-        { .r = 97, .g = 163, .b = 230 },
-        { .r = 164, .g = 143, .b = 225 }
+        { .r = 29, .g = 32, .b = 36 },
+        { .r = 29, .g = 32, .b = 36 },
+        { .r = 205, .g = 107, .b = 118 },
+        { .r = 163, .g = 151, .b = 32 },
+        { .r = 88, .g = 160, .b = 97 },
+        { .r = 0, .g = 152, .b = 148 },
+        { .r = 0, .g = 143, .b = 198 },
+        { .r = 125, .g = 130, .b = 192 }
     },
     .system = 16,
     .variant = TINTED_VARIANT_DARK
@@ -84,8 +84,3 @@ const tinted_scheme base16_penumbra_dark_contrast_plus = {
 
 #endif  /* BASE16_penumbra_dark_contrast_plus_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base16_penumbra_dark_contrast_plus,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

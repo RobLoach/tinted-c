@@ -1,7 +1,7 @@
 /**
- * Base16 Penumbra Light A mathematically balanced colour scheme constructed in a perceptually uniform colour space, by Neal McKee. https://github.com/nealmckee/penumbra
+ * Base16 Penumbra Light Perceptually uniform colour scheme modelled after natural sunlight and shade (Revised CAM16-UCS + H-K). https://github.com/nealmckee/penumbra
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Penumbra Light scheme.
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  */
 extern const tinted_scheme base16_penumbra_light;
 
@@ -51,32 +51,32 @@ const tinted_scheme base16_penumbra_light = {
     .name = "Penumbra Light",
     .slug = "penumbra-light",
     .base = {
-        { .r = 255, .g = 253, .b = 251 },
-        { .r = 255, .g = 247, .b = 237 },
-        { .r = 242, .g = 230, .b = 212 },
-        { .r = 190, .g = 190, .b = 190 },
-        { .r = 143, .g = 143, .b = 143 },
-        { .r = 99, .g = 99, .b = 99 },
-        { .r = 48, .g = 51, .b = 56 },
-        { .r = 36, .g = 39, .b = 43 },
-        { .r = 202, .g = 115, .b = 108 },
-        { .r = 186, .g = 130, .b = 58 },
-        { .r = 141, .g = 151, .b = 65 },
-        { .r = 71, .g = 164, .b = 119 },
-        { .r = 0, .g = 162, .b = 175 },
-        { .r = 87, .g = 148, .b = 208 },
-        { .r = 148, .g = 129, .b = 204 },
-        { .r = 188, .g = 115, .b = 164 },
+        { .r = 239, .g = 232, .b = 221 },
+        { .r = 223, .g = 217, .b = 208 },
+        { .r = 209, .g = 204, .b = 197 },
+        { .r = 180, .g = 177, .b = 173 },
+        { .r = 161, .g = 159, .b = 157 },
+        { .r = 139, .g = 139, .b = 139 },
+        { .r = 94, .g = 96, .b = 99 },
+        { .r = 44, .g = 46, .b = 49 },
+        { .r = 187, .g = 98, .b = 107 },
+        { .r = 180, .g = 118, .b = 62 },
+        { .r = 149, .g = 138, .b = 28 },
+        { .r = 80, .g = 146, .b = 89 },
+        { .r = 0, .g = 138, .b = 135 },
+        { .r = 0, .g = 130, .b = 181 },
+        { .r = 113, .g = 119, .b = 176 },
+        { .r = 157, .g = 104, .b = 162 },
 
         /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
-        { .r = 255, .g = 253, .b = 251 },
-        { .r = 255, .g = 253, .b = 251 },
-        { .r = 202, .g = 115, .b = 108 },
-        { .r = 141, .g = 151, .b = 65 },
-        { .r = 71, .g = 164, .b = 119 },
-        { .r = 0, .g = 162, .b = 175 },
-        { .r = 87, .g = 148, .b = 208 },
-        { .r = 148, .g = 129, .b = 204 }
+        { .r = 239, .g = 232, .b = 221 },
+        { .r = 239, .g = 232, .b = 221 },
+        { .r = 187, .g = 98, .b = 107 },
+        { .r = 149, .g = 138, .b = 28 },
+        { .r = 80, .g = 146, .b = 89 },
+        { .r = 0, .g = 138, .b = 135 },
+        { .r = 0, .g = 130, .b = 181 },
+        { .r = 113, .g = 119, .b = 176 }
     },
     .system = 16,
     .variant = TINTED_VARIANT_LIGHT
@@ -84,8 +84,3 @@ const tinted_scheme base16_penumbra_light = {
 
 #endif  /* BASE16_penumbra_light_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted.h re-includes this header to build tinted_schemes[]. */
-&base16_penumbra_light,
-#endif  /* TINTED_SCHEMES_ARRAY_ENTRY */

@@ -1,0 +1,86 @@
+/**
+ * Base24 Praha 
+ *
+ * @author xscriptor (https://github.com/xscriptor)
+ *
+ * Template by Rob Loach (https://robloach.net)
+ * tinted-c: https://github.com/RobLoach/tinted-c
+ *
+ * License: MIT
+ *
+ * Copyright (c) 2024 Rob Loach (https://robloach.net)
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+#include "tinted_types.h"
+
+#ifndef BASE24_praha_H__
+#define BASE24_praha_H__
+
+/**
+ * The Base24 Praha scheme.
+ *
+ * @author xscriptor (https://github.com/xscriptor)
+ */
+extern const tinted_scheme base24_praha;
+
+#endif  /* BASE24_praha_H__ */
+
+#if (defined(TINTED_IMPLEMENTATION) || defined(BASE16_IMPLEMENTATION)) && !defined(TINTED_HEADER_ONLY)
+#ifndef BASE24_praha_IMPLEMENTATION_ONCE
+#define BASE24_praha_IMPLEMENTATION_ONCE
+
+const tinted_scheme base24_praha = {
+    .name = "Praha",
+    .slug = "praha",
+    .base = {
+        { .r = 26, .g = 26, .b = 26 },
+        { .r = 42, .g = 42, .b = 42 },
+        { .r = 53, .g = 53, .b = 53 },
+        { .r = 98, .g = 114, .b = 164 },
+        { .r = 152, .g = 152, .b = 152 },
+        { .r = 255, .g = 255, .b = 255 },
+        { .r = 255, .g = 255, .b = 255 },
+        { .r = 255, .g = 255, .b = 255 },
+        { .r = 255, .g = 85, .b = 85 },
+        { .r = 255, .g = 156, .b = 124 },
+        { .r = 255, .g = 228, .b = 163 },
+        { .r = 184, .g = 230, .b = 160 },
+        { .r = 139, .g = 233, .b = 253 },
+        { .r = 189, .g = 147, .b = 249 },
+        { .r = 255, .g = 154, .b = 162 },
+        { .r = 175, .g = 110, .b = 90 },
+
+        /* Base24 */
+        { .r = 24, .g = 24, .b = 24 },
+        { .r = 22, .g = 22, .b = 22 },
+        { .r = 255, .g = 110, .b = 110 },
+        { .r = 255, .g = 228, .b = 163 },
+        { .r = 184, .g = 230, .b = 160 },
+        { .r = 164, .g = 255, .b = 255 },
+        { .r = 214, .g = 172, .b = 255 },
+        { .r = 255, .g = 154, .b = 162 }
+    },
+    .system = 24,
+    .variant = TINTED_VARIANT_DARK
+};
+
+#endif  /* BASE24_praha_IMPLEMENTATION_ONCE */
+#endif  /* TINTED_IMPLEMENTATION */
