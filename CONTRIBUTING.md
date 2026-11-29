@@ -4,7 +4,10 @@
 
 ### Dependencies
 
-- `>=0.22.0` [tinted-builder-rust], for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+- [tinted-builder-rust]'s `main` branch (`4f18805`) until 0.22.0 is released, for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+    ```sh
+    cargo install --locked --git https://github.com/tinted-theming/tinted-builder-rust tinted-builder-rust
+    ```
 
 ### Scheme data
 
