@@ -27,7 +27,9 @@ int main() {
 
 Every scheme provides a `tinted_scheme` structure, made up of `tinted_color`
 entries, along with its `name`, a stable `slug` like `"catppuccin-mocha"`, and
-its `variant`, either `TINTED_VARIANT_DARK` or `TINTED_VARIANT_LIGHT`. Define `TINTED_IMPLEMENTATION` in one compilation unit before
+its `variant`, either `TINTED_VARIANT_DARK` or `TINTED_VARIANT_LIGHT`. Index
+`base` with the `tinted_base` names, from `TINTED_BASE00` to `TINTED_BASE17`,
+such as `scheme->base[TINTED_BASE0D]`. Define `TINTED_IMPLEMENTATION` in one compilation unit before
 including the headers to compile the scheme data, or define
 `TINTED_HEADER_ONLY` to only have the declarations available.
 

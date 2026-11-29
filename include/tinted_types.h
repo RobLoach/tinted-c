@@ -55,6 +55,44 @@ typedef enum tinted_variant {
 
 #endif /* TINTED_C_VARIANT_H__ */
 
+#ifndef TINTED_C_BASE_H__
+#define TINTED_C_BASE_H__
+
+/**
+ * Indexes into a tinted_scheme's base colors, named after the Base16 and
+ * Base24 slots, so scheme->base[TINTED_BASE0D] reads as base0D.
+ *
+ * Base16 schemes fill base00 to base0F; Base24 schemes add base10 to base17.
+ */
+typedef enum tinted_base {
+    TINTED_BASE00 = 0, /** Default background. */
+    TINTED_BASE01 = 1, /** Lighter background, for status bars and line numbers. */
+    TINTED_BASE02 = 2, /** Selection background. */
+    TINTED_BASE03 = 3, /** Comments, invisibles and line highlighting. */
+    TINTED_BASE04 = 4, /** Dark foreground, for status bars. */
+    TINTED_BASE05 = 5, /** Default foreground, caret, delimiters and operators. */
+    TINTED_BASE06 = 6, /** Light foreground. */
+    TINTED_BASE07 = 7, /** Lightest foreground. */
+    TINTED_BASE08 = 8, /** Red: variables, XML tags and deleted diffs. */
+    TINTED_BASE09 = 9, /** Orange: integers, booleans and constants. */
+    TINTED_BASE0A = 10, /** Yellow: classes and search text background. */
+    TINTED_BASE0B = 11, /** Green: strings and inserted diffs. */
+    TINTED_BASE0C = 12, /** Cyan: support, regular expressions and escape characters. */
+    TINTED_BASE0D = 13, /** Blue: functions, methods and headings. */
+    TINTED_BASE0E = 14, /** Magenta: keywords, storage and changed diffs. */
+    TINTED_BASE0F = 15, /** Brown: deprecated, and embedded language tags. */
+    TINTED_BASE10 = 16, /** Base24: darker background. */
+    TINTED_BASE11 = 17, /** Base24: darkest background. */
+    TINTED_BASE12 = 18, /** Base24: bright red. */
+    TINTED_BASE13 = 19, /** Base24: bright yellow. */
+    TINTED_BASE14 = 20, /** Base24: bright green. */
+    TINTED_BASE15 = 21, /** Base24: bright cyan. */
+    TINTED_BASE16 = 22, /** Base24: bright blue. */
+    TINTED_BASE17 = 23 /** Base24: bright magenta. */
+} tinted_base;
+
+#endif /* TINTED_C_BASE_H__ */
+
 #ifndef TINTED_C_SCHEME_H__
 #define TINTED_C_SCHEME_H__
 
