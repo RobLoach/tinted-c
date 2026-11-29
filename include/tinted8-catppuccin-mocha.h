@@ -97,7 +97,7 @@ const tinted8_scheme tinted8_catppuccin_mocha = {
     .orange = {
         .normal = { .r = 250, .g = 179, .b = 135 },
         .bright = { .r = 252, .g = 216, .b = 194 },
-        .dim = { .r = 252, .g = 216, .b = 194 }
+        .dim = { .r = 255, .g = 140, .b = 69 }
     },
     .gray = {
         .normal = { .r = 108, .g = 112, .b = 134 },
@@ -218,8 +218,3 @@ const tinted8_scheme tinted8_catppuccin_mocha = {
 
 #endif  /* TINTED8_catppuccin_mocha_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED8_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted8.h re-includes this header to build tinted8_schemes[]. */
-&tinted8_catppuccin_mocha,
-#endif  /* TINTED8_SCHEMES_ARRAY_ENTRY */

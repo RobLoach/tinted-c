@@ -75,18 +75,10 @@ const tinted8_scheme* tinted8_find_scheme(const char* slug);
 #ifndef TINTED8_LIST_IMPLEMENTATION_ONCE
 #define TINTED8_LIST_IMPLEMENTATION_ONCE
 
-/*
- * Each scheme header ends with a section guarded by TINTED8_SCHEMES_ARRAY_ENTRY
- * that expands to "&tinted8_<slug>," and nothing else. Re-including the
- * headers here therefore fills the array; every other part of the headers is
- * skipped by their include guards.
- */
 const tinted8_scheme* const tinted8_schemes[TINTED8_COUNT] = {
-#define TINTED8_SCHEMES_ARRAY_ENTRY
 {{#schemes}}
-#include "{{scheme.system}}-{{scheme.slug}}.h"
+    &tinted8_{{scheme.slug-underscored}},
 {{/schemes}}
-#undef TINTED8_SCHEMES_ARRAY_ENTRY
 };
 
 const tinted8_scheme* tinted8_find_scheme(const char* slug) {

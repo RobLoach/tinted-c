@@ -97,7 +97,7 @@ const tinted8_scheme tinted8_catppuccin_latte = {
     .orange = {
         .normal = { .r = 254, .g = 100, .b = 11 },
         .bright = { .r = 254, .g = 139, .b = 72 },
-        .dim = { .r = 254, .g = 139, .b = 72 }
+        .dim = { .r = 204, .g = 75, .b = 0 }
     },
     .gray = {
         .normal = { .r = 156, .g = 160, .b = 176 },
@@ -114,7 +114,7 @@ const tinted8_scheme tinted8_catppuccin_latte = {
             .normal = { .r = 23, .g = 146, .b = 153 }
         },
         .border = {
-            .normal = { .r = 121, .g = 127, .b = 150 }
+            .normal = { .r = 190, .g = 193, .b = 203 }
         },
         .chrome = {
             .dark = {
@@ -143,11 +143,11 @@ const tinted8_scheme tinted8_catppuccin_latte = {
         .deprecated = { .r = 74, .g = 41, .b = 25 },
         .global = {
             .dark = {
-                .background = { .r = 182, .g = 191, .b = 209 },
+                .background = { .r = 255, .g = 255, .b = 255 },
                 .foreground = { .r = 108, .g = 111, .b = 133 }
             },
             .light = {
-                .background = { .r = 255, .g = 255, .b = 255 },
+                .background = { .r = 182, .g = 191, .b = 209 },
                 .foreground = { .r = 50, .g = 52, .b = 70 }
             },
             .normal = {
@@ -165,7 +165,7 @@ const tinted8_scheme tinted8_catppuccin_latte = {
                 .foreground = { .r = 76, .g = 79, .b = 105 }
             },
             .line = {
-                .background = { .r = 182, .g = 191, .b = 209 },
+                .background = { .r = 190, .g = 193, .b = 203 },
                 .foreground = { .r = 108, .g = 111, .b = 133 }
             },
             .search = {
@@ -173,7 +173,7 @@ const tinted8_scheme tinted8_catppuccin_latte = {
                 .foreground = { .r = 223, .g = 142, .b = 29 }
             },
             .text = {
-                .background = { .r = 182, .g = 191, .b = 209 },
+                .background = { .r = 190, .g = 193, .b = 203 },
                 .foreground = { .r = 76, .g = 79, .b = 105 },
                 .active = {
                     .background = { .r = 156, .g = 160, .b = 176 },
@@ -218,8 +218,3 @@ const tinted8_scheme tinted8_catppuccin_latte = {
 
 #endif  /* TINTED8_catppuccin_latte_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED8_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted8.h re-includes this header to build tinted8_schemes[]. */
-&tinted8_catppuccin_latte,
-#endif  /* TINTED8_SCHEMES_ARRAY_ENTRY */

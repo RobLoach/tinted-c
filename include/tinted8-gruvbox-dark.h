@@ -97,12 +97,12 @@ const tinted8_scheme tinted8_gruvbox_dark = {
     .orange = {
         .normal = { .r = 214, .g = 93, .b = 14 },
         .bright = { .r = 254, .g = 128, .b = 25 },
-        .dim = { .r = 254, .g = 128, .b = 25 }
+        .dim = { .r = 162, .g = 67, .b = 5 }
     },
     .gray = {
         .normal = { .r = 146, .g = 131, .b = 116 },
-        .bright = { .r = 173, .g = 162, .b = 150 },
-        .dim = { .r = 113, .g = 100, .b = 87 }
+        .bright = { .r = 168, .g = 153, .b = 132 },
+        .dim = { .r = 146, .g = 131, .b = 116 }
     },
     .brown = {
         .normal = { .r = 70, .g = 43, .b = 25 },
@@ -114,7 +114,7 @@ const tinted8_scheme tinted8_gruvbox_dark = {
             .normal = { .r = 104, .g = 157, .b = 106 }
         },
         .border = {
-            .normal = { .r = 113, .g = 100, .b = 87 }
+            .normal = { .r = 146, .g = 131, .b = 116 }
         },
         .chrome = {
             .dark = {
@@ -122,7 +122,7 @@ const tinted8_scheme tinted8_gruvbox_dark = {
                 .foreground = { .r = 227, .g = 198, .b = 125 }
             },
             .light = {
-                .background = { .r = 113, .g = 100, .b = 87 },
+                .background = { .r = 146, .g = 131, .b = 116 },
                 .foreground = { .r = 251, .g = 241, .b = 199 }
             },
             .normal = {
@@ -132,8 +132,8 @@ const tinted8_scheme tinted8_gruvbox_dark = {
         },
         .cursor = {
             .muted = {
-                .background = { .r = 173, .g = 162, .b = 150 },
-                .foreground = { .r = 113, .g = 100, .b = 87 }
+                .background = { .r = 168, .g = 153, .b = 132 },
+                .foreground = { .r = 146, .g = 131, .b = 116 }
             },
             .normal = {
                 .background = { .r = 235, .g = 219, .b = 178 },
@@ -165,7 +165,7 @@ const tinted8_scheme tinted8_gruvbox_dark = {
                 .foreground = { .r = 235, .g = 219, .b = 178 }
             },
             .line = {
-                .background = { .r = 113, .g = 100, .b = 87 },
+                .background = { .r = 146, .g = 131, .b = 116 },
                 .foreground = { .r = 227, .g = 198, .b = 125 }
             },
             .search = {
@@ -173,7 +173,7 @@ const tinted8_scheme tinted8_gruvbox_dark = {
                 .foreground = { .r = 215, .g = 153, .b = 33 }
             },
             .text = {
-                .background = { .r = 113, .g = 100, .b = 87 },
+                .background = { .r = 146, .g = 131, .b = 116 },
                 .foreground = { .r = 235, .g = 219, .b = 178 },
                 .active = {
                     .background = { .r = 146, .g = 131, .b = 116 },
@@ -184,7 +184,7 @@ const tinted8_scheme tinted8_gruvbox_dark = {
         .indent_guide = {
             .background = { .r = 60, .g = 56, .b = 54 },
             .active = {
-                .background = { .r = 113, .g = 100, .b = 87 }
+                .background = { .r = 146, .g = 131, .b = 116 }
             }
         },
         .link = {
@@ -218,8 +218,3 @@ const tinted8_scheme tinted8_gruvbox_dark = {
 
 #endif  /* TINTED8_gruvbox_dark_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED8_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted8.h re-includes this header to build tinted8_schemes[]. */
-&tinted8_gruvbox_dark,
-#endif  /* TINTED8_SCHEMES_ARRAY_ENTRY */

@@ -109,7 +109,6 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
         .bright = { .r = {{palette.brown.bright.rgb.r}}, .g = {{palette.brown.bright.rgb.g}}, .b = {{palette.brown.bright.rgb.b}} },
         .dim = { .r = {{palette.brown.dim.rgb.r}}, .g = {{palette.brown.dim.rgb.g}}, .b = {{palette.brown.dim.rgb.b}} }
     },
-{{! The ui variables use tinted-builder-rust 0.21.0's names, like ui.global.background.normal. Newer builders follow the Styling spec's names instead, like ui.global.normal.background.default, so rename them when upgrading. The C field names already follow the spec. }}
     .ui = {
         .accent = {
             .normal = { .r = {{ui.accent.normal.rgb.r}}, .g = {{ui.accent.normal.rgb.g}}, .b = {{ui.accent.normal.rgb.b}} }
@@ -119,16 +118,16 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
         },
         .chrome = {
             .dark = {
-                .background = { .r = {{ui.chrome.background.dark.rgb.r}}, .g = {{ui.chrome.background.dark.rgb.g}}, .b = {{ui.chrome.background.dark.rgb.b}} },
-                .foreground = { .r = {{ui.chrome.foreground.dark.rgb.r}}, .g = {{ui.chrome.foreground.dark.rgb.g}}, .b = {{ui.chrome.foreground.dark.rgb.b}} }
+                .background = { .r = {{ui.chrome.dark.background.rgb.r}}, .g = {{ui.chrome.dark.background.rgb.g}}, .b = {{ui.chrome.dark.background.rgb.b}} },
+                .foreground = { .r = {{ui.chrome.dark.foreground.rgb.r}}, .g = {{ui.chrome.dark.foreground.rgb.g}}, .b = {{ui.chrome.dark.foreground.rgb.b}} }
             },
             .light = {
-                .background = { .r = {{ui.chrome.background.light.rgb.r}}, .g = {{ui.chrome.background.light.rgb.g}}, .b = {{ui.chrome.background.light.rgb.b}} },
-                .foreground = { .r = {{ui.chrome.foreground.light.rgb.r}}, .g = {{ui.chrome.foreground.light.rgb.g}}, .b = {{ui.chrome.foreground.light.rgb.b}} }
+                .background = { .r = {{ui.chrome.light.background.rgb.r}}, .g = {{ui.chrome.light.background.rgb.g}}, .b = {{ui.chrome.light.background.rgb.b}} },
+                .foreground = { .r = {{ui.chrome.light.foreground.rgb.r}}, .g = {{ui.chrome.light.foreground.rgb.g}}, .b = {{ui.chrome.light.foreground.rgb.b}} }
             },
             .normal = {
-                .background = { .r = {{ui.chrome.background.normal.rgb.r}}, .g = {{ui.chrome.background.normal.rgb.g}}, .b = {{ui.chrome.background.normal.rgb.b}} },
-                .foreground = { .r = {{ui.chrome.foreground.normal.rgb.r}}, .g = {{ui.chrome.foreground.normal.rgb.g}}, .b = {{ui.chrome.foreground.normal.rgb.b}} }
+                .background = { .r = {{ui.chrome.normal.background.rgb.r}}, .g = {{ui.chrome.normal.background.rgb.g}}, .b = {{ui.chrome.normal.background.rgb.b}} },
+                .foreground = { .r = {{ui.chrome.normal.foreground.rgb.r}}, .g = {{ui.chrome.normal.foreground.rgb.g}}, .b = {{ui.chrome.normal.foreground.rgb.b}} }
             }
         },
         .cursor = {
@@ -144,16 +143,16 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
         .deprecated = { .r = {{ui.deprecated.rgb.r}}, .g = {{ui.deprecated.rgb.g}}, .b = {{ui.deprecated.rgb.b}} },
         .global = {
             .dark = {
-                .background = { .r = {{ui.global.background.dark.rgb.r}}, .g = {{ui.global.background.dark.rgb.g}}, .b = {{ui.global.background.dark.rgb.b}} },
-                .foreground = { .r = {{ui.global.foreground.dark.rgb.r}}, .g = {{ui.global.foreground.dark.rgb.g}}, .b = {{ui.global.foreground.dark.rgb.b}} }
+                .background = { .r = {{ui.global.dark.background.rgb.r}}, .g = {{ui.global.dark.background.rgb.g}}, .b = {{ui.global.dark.background.rgb.b}} },
+                .foreground = { .r = {{ui.global.dark.foreground.rgb.r}}, .g = {{ui.global.dark.foreground.rgb.g}}, .b = {{ui.global.dark.foreground.rgb.b}} }
             },
             .light = {
-                .background = { .r = {{ui.global.background.light.rgb.r}}, .g = {{ui.global.background.light.rgb.g}}, .b = {{ui.global.background.light.rgb.b}} },
-                .foreground = { .r = {{ui.global.foreground.light.rgb.r}}, .g = {{ui.global.foreground.light.rgb.g}}, .b = {{ui.global.foreground.light.rgb.b}} }
+                .background = { .r = {{ui.global.light.background.rgb.r}}, .g = {{ui.global.light.background.rgb.g}}, .b = {{ui.global.light.background.rgb.b}} },
+                .foreground = { .r = {{ui.global.light.foreground.rgb.r}}, .g = {{ui.global.light.foreground.rgb.g}}, .b = {{ui.global.light.foreground.rgb.b}} }
             },
             .normal = {
-                .background = { .r = {{ui.global.background.normal.rgb.r}}, .g = {{ui.global.background.normal.rgb.g}}, .b = {{ui.global.background.normal.rgb.b}} },
-                .foreground = { .r = {{ui.global.foreground.normal.rgb.r}}, .g = {{ui.global.foreground.normal.rgb.g}}, .b = {{ui.global.foreground.normal.rgb.b}} }
+                .background = { .r = {{ui.global.normal.background.rgb.r}}, .g = {{ui.global.normal.background.rgb.g}}, .b = {{ui.global.normal.background.rgb.b}} },
+                .foreground = { .r = {{ui.global.normal.foreground.rgb.r}}, .g = {{ui.global.normal.foreground.rgb.g}}, .b = {{ui.global.normal.foreground.rgb.b}} }
             }
         },
         .gutter = {
@@ -177,15 +176,15 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
                 .background = { .r = {{ui.highlight.text.background.rgb.r}}, .g = {{ui.highlight.text.background.rgb.g}}, .b = {{ui.highlight.text.background.rgb.b}} },
                 .foreground = { .r = {{ui.highlight.text.foreground.rgb.r}}, .g = {{ui.highlight.text.foreground.rgb.g}}, .b = {{ui.highlight.text.foreground.rgb.b}} },
                 .active = {
-                    .background = { .r = {{ui.highlight.text.active-background.rgb.r}}, .g = {{ui.highlight.text.active-background.rgb.g}}, .b = {{ui.highlight.text.active-background.rgb.b}} },
-                    .foreground = { .r = {{ui.highlight.text.active-foreground.rgb.r}}, .g = {{ui.highlight.text.active-foreground.rgb.g}}, .b = {{ui.highlight.text.active-foreground.rgb.b}} }
+                    .background = { .r = {{ui.highlight.text.active.background.rgb.r}}, .g = {{ui.highlight.text.active.background.rgb.g}}, .b = {{ui.highlight.text.active.background.rgb.b}} },
+                    .foreground = { .r = {{ui.highlight.text.active.foreground.rgb.r}}, .g = {{ui.highlight.text.active.foreground.rgb.g}}, .b = {{ui.highlight.text.active.foreground.rgb.b}} }
                 }
             }
         },
         .indent_guide = {
             .background = { .r = {{ui.indent-guide.background.rgb.r}}, .g = {{ui.indent-guide.background.rgb.g}}, .b = {{ui.indent-guide.background.rgb.b}} },
             .active = {
-                .background = { .r = {{ui.indent-guide.active-background.rgb.r}}, .g = {{ui.indent-guide.active-background.rgb.g}}, .b = {{ui.indent-guide.active-background.rgb.b}} }
+                .background = { .r = {{ui.indent-guide.active.background.rgb.r}}, .g = {{ui.indent-guide.active.background.rgb.g}}, .b = {{ui.indent-guide.active.background.rgb.b}} }
             }
         },
         .link = {
@@ -198,7 +197,7 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
             .background = { .r = {{ui.selection.background.rgb.r}}, .g = {{ui.selection.background.rgb.g}}, .b = {{ui.selection.background.rgb.b}} },
             .foreground = { .r = {{ui.selection.foreground.rgb.r}}, .g = {{ui.selection.foreground.rgb.g}}, .b = {{ui.selection.foreground.rgb.b}} },
             .inactive = {
-                .background = { .r = {{ui.selection.inactive-background.rgb.r}}, .g = {{ui.selection.inactive-background.rgb.g}}, .b = {{ui.selection.inactive-background.rgb.b}} }
+                .background = { .r = {{ui.selection.inactive.background.rgb.r}}, .g = {{ui.selection.inactive.background.rgb.g}}, .b = {{ui.selection.inactive.background.rgb.b}} }
             }
         },
         .status = {
@@ -219,8 +218,3 @@ const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
 
 #endif  /* TINTED8_{{scheme.slug-underscored}}_IMPLEMENTATION_ONCE */
 #endif  /* TINTED_IMPLEMENTATION */
-
-#if defined(TINTED8_SCHEMES_ARRAY_ENTRY)
-/* Entry emitted when tinted8.h re-includes this header to build tinted8_schemes[]. */
-&tinted8_{{scheme.slug-underscored}},
-#endif  /* TINTED8_SCHEMES_ARRAY_ENTRY */
