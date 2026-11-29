@@ -50,6 +50,7 @@ extern const tinted_scheme base24_oslo;
 const tinted_scheme base24_oslo = {
     .name = "Oslo",
     .slug = "oslo",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 63, .g = 68, .b = 81 },
         { .r = 71, .g = 76, .b = 89 },

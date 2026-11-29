@@ -50,6 +50,7 @@ extern const tinted_scheme base24_medallion;
 const tinted_scheme base24_medallion = {
     .name = "Medallion",
     .slug = "medallion",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 29, .g = 24, .b = 8 },
         { .r = 0, .g = 0, .b = 0 },

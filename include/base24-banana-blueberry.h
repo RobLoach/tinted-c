@@ -50,6 +50,7 @@ extern const tinted_scheme base24_banana_blueberry;
 const tinted_scheme base24_banana_blueberry = {
     .name = "Banana Blueberry",
     .slug = "banana-blueberry",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 25, .g = 19, .b = 34 },
         { .r = 22, .g = 20, .b = 30 },

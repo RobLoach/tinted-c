@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ciapre;
 const tinted_scheme base24_ciapre = {
     .name = "Ciapre",
     .slug = "ciapre",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 24, .g = 28, .b = 39 },
         { .r = 24, .g = 24, .b = 24 },

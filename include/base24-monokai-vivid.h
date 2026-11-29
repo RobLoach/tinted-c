@@ -50,6 +50,7 @@ extern const tinted_scheme base24_monokai_vivid;
 const tinted_scheme base24_monokai_vivid = {
     .name = "Monokai Vivid",
     .slug = "monokai-vivid",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 18, .g = 18, .b = 18 },
         { .r = 50, .g = 50, .b = 50 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_windows_10;
 const tinted_scheme base16_windows_10 = {
     .name = "Windows 10",
     .slug = "windows-10",
+    .author = "Fergus Collins (https://github.com/ferguscollins)",
     .base = {
         { .r = 12, .g = 12, .b = 12 },
         { .r = 47, .g = 47, .b = 47 },

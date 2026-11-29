@@ -50,6 +50,7 @@ extern const tinted_scheme base24_bluloco_dark;
 const tinted_scheme base24_bluloco_dark = {
     .name = "Bluloco Dark",
     .slug = "bluloco-dark",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 30, .g = 32, .b = 39 },
         { .r = 73, .g = 79, .b = 92 },

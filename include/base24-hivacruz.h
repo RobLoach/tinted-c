@@ -50,6 +50,7 @@ extern const tinted_scheme base24_hivacruz;
 const tinted_scheme base24_hivacruz = {
     .name = "Hivacruz",
     .slug = "hivacruz",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 19, .g = 37, .b = 55 },
         { .r = 32, .g = 39, .b = 70 },

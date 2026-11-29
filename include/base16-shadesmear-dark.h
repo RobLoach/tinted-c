@@ -50,6 +50,7 @@ extern const tinted_scheme base16_shadesmear_dark;
 const tinted_scheme base16_shadesmear_dark = {
     .name = "ShadeSmear Dark",
     .slug = "shadesmear-dark",
+    .author = "Kyle Giammarco (http://kyle.giammar.co)",
     .base = {
         { .r = 35, .g = 35, .b = 35 },
         { .r = 28, .g = 28, .b = 28 },

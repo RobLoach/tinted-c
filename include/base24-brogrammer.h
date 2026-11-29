@@ -50,6 +50,7 @@ extern const tinted_scheme base24_brogrammer;
 const tinted_scheme base24_brogrammer = {
     .name = "Brogrammer",
     .slug = "brogrammer",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 19, .g = 19, .b = 19 },
         { .r = 31, .g = 31, .b = 31 },

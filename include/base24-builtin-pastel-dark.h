@@ -50,6 +50,7 @@ extern const tinted_scheme base24_builtin_pastel_dark;
 const tinted_scheme base24_builtin_pastel_dark = {
     .name = "Builtin Pastel Dark",
     .slug = "builtin-pastel-dark",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 78, .g = 78, .b = 78 },

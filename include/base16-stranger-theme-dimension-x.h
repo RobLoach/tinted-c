@@ -50,6 +50,7 @@ extern const tinted_scheme base16_stranger_theme_dimension_x;
 const tinted_scheme base16_stranger_theme_dimension_x = {
     .name = "Stranger Theme Dimension X",
     .slug = "stranger-theme-dimension-x",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 30, .g = 26, .b = 26 },
         { .r = 50, .g = 46, .b = 46 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_violet_light;
 const tinted_scheme base24_violet_light = {
     .name = "Violet Light",
     .slug = "violet-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 252, .g = 244, .b = 220 },
         { .r = 86, .g = 89, .b = 92 },

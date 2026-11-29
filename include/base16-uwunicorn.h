@@ -50,6 +50,7 @@ extern const tinted_scheme base16_uwunicorn;
 const tinted_scheme base16_uwunicorn = {
     .name = "UwUnicorn",
     .slug = "uwunicorn",
+    .author = "Fernando Marques (https://github.com/RakkiUwU) and Gabriel Fontes (https://github.com/Misterio77)",
     .base = {
         { .r = 36, .g = 27, .b = 38 },
         { .r = 47, .g = 42, .b = 63 },

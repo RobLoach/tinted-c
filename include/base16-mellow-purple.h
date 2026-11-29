@@ -50,6 +50,7 @@ extern const tinted_scheme base16_mellow_purple;
 const tinted_scheme base16_mellow_purple = {
     .name = "Mellow Purple",
     .slug = "mellow-purple",
+    .author = "gidsi",
     .base = {
         { .r = 30, .g = 5, .b = 40 },
         { .r = 26, .g = 9, .b = 45 },

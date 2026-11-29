@@ -50,6 +50,7 @@ extern const tinted_scheme base24_fun_forrest;
 const tinted_scheme base24_fun_forrest = {
     .name = "Fun Forrest",
     .slug = "fun-forrest",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 36, .g = 18, .b = 0 },
         { .r = 0, .g = 0, .b = 0 },

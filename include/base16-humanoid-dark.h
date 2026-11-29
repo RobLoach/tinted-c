@@ -50,6 +50,7 @@ extern const tinted_scheme base16_humanoid_dark;
 const tinted_scheme base16_humanoid_dark = {
     .name = "Humanoid dark",
     .slug = "humanoid-dark",
+    .author = "Thomas (tasmo) Friese",
     .base = {
         { .r = 35, .g = 38, .b = 41 },
         { .r = 51, .g = 59, .b = 61 },

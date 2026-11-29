@@ -50,6 +50,7 @@ extern const tinted_scheme base24_flexoki_light;
 const tinted_scheme base24_flexoki_light = {
     .name = "Flexoki Light",
     .slug = "flexoki-light",
+    .author = "Steph Ango (https://github.com/kepano/flexoki)",
     .base = {
         { .r = 255, .g = 252, .b = 240 },
         { .r = 242, .g = 240, .b = 229 },

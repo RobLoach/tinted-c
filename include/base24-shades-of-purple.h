@@ -50,6 +50,7 @@ extern const tinted_scheme base24_shades_of_purple;
 const tinted_scheme base24_shades_of_purple = {
     .name = "Shades Of Purple",
     .slug = "shades-of-purple",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 30, .g = 29, .b = 64 },
         { .r = 0, .g = 0, .b = 0 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_polaire_dark;
 const tinted_scheme base24_lumina_polaire_dark = {
     .name = "Lumina Polaire Dark",
     .slug = "lumina-polaire-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 15, .g = 26, .b = 33 },
         { .r = 18, .g = 31, .b = 39 },

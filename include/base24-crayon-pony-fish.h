@@ -50,6 +50,7 @@ extern const tinted_scheme base24_crayon_pony_fish;
 const tinted_scheme base24_crayon_pony_fish = {
     .name = "Crayon Pony Fish",
     .slug = "crayon-pony-fish",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 20, .g = 6, .b = 7 },
         { .r = 42, .g = 26, .b = 28 },

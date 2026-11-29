@@ -50,6 +50,7 @@ extern const tinted_scheme base16_cupertino;
 const tinted_scheme base16_cupertino = {
     .name = "Cupertino",
     .slug = "cupertino",
+    .author = "Defman21",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 192, .g = 192, .b = 192 },

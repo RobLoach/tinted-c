@@ -50,6 +50,7 @@ extern const tinted_scheme base24_piatto_light;
 const tinted_scheme base24_piatto_light = {
     .name = "Piatto Light",
     .slug = "piatto-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 241, .g = 241, .b = 241 },

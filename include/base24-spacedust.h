@@ -50,6 +50,7 @@ extern const tinted_scheme base24_spacedust;
 const tinted_scheme base24_spacedust = {
     .name = "Spacedust",
     .slug = "spacedust",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 10, .g = 30, .b = 36 },
         { .r = 110, .g = 82, .b = 70 },

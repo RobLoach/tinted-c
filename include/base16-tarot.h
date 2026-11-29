@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tarot;
 const tinted_scheme base16_tarot = {
     .name = "tarot",
     .slug = "tarot",
+    .author = "ed (https://codeberg.org/ed)",
     .base = {
         { .r = 14, .g = 9, .b = 29 },
         { .r = 42, .g = 21, .b = 60 },

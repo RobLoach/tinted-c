@@ -50,6 +50,7 @@ extern const tinted_scheme base16_xcode_dusk;
 const tinted_scheme base16_xcode_dusk = {
     .name = "XCode Dusk",
     .slug = "xcode-dusk",
+    .author = "Elsa Gonsiorowski (https://github.com/gonsie)",
     .base = {
         { .r = 40, .g = 43, .b = 53 },
         { .r = 61, .g = 64, .b = 72 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_da_one_black;
 const tinted_scheme base16_da_one_black = {
     .name = "Da One Black",
     .slug = "da-one-black",
+    .author = "NNB (https://github.com/NNBnh)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 40, .g = 40, .b = 40 },

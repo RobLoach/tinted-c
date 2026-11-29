@@ -50,6 +50,7 @@ extern const tinted_scheme base24_flat;
 const tinted_scheme base24_flat = {
     .name = "Flat",
     .slug = "flat",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 8, .g = 40, .b = 69 },
         { .r = 29, .g = 40, .b = 69 },

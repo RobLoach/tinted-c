@@ -50,6 +50,7 @@ extern const tinted_scheme base16_bright;
 const tinted_scheme base16_bright = {
     .name = "Bright",
     .slug = "bright",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 48, .g = 48, .b = 48 },

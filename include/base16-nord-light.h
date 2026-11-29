@@ -1,7 +1,7 @@
 /**
  * Base16 Nord Light 
  *
- * @author threddast, based on fuxialexander&#39;s doom-nord-light-theme (Doom Emacs)
+ * @author threddast, based on fuxialexander's doom-nord-light-theme (Doom Emacs)
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Nord Light scheme.
  *
- * @author threddast, based on fuxialexander&#39;s doom-nord-light-theme (Doom Emacs)
+ * @author threddast, based on fuxialexander's doom-nord-light-theme (Doom Emacs)
  */
 extern const tinted_scheme base16_nord_light;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_nord_light;
 const tinted_scheme base16_nord_light = {
     .name = "Nord Light",
     .slug = "nord-light",
+    .author = "threddast, based on fuxialexander's doom-nord-light-theme (Doom Emacs)",
     .base = {
         { .r = 229, .g = 233, .b = 240 },
         { .r = 194, .g = 208, .b = 231 },

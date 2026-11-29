@@ -50,6 +50,7 @@ extern const tinted_scheme base16_brogrammer;
 const tinted_scheme base16_brogrammer = {
     .name = "Brogrammer",
     .slug = "brogrammer",
+    .author = "Vik Ramanujam (http://github.com/piggyslasher)",
     .base = {
         { .r = 31, .g = 31, .b = 31 },
         { .r = 248, .g = 17, .b = 24 },

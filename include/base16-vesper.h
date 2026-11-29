@@ -50,6 +50,7 @@ extern const tinted_scheme base16_vesper;
 const tinted_scheme base16_vesper = {
     .name = "Vesper",
     .slug = "vesper",
+    .author = "FormalSnake (https://github.com/formalsnake)",
     .base = {
         { .r = 16, .g = 16, .b = 16 },
         { .r = 35, .g = 35, .b = 35 },

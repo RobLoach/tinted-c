@@ -50,6 +50,7 @@ extern const tinted_scheme base24_paul_millr;
 const tinted_scheme base24_paul_millr = {
     .name = "Paul Millr",
     .slug = "paul-millr",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 42, .g = 42, .b = 42 },

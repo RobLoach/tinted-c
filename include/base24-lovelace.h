@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lovelace;
 const tinted_scheme base24_lovelace = {
     .name = "Lovelace",
     .slug = "lovelace",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 29, .g = 31, .b = 40 },
         { .r = 40, .g = 42, .b = 54 },

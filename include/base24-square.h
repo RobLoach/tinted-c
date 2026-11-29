@@ -50,6 +50,7 @@ extern const tinted_scheme base24_square;
 const tinted_scheme base24_square = {
     .name = "Square",
     .slug = "square",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 26, .g = 26, .b = 26 },
         { .r = 5, .g = 5, .b = 5 },

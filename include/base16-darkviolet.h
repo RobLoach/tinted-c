@@ -50,6 +50,7 @@ extern const tinted_scheme base16_darkviolet;
 const tinted_scheme base16_darkviolet = {
     .name = "Dark Violet",
     .slug = "darkviolet",
+    .author = "ruler501 (https://github.com/ruler501/base16-darkviolet)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 35, .g = 26, .b = 64 },

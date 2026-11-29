@@ -50,6 +50,7 @@ extern const tinted_scheme base16_measured_light;
 const tinted_scheme base16_measured_light = {
     .name = "Measured Light",
     .slug = "measured-light",
+    .author = "Measured (https://measured.co)",
     .base = {
         { .r = 253, .g = 249, .b = 245 },
         { .r = 249, .g = 245, .b = 241 },

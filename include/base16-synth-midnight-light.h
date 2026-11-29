@@ -50,6 +50,7 @@ extern const tinted_scheme base16_synth_midnight_light;
 const tinted_scheme base16_synth_midnight_light = {
     .name = "Synth Midnight Terminal Light",
     .slug = "synth-midnight-light",
+    .author = "Michaël Ball (http://github.com/michael-ball/)",
     .base = {
         { .r = 221, .g = 223, .b = 224 },
         { .r = 207, .g = 209, .b = 210 },

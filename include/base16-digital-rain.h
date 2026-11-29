@@ -50,6 +50,7 @@ extern const tinted_scheme base16_digital_rain;
 const tinted_scheme base16_digital_rain = {
     .name = "Digital Rain",
     .slug = "digital-rain",
+    .author = "Nathan Byrd (https://github.com/cognitivegears)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 74, .g = 128, .b = 108 },

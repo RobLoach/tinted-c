@@ -1,7 +1,7 @@
 /**
- * Tinted8 {{scheme.name}} {{scheme.description}}
+ * Tinted8 {{{scheme.name}}} {{{scheme.description}}}
  *
- * @author {{scheme.author}}
+ * @author {{{scheme.author}}}
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -35,9 +35,9 @@
 #define TINTED8_{{scheme.slug-underscored}}_H__
 
 /**
- * The Tinted8 {{scheme.name}} scheme.
+ * The Tinted8 {{{scheme.name}}} scheme.
  *
- * @author {{scheme.author}}
+ * @author {{{scheme.author}}}
  */
 extern const tinted8_scheme tinted8_{{scheme.slug-underscored}};
 
@@ -48,9 +48,9 @@ extern const tinted8_scheme tinted8_{{scheme.slug-underscored}};
 #define TINTED8_{{scheme.slug-underscored}}_IMPLEMENTATION_ONCE
 
 const tinted8_scheme tinted8_{{scheme.slug-underscored}} = {
-    .name = "{{scheme.name}}",
+    .name = "{{{scheme.name}}}",
     .slug = "{{scheme.slug}}",
-    .author = "{{scheme.author}}",
+    .author = "{{{scheme.author}}}",
     .variant = {{#option.is-dark-variant}}TINTED_VARIANT_DARK{{/option.is-dark-variant}}{{^option.is-dark-variant}}TINTED_VARIANT_LIGHT{{/option.is-dark-variant}},
     .family = "{{scheme.family}}",
     .style = "{{scheme.style}}",

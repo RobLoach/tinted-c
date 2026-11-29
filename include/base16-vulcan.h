@@ -50,6 +50,7 @@ extern const tinted_scheme base16_vulcan;
 const tinted_scheme base16_vulcan = {
     .name = "vulcan",
     .slug = "vulcan",
+    .author = "Andrey Varfolomeev",
     .base = {
         { .r = 4, .g = 21, .b = 35 },
         { .r = 18, .g = 35, .b = 57 },

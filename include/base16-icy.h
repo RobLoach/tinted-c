@@ -50,6 +50,7 @@ extern const tinted_scheme base16_icy;
 const tinted_scheme base16_icy = {
     .name = "Icy Dark",
     .slug = "icy",
+    .author = "icyphox (https://icyphox.ga)",
     .base = {
         { .r = 2, .g = 16, .b = 18 },
         { .r = 3, .g = 22, .b = 25 },

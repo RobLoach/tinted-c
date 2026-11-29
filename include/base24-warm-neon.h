@@ -50,6 +50,7 @@ extern const tinted_scheme base24_warm_neon;
 const tinted_scheme base24_warm_neon = {
     .name = "Warm Neon",
     .slug = "warm-neon",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 63, .g = 63, .b = 63 },
         { .r = 0, .g = 0, .b = 0 },

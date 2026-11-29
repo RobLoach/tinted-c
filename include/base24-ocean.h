@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ocean;
 const tinted_scheme base24_ocean = {
     .name = "Ocean",
     .slug = "ocean",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 34, .g = 79, .b = 188 },
         { .r = 0, .g = 0, .b = 0 },

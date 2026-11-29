@@ -50,6 +50,7 @@ extern const tinted_scheme base24_papercolor_dark;
 const tinted_scheme base24_papercolor_dark = {
     .name = "PaperColor Dark",
     .slug = "papercolor-dark",
+    .author = "Nguyen Nguyen (https://github.com/NLKNguyen/papercolor-theme)",
     .base = {
         { .r = 28, .g = 28, .b = 28 },
         { .r = 48, .g = 48, .b = 48 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_carbonfox;
 const tinted_scheme base16_carbonfox = {
     .name = "carbonfox",
     .slug = "carbonfox",
+    .author = "EdenEast (https://github.com/EdenEast)",
     .base = {
         { .r = 22, .g = 22, .b = 22 },
         { .r = 37, .g = 37, .b = 37 },

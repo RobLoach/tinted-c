@@ -50,6 +50,7 @@ extern const tinted_scheme base16_heetch_light;
 const tinted_scheme base16_heetch_light = {
     .name = "Heetch Light",
     .slug = "heetch-light",
+    .author = "Geoffrey Teale (tealeg@gmail.com), Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 254, .g = 255, .b = 255 },
         { .r = 222, .g = 218, .b = 226 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_eris;
 const tinted_scheme base16_eris = {
     .name = "eris",
     .slug = "eris",
+    .author = "ed (https://codeberg.org/ed), Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 10, .g = 9, .b = 32 },
         { .r = 19, .g = 19, .b = 58 },

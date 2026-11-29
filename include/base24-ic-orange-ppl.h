@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ic_orange_ppl;
 const tinted_scheme base24_ic_orange_ppl = {
     .name = "IC-Orange-PPL",
     .slug = "ic-orange-ppl",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 38, .g = 38, .b = 38 },
         { .r = 0, .g = 0, .b = 0 },

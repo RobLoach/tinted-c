@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sequoia_moonlight_light;
 const tinted_scheme base16_sequoia_moonlight_light = {
     .name = "Sequoia Moonlight Light",
     .slug = "sequoia-moonlight-light",
+    .author = "Micheal Andreuzza (https://michaelandreuzza.com/)",
     .base = {
         { .r = 237, .g = 238, .b = 242 },
         { .r = 226, .g = 227, .b = 232 },

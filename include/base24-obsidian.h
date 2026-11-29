@@ -50,6 +50,7 @@ extern const tinted_scheme base24_obsidian;
 const tinted_scheme base24_obsidian = {
     .name = "Obsidian",
     .slug = "obsidian",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 39, .g = 48, .b = 50 },
         { .r = 0, .g = 0, .b = 0 },

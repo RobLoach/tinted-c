@@ -50,6 +50,7 @@ extern const tinted_scheme base24_one_half_light;
 const tinted_scheme base24_one_half_light = {
     .name = "One Half Light",
     .slug = "one-half-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 42, .g = 43, .b = 50 },
         { .r = 55, .g = 57, .b = 66 },

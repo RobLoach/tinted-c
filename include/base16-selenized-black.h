@@ -50,6 +50,7 @@ extern const tinted_scheme base16_selenized_black;
 const tinted_scheme base16_selenized_black = {
     .name = "selenized-black",
     .slug = "selenized-black",
+    .author = "Jan Warchol (https://github.com/jan-warchol/selenized) / adapted to base16 by ali",
     .base = {
         { .r = 24, .g = 24, .b = 24 },
         { .r = 37, .g = 37, .b = 37 },

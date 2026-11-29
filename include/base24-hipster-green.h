@@ -50,6 +50,7 @@ extern const tinted_scheme base24_hipster_green;
 const tinted_scheme base24_hipster_green = {
     .name = "Hipster Green",
     .slug = "hipster-green",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 15, .g = 10, .b = 5 },
         { .r = 0, .g = 0, .b = 0 },

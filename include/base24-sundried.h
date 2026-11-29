@@ -50,6 +50,7 @@ extern const tinted_scheme base24_sundried;
 const tinted_scheme base24_sundried = {
     .name = "Sundried",
     .slug = "sundried",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 26, .g = 24, .b = 24 },
         { .r = 48, .g = 43, .b = 42 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_man_page;
 const tinted_scheme base24_man_page = {
     .name = "Man Page",
     .slug = "man-page",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 254, .g = 244, .b = 156 },
         { .r = 0, .g = 0, .b = 0 },

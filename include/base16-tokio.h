@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tokio;
 const tinted_scheme base16_tokio = {
     .name = "Tokio",
     .slug = "tokio",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 28, .g = 28, .b = 29 },
         { .r = 43, .g = 43, .b = 45 },

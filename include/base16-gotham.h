@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gotham;
 const tinted_scheme base16_gotham = {
     .name = "Gotham",
     .slug = "gotham",
+    .author = "Andrea Leopardi (arranged by Brett Jones)",
     .base = {
         { .r = 12, .g = 16, .b = 20 },
         { .r = 17, .g = 21, .b = 28 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_outrun_dark;
 const tinted_scheme base16_outrun_dark = {
     .name = "Outrun Dark",
     .slug = "outrun-dark",
+    .author = "Hugo Delahousse (http://github.com/hugodelahousse/)",
     .base = {
         { .r = 0, .g = 0, .b = 42 },
         { .r = 32, .g = 32, .b = 74 },

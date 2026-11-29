@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pnevma;
 const tinted_scheme base24_pnevma = {
     .name = "Pnevma",
     .slug = "pnevma",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 28, .g = 28, .b = 28 },
         { .r = 47, .g = 46, .b = 45 },

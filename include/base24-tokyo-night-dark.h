@@ -50,6 +50,7 @@ extern const tinted_scheme base24_tokyo_night_dark;
 const tinted_scheme base24_tokyo_night_dark = {
     .name = "Tokyo Night Dark",
     .slug = "tokyo-night-dark",
+    .author = "Michaël Ball, based on Tokyo Night by enkia (https://github.com/enkia/tokyo-night-vscode-theme)",
     .base = {
         { .r = 26, .g = 27, .b = 38 },
         { .r = 22, .g = 22, .b = 30 },

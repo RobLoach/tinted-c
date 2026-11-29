@@ -50,6 +50,7 @@ extern const tinted_scheme base16_primer_dark_dimmed;
 const tinted_scheme base16_primer_dark_dimmed = {
     .name = "Primer Dark Dimmed",
     .slug = "primer-dark-dimmed",
+    .author = "Jimmy Lin",
     .base = {
         { .r = 28, .g = 33, .b = 40 },
         { .r = 55, .g = 62, .b = 71 },

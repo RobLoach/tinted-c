@@ -50,6 +50,7 @@ extern const tinted_scheme base16_unikitty_dark;
 const tinted_scheme base16_unikitty_dark = {
     .name = "Unikitty Dark",
     .slug = "unikitty-dark",
+    .author = "Josh W Lewis (@joshwlewis)",
     .base = {
         { .r = 46, .g = 42, .b = 49 },
         { .r = 74, .g = 70, .b = 77 },

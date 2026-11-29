@@ -50,6 +50,7 @@ extern const tinted_scheme base16_isotope;
 const tinted_scheme base16_isotope = {
     .name = "Isotope",
     .slug = "isotope",
+    .author = "Jan T. Sott",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 64, .g = 64, .b = 64 },

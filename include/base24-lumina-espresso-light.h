@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_espresso_light;
 const tinted_scheme base24_lumina_espresso_light = {
     .name = "Lumina Espresso Light",
     .slug = "lumina-espresso-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 252, .g = 240, .b = 227 },
         { .r = 245, .g = 234, .b = 222 },

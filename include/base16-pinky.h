@@ -50,6 +50,7 @@ extern const tinted_scheme base16_pinky;
 const tinted_scheme base16_pinky = {
     .name = "pinky",
     .slug = "pinky",
+    .author = "Benjamin (https://github.com/b3nj5m1n)",
     .base = {
         { .r = 23, .g = 21, .b = 23 },
         { .r = 27, .g = 24, .b = 27 },

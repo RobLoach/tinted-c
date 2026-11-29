@@ -50,6 +50,7 @@ extern const tinted_scheme base16_grayscale_light;
 const tinted_scheme base16_grayscale_light = {
     .name = "Grayscale Light",
     .slug = "grayscale-light",
+    .author = "Alexandre Gavioli (https://github.com/Alexx2/)",
     .base = {
         { .r = 247, .g = 247, .b = 247 },
         { .r = 227, .g = 227, .b = 227 },

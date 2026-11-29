@@ -50,6 +50,7 @@ extern const tinted_scheme base16_evenok_dark;
 const tinted_scheme base16_evenok_dark = {
     .name = "Evenok Dark",
     .slug = "evenok-dark",
+    .author = "Mekeor Melire",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 32, .g = 32, .b = 32 },

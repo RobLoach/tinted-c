@@ -50,6 +50,7 @@ extern const tinted_scheme base16_one_light;
 const tinted_scheme base16_one_light = {
     .name = "One Light",
     .slug = "one-light",
+    .author = "Daniel Pfeifer (http://github.com/purpleKarrot)",
     .base = {
         { .r = 250, .g = 250, .b = 250 },
         { .r = 240, .g = 240, .b = 241 },

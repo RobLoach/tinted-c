@@ -50,6 +50,7 @@ extern const tinted_scheme base24_wombat;
 const tinted_scheme base24_wombat = {
     .name = "Wombat",
     .slug = "wombat",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 23, .g = 23, .b = 23 },
         { .r = 0, .g = 0, .b = 0 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_royal;
 const tinted_scheme base24_royal = {
     .name = "Royal",
     .slug = "royal",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 16, .g = 8, .b = 20 },
         { .r = 36, .g = 31, .b = 42 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tokyo_city_terminal_light;
 const tinted_scheme base16_tokyo_city_terminal_light = {
     .name = "Tokyo City Terminal Light",
     .slug = "tokyo-city-terminal-light",
+    .author = "Michaël Ball",
     .base = {
         { .r = 251, .g = 251, .b = 253 },
         { .r = 246, .g = 246, .b = 248 },

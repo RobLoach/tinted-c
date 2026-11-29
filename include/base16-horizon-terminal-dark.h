@@ -50,6 +50,7 @@ extern const tinted_scheme base16_horizon_terminal_dark;
 const tinted_scheme base16_horizon_terminal_dark = {
     .name = "Horizon Terminal Dark",
     .slug = "horizon-terminal-dark",
+    .author = "Michaël Ball (http://github.com/michael-ball/)",
     .base = {
         { .r = 28, .g = 30, .b = 38 },
         { .r = 35, .g = 37, .b = 48 },

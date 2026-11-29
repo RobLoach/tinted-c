@@ -50,6 +50,7 @@ extern const tinted_scheme base24_toy_chest;
 const tinted_scheme base24_toy_chest = {
     .name = "Toy Chest",
     .slug = "toy-chest",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 35, .g = 54, .b = 74 },
         { .r = 44, .g = 63, .b = 87 },

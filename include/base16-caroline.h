@@ -50,6 +50,7 @@ extern const tinted_scheme base16_caroline;
 const tinted_scheme base16_caroline = {
     .name = "caroline",
     .slug = "caroline",
+    .author = "ed (https://codeberg.org/ed)",
     .base = {
         { .r = 28, .g = 18, .b = 19 },
         { .r = 58, .g = 36, .b = 37 },

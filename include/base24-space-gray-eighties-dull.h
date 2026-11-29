@@ -50,6 +50,7 @@ extern const tinted_scheme base24_space_gray_eighties_dull;
 const tinted_scheme base24_space_gray_eighties_dull = {
     .name = "Space Gray Eighties Dull",
     .slug = "space-gray-eighties-dull",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 21, .g = 23, .b = 28 },

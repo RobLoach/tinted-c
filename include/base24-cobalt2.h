@@ -50,6 +50,7 @@ extern const tinted_scheme base24_cobalt2;
 const tinted_scheme base24_cobalt2 = {
     .name = "Cobalt2",
     .slug = "cobalt2",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 18, .g = 38, .b = 55 },
         { .r = 0, .g = 0, .b = 0 },

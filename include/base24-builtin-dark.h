@@ -50,6 +50,7 @@ extern const tinted_scheme base24_builtin_dark;
 const tinted_scheme base24_builtin_dark = {
     .name = "Builtin Dark",
     .slug = "builtin-dark",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 0, .g = 0, .b = 0 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_rayleigh_dark;
 const tinted_scheme base24_lumina_rayleigh_dark = {
     .name = "Lumina Rayleigh Dark",
     .slug = "lumina-rayleigh-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 9, .g = 29, .b = 48 },
         { .r = 11, .g = 34, .b = 55 },

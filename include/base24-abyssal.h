@@ -50,6 +50,7 @@ extern const tinted_scheme base24_abyssal;
 const tinted_scheme base24_abyssal = {
     .name = "Abyssal",
     .slug = "abyssal",
+    .author = "Joss Wright (https://www.weirddatascience.net)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 27, .g = 43, .b = 52 },

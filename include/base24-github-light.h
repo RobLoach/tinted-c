@@ -50,6 +50,7 @@ extern const tinted_scheme base24_github_light;
 const tinted_scheme base24_github_light = {
     .name = "Github Light",
     .slug = "github-light",
+    .author = "Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 246, .g = 248, .b = 250 },

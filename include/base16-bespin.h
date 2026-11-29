@@ -50,6 +50,7 @@ extern const tinted_scheme base16_bespin;
 const tinted_scheme base16_bespin = {
     .name = "Bespin",
     .slug = "bespin",
+    .author = "Jan T. Sott",
     .base = {
         { .r = 40, .g = 33, .b = 28 },
         { .r = 54, .g = 49, .b = 46 },

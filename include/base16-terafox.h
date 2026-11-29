@@ -50,6 +50,7 @@ extern const tinted_scheme base16_terafox;
 const tinted_scheme base16_terafox = {
     .name = "terafox",
     .slug = "terafox",
+    .author = "EdenEast (https://github.com/EdenEast)",
     .base = {
         { .r = 21, .g = 37, .b = 40 },
         { .r = 29, .g = 51, .b = 55 },

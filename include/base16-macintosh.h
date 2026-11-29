@@ -50,6 +50,7 @@ extern const tinted_scheme base16_macintosh;
 const tinted_scheme base16_macintosh = {
     .name = "Macintosh",
     .slug = "macintosh",
+    .author = "Rebecca Bettencourt (http://www.kreativekorp.com)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 64, .g = 64, .b = 64 },

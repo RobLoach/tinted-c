@@ -50,6 +50,7 @@ extern const tinted_scheme base16_paraiso;
 const tinted_scheme base16_paraiso = {
     .name = "Paraiso",
     .slug = "paraiso",
+    .author = "Jan T. Sott",
     .base = {
         { .r = 47, .g = 30, .b = 46 },
         { .r = 65, .g = 50, .b = 63 },

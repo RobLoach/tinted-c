@@ -50,6 +50,7 @@ extern const tinted_scheme base16_darkmoss;
 const tinted_scheme base16_darkmoss = {
     .name = "darkmoss",
     .slug = "darkmoss",
+    .author = "Gabriel Avanzi (https://github.com/avanzzzi)",
     .base = {
         { .r = 23, .g = 30, .b = 31 },
         { .r = 37, .g = 44, .b = 45 },

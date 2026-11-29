@@ -50,6 +50,7 @@ extern const tinted_scheme base24_under_the_sea;
 const tinted_scheme base24_under_the_sea = {
     .name = "Under The Sea",
     .slug = "under-the-sea",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 16, .b = 21 },
         { .r = 2, .g = 32, .b = 38 },

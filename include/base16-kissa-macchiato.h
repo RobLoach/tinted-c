@@ -50,6 +50,7 @@ extern const tinted_scheme base16_kissa_macchiato;
 const tinted_scheme base16_kissa_macchiato = {
     .name = "Kissa Macchiato",
     .slug = "kissa-macchiato",
+    .author = "rwendell (https://github.com/rwendell/kissa)",
     .base = {
         { .r = 31, .g = 28, .b = 22 },
         { .r = 53, .g = 50, .b = 45 },

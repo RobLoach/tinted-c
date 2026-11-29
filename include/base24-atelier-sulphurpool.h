@@ -50,6 +50,7 @@ extern const tinted_scheme base24_atelier_sulphurpool;
 const tinted_scheme base24_atelier_sulphurpool = {
     .name = "Atelier Sulphurpool",
     .slug = "atelier-sulphurpool",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 32, .g = 39, .b = 70 },
         { .r = 32, .g = 39, .b = 70 },

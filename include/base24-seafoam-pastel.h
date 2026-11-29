@@ -50,6 +50,7 @@ extern const tinted_scheme base24_seafoam_pastel;
 const tinted_scheme base24_seafoam_pastel = {
     .name = "Seafoam Pastel",
     .slug = "seafoam-pastel",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 36, .g = 52, .b = 52 },
         { .r = 117, .g = 117, .b = 117 },

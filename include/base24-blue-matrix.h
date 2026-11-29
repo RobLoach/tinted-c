@@ -50,6 +50,7 @@ extern const tinted_scheme base24_blue_matrix;
 const tinted_scheme base24_blue_matrix = {
     .name = "Blue Matrix",
     .slug = "blue-matrix",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 15, .g = 17, .b = 21 },
         { .r = 16, .g = 17, .b = 22 },

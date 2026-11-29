@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_cherenkov_light;
 const tinted_scheme base24_lumina_cherenkov_light = {
     .name = "Lumina Cherenkov Light",
     .slug = "lumina-cherenkov-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 245, .g = 248, .b = 255 },
         { .r = 237, .g = 241, .b = 251 },

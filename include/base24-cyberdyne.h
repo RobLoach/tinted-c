@@ -50,6 +50,7 @@ extern const tinted_scheme base24_cyberdyne;
 const tinted_scheme base24_cyberdyne = {
     .name = "Cyberdyne",
     .slug = "cyberdyne",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 21, .g = 17, .b = 68 },
         { .r = 8, .g = 8, .b = 8 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_stranger_theme_hawkins;
 const tinted_scheme base24_stranger_theme_hawkins = {
     .name = "Stranger Theme Hawkins",
     .slug = "stranger-theme-hawkins",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 44, .g = 34, .b = 24 },
         { .r = 64, .g = 54, .b = 44 },

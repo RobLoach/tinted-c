@@ -50,6 +50,7 @@ extern const tinted_scheme base24_rippedcasts;
 const tinted_scheme base24_rippedcasts = {
     .name = "Rippedcasts",
     .slug = "rippedcasts",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 43, .g = 43, .b = 43 },
         { .r = 0, .g = 0, .b = 0 },

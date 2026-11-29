@@ -50,6 +50,7 @@ extern const tinted_scheme base16_da_one_paper;
 const tinted_scheme base16_da_one_paper = {
     .name = "Da One Paper",
     .slug = "da-one-paper",
+    .author = "NNB (https://github.com/NNBnh)",
     .base = {
         { .r = 250, .g = 240, .b = 220 },
         { .r = 200, .g = 200, .b = 200 },

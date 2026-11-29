@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tender;
 const tinted_scheme base16_tender = {
     .name = "tender",
     .slug = "tender",
+    .author = "Jacobo Tabernero (https://github/com/jacoborus/tender.vim)",
     .base = {
         { .r = 40, .g = 40, .b = 40 },
         { .r = 56, .g = 56, .b = 56 },

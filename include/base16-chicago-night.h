@@ -1,7 +1,7 @@
 /**
  * Base16 Chicago Night 
  *
- * @author Wendell, Ryan &lt;ryanjwendell@gmail.com&gt;
+ * @author Wendell, Ryan <ryanjwendell@gmail.com>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Chicago Night scheme.
  *
- * @author Wendell, Ryan &lt;ryanjwendell@gmail.com&gt;
+ * @author Wendell, Ryan <ryanjwendell@gmail.com>
  */
 extern const tinted_scheme base16_chicago_night;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_chicago_night;
 const tinted_scheme base16_chicago_night = {
     .name = "Chicago Night",
     .slug = "chicago-night",
+    .author = "Wendell, Ryan <ryanjwendell@gmail.com>",
     .base = {
         { .r = 30, .g = 42, .b = 36 },
         { .r = 42, .g = 59, .b = 50 },

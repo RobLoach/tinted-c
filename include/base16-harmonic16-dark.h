@@ -50,6 +50,7 @@ extern const tinted_scheme base16_harmonic16_dark;
 const tinted_scheme base16_harmonic16_dark = {
     .name = "Harmonic16 Dark",
     .slug = "harmonic16-dark",
+    .author = "Jannik Siebert (https://github.com/janniks)",
     .base = {
         { .r = 11, .g = 28, .b = 44 },
         { .r = 34, .g = 59, .b = 84 },

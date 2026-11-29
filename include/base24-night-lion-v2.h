@@ -50,6 +50,7 @@ extern const tinted_scheme base24_night_lion_v2;
 const tinted_scheme base24_night_lion_v2 = {
     .name = "Night Lion V2",
     .slug = "night-lion-v2",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 23, .g = 23, .b = 23 },
         { .r = 76, .g = 76, .b = 76 },

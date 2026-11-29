@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_lakeside_light;
 const tinted_scheme base16_atelier_lakeside_light = {
     .name = "Atelier Lakeside Light",
     .slug = "atelier-lakeside-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 235, .g = 248, .b = 255 },
         { .r = 193, .g = 228, .b = 246 },

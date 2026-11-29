@@ -50,6 +50,7 @@ extern const tinted_scheme base16_spacemacs;
 const tinted_scheme base16_spacemacs = {
     .name = "Spacemacs",
     .slug = "spacemacs",
+    .author = "Nasser Alshammari (https://github.com/nashamri/spacemacs-theme)",
     .base = {
         { .r = 31, .g = 32, .b = 34 },
         { .r = 40, .g = 40, .b = 40 },

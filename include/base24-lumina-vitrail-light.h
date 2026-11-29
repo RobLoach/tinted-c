@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_vitrail_light;
 const tinted_scheme base24_lumina_vitrail_light = {
     .name = "Lumina Vitrail Light",
     .slug = "lumina-vitrail-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 252, .g = 250, .b = 244 },
         { .r = 246, .g = 243, .b = 235 },

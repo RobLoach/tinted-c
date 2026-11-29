@@ -50,6 +50,7 @@ extern const tinted_scheme base16_saga;
 const tinted_scheme base16_saga = {
     .name = "SAGA",
     .slug = "saga",
+    .author = "https://github.com/SAGAtheme/SAGA",
     .base = {
         { .r = 5, .g = 8, .b = 10 },
         { .r = 10, .g = 16, .b = 20 },

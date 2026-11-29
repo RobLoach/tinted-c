@@ -50,6 +50,7 @@ extern const tinted_scheme base24_espresso_libre;
 const tinted_scheme base24_espresso_libre = {
     .name = "Espresso Libre",
     .slug = "espresso-libre",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 42, .g = 33, .b = 28 },
         { .r = 0, .g = 0, .b = 0 },

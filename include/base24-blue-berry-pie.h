@@ -50,6 +50,7 @@ extern const tinted_scheme base24_blue_berry_pie;
 const tinted_scheme base24_blue_berry_pie = {
     .name = "Blue Berry Pie",
     .slug = "blue-berry-pie",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 28, .g = 11, .b = 40 },
         { .r = 10, .g = 75, .b = 97 },

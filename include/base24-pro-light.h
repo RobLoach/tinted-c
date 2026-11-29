@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pro_light;
 const tinted_scheme base24_pro_light = {
     .name = "Pro Light",
     .slug = "pro-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 254, .g = 255, .b = 255 },
         { .r = 241, .g = 241, .b = 241 },

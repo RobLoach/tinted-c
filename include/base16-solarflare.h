@@ -50,6 +50,7 @@ extern const tinted_scheme base16_solarflare;
 const tinted_scheme base16_solarflare = {
     .name = "Solar Flare",
     .slug = "solarflare",
+    .author = "Chuck Harmston (https://chuck.harmston.ch)",
     .base = {
         { .r = 24, .g = 38, .b = 47 },
         { .r = 34, .g = 46, .b = 56 },

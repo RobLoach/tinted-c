@@ -50,6 +50,7 @@ extern const tinted_scheme base16_chinoiserie_midnight;
 const tinted_scheme base16_chinoiserie_midnight = {
     .name = "Chinoiserie Midnight",
     .slug = "chinoiserie-midnight",
+    .author = "Di Wang (https://cs.cmu.edu/~diw3)",
     .base = {
         { .r = 29, .g = 29, .b = 29 },
         { .r = 40, .g = 40, .b = 40 },

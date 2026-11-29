@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tokyodark;
 const tinted_scheme base16_tokyodark = {
     .name = "Tokyodark",
     .slug = "tokyodark",
+    .author = "Jamy Golden (https://github.com/JamyGolden), Based on Tokyodark.nvim (https://github.com/tiagovla/tokyodark.nvim)",
     .base = {
         { .r = 17, .g = 18, .b = 29 },
         { .r = 33, .g = 34, .b = 52 },

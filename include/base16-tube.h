@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tube;
 const tinted_scheme base16_tube = {
     .name = "London Tube",
     .slug = "tube",
+    .author = "Jan T. Sott",
     .base = {
         { .r = 35, .g = 31, .b = 32 },
         { .r = 28, .g = 63, .b = 149 },

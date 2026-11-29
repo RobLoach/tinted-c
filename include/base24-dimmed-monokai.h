@@ -50,6 +50,7 @@ extern const tinted_scheme base24_dimmed_monokai;
 const tinted_scheme base24_dimmed_monokai = {
     .name = "Dimmed Monokai",
     .slug = "dimmed-monokai",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 30, .g = 30, .b = 30 },
         { .r = 58, .g = 60, .b = 67 },

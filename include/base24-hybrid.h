@@ -50,6 +50,7 @@ extern const tinted_scheme base24_hybrid;
 const tinted_scheme base24_hybrid = {
     .name = "Hybrid",
     .slug = "hybrid",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 22, .g = 23, .b = 24 },
         { .r = 42, .g = 46, .b = 51 },

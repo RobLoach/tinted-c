@@ -50,6 +50,7 @@ extern const tinted_scheme base24_slate;
 const tinted_scheme base24_slate = {
     .name = "Slate",
     .slug = "slate",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 33, .g = 33, .b = 33 },

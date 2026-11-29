@@ -50,6 +50,7 @@ extern const tinted_scheme base24_oceanic_material;
 const tinted_scheme base24_oceanic_material = {
     .name = "Oceanic Material",
     .slug = "oceanic-material",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 28, .g = 38, .b = 43 },
         { .r = 0, .g = 0, .b = 0 },

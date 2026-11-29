@@ -50,6 +50,7 @@ extern const tinted_scheme base16_mocha;
 const tinted_scheme base16_mocha = {
     .name = "Mocha",
     .slug = "mocha",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 59, .g = 50, .b = 40 },
         { .r = 83, .g = 70, .b = 54 },

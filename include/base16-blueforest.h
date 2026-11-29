@@ -50,6 +50,7 @@ extern const tinted_scheme base16_blueforest;
 const tinted_scheme base16_blueforest = {
     .name = "Blue Forest",
     .slug = "blueforest",
+    .author = "alonsodomin (https://github.com/alonsodomin)",
     .base = {
         { .r = 20, .g = 31, .b = 46 },
         { .r = 30, .g = 92, .b = 30 },

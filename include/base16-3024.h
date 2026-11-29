@@ -50,6 +50,7 @@ extern const tinted_scheme base16_3024;
 const tinted_scheme base16_3024 = {
     .name = "3024",
     .slug = "3024",
+    .author = "Jan T. Sott (http://github.com/idleberg)",
     .base = {
         { .r = 9, .g = 3, .b = 0 },
         { .r = 58, .g = 52, .b = 50 },

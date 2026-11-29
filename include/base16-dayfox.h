@@ -50,6 +50,7 @@ extern const tinted_scheme base16_dayfox;
 const tinted_scheme base16_dayfox = {
     .name = "dayfox",
     .slug = "dayfox",
+    .author = "EdenEast (https://github.com/EdenEast)",
     .base = {
         { .r = 246, .g = 242, .b = 238 },
         { .r = 219, .g = 209, .b = 221 },

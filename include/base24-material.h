@@ -50,6 +50,7 @@ extern const tinted_scheme base24_material;
 const tinted_scheme base24_material = {
     .name = "Material",
     .slug = "material",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 234, .g = 234, .b = 234 },
         { .r = 33, .g = 33, .b = 33 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pencil_light;
 const tinted_scheme base24_pencil_light = {
     .name = "Pencil Light",
     .slug = "pencil-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 241, .g = 241, .b = 241 },
         { .r = 33, .g = 33, .b = 33 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atlas;
 const tinted_scheme base16_atlas = {
     .name = "Atlas",
     .slug = "atlas",
+    .author = "Alex Lende (https://ajlende.com)",
     .base = {
         { .r = 0, .g = 38, .b = 53 },
         { .r = 0, .g = 56, .b = 77 },

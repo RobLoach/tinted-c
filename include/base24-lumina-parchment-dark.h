@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_parchment_dark;
 const tinted_scheme base24_lumina_parchment_dark = {
     .name = "Lumina Parchment Dark",
     .slug = "lumina-parchment-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 42, .g = 33, .b = 22 },
         { .r = 48, .g = 38, .b = 25 },

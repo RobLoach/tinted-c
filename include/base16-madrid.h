@@ -50,6 +50,7 @@ extern const tinted_scheme base16_madrid;
 const tinted_scheme base16_madrid = {
     .name = "Madrid",
     .slug = "madrid",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 250, .g = 250, .b = 250 },
         { .r = 234, .g = 234, .b = 234 },

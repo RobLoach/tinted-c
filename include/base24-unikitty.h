@@ -50,6 +50,7 @@ extern const tinted_scheme base24_unikitty;
 const tinted_scheme base24_unikitty = {
     .name = "Unikitty",
     .slug = "unikitty",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 255, .g = 122, .b = 211 },
         { .r = 12, .g = 12, .b = 12 },

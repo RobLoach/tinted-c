@@ -50,6 +50,7 @@ extern const tinted_scheme base24_3024_night;
 const tinted_scheme base24_3024_night = {
     .name = "3024 Night",
     .slug = "3024-night",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 9, .g = 3, .b = 0 },
         { .r = 9, .g = 3, .b = 0 },

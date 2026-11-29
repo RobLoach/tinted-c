@@ -50,6 +50,7 @@ extern const tinted_scheme base16_codeschool;
 const tinted_scheme base16_codeschool = {
     .name = "Codeschool",
     .slug = "codeschool",
+    .author = "blockloop",
     .base = {
         { .r = 35, .g = 44, .b = 49 },
         { .r = 28, .g = 54, .b = 87 },

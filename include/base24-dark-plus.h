@@ -50,6 +50,7 @@ extern const tinted_scheme base24_dark_plus;
 const tinted_scheme base24_dark_plus = {
     .name = "Dark Plus",
     .slug = "dark-plus",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 14, .g = 14, .b = 14 },
         { .r = 0, .g = 0, .b = 0 },

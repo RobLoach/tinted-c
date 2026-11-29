@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ayu_dark;
 const tinted_scheme base24_ayu_dark = {
     .name = "Ayu Dark",
     .slug = "ayu-dark",
+    .author = "Tinted Theming (https://github.com/tinted-theming), Ayu Theme (https://github.com/ayu-theme)",
     .base = {
         { .r = 11, .g = 14, .b = 20 },
         { .r = 19, .g = 23, .b = 33 },

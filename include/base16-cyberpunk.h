@@ -1,5 +1,5 @@
 /**
- * Base16 Cyberpunk Adapted from Nicholas M. Van Horn&#39;s Cyberpunk color scheme
+ * Base16 Cyberpunk Adapted from Nicholas M. Van Horn's Cyberpunk color scheme
  *
  * @author benjujo
  *
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_cyberpunk;
 const tinted_scheme base16_cyberpunk = {
     .name = "Cyberpunk",
     .slug = "cyberpunk",
+    .author = "benjujo",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 43, .g = 43, .b = 43 },

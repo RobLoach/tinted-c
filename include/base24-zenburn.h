@@ -50,6 +50,7 @@ extern const tinted_scheme base24_zenburn;
 const tinted_scheme base24_zenburn = {
     .name = "Zenburn",
     .slug = "zenburn",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 63, .g = 63, .b = 63 },
         { .r = 77, .g = 77, .b = 77 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_cobalt_neon;
 const tinted_scheme base24_cobalt_neon = {
     .name = "Cobalt Neon",
     .slug = "cobalt-neon",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 20, .g = 40, .b = 56 },
         { .r = 20, .g = 38, .b = 48 },

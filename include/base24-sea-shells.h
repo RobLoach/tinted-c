@@ -50,6 +50,7 @@ extern const tinted_scheme base24_sea_shells;
 const tinted_scheme base24_sea_shells = {
     .name = "Sea Shells",
     .slug = "sea-shells",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 8, .g = 19, .b = 26 },
         { .r = 23, .g = 56, .b = 76 },

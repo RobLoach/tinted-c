@@ -50,6 +50,7 @@ extern const tinted_scheme base24_blazer;
 const tinted_scheme base24_blazer = {
     .name = "Blazer",
     .slug = "blazer",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 13, .g = 25, .b = 38 },
         { .r = 0, .g = 0, .b = 0 },

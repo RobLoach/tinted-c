@@ -50,6 +50,7 @@ extern const tinted_scheme base16_ocean;
 const tinted_scheme base16_ocean = {
     .name = "Ocean",
     .slug = "ocean",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 43, .g = 48, .b = 59 },
         { .r = 52, .g = 61, .b = 70 },

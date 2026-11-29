@@ -50,6 +50,7 @@ extern const tinted_scheme base16_material_darker;
 const tinted_scheme base16_material_darker = {
     .name = "Material Darker",
     .slug = "material-darker",
+    .author = "Nate Peterson",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 48, .g = 48, .b = 48 },

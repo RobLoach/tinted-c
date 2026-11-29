@@ -50,6 +50,7 @@ extern const tinted_scheme base16_decaf;
 const tinted_scheme base16_decaf = {
     .name = "Decaf",
     .slug = "decaf",
+    .author = "Alex Mirrington (https://github.com/alexmirrington)",
     .base = {
         { .r = 45, .g = 45, .b = 45 },
         { .r = 57, .g = 57, .b = 57 },

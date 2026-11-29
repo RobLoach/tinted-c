@@ -50,6 +50,7 @@ extern const tinted_scheme base16_snazzy;
 const tinted_scheme base16_snazzy = {
     .name = "Snazzy",
     .slug = "snazzy",
+    .author = "Chawye Hsu (https://github.com/chawyehsu), based on Hyper Snazzy Theme (https://github.com/sindresorhus/hyper-snazzy)",
     .base = {
         { .r = 40, .g = 42, .b = 54 },
         { .r = 52, .g = 53, .b = 62 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_embarcadero;
 const tinted_scheme base24_embarcadero = {
     .name = "Embarcadero",
     .slug = "embarcadero",
+    .author = "Thomas Leon Highbaugh",
     .base = {
         { .r = 37, .g = 42, .b = 47 },
         { .r = 67, .g = 71, .b = 76 },

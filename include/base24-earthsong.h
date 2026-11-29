@@ -50,6 +50,7 @@ extern const tinted_scheme base24_earthsong;
 const tinted_scheme base24_earthsong = {
     .name = "Earthsong",
     .slug = "earthsong",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 40, .g = 36, .b = 32 },
         { .r = 17, .g = 20, .b = 23 },

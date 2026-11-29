@@ -50,6 +50,7 @@ extern const tinted_scheme base16_arroz_con_dulce_dark;
 const tinted_scheme base16_arroz_con_dulce_dark = {
     .name = "Arroz con Dulce Dark",
     .slug = "arroz-con-dulce-dark",
+    .author = "Richard Martinez",
     .base = {
         { .r = 33, .g = 20, .b = 15 },
         { .r = 44, .g = 26, .b = 19 },

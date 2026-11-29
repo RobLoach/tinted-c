@@ -50,6 +50,7 @@ extern const tinted_scheme base16_eva_dim;
 const tinted_scheme base16_eva_dim = {
     .name = "Eva Dim",
     .slug = "eva-dim",
+    .author = "kjakapat (https://github.com/kjakapat)",
     .base = {
         { .r = 42, .g = 59, .b = 77 },
         { .r = 61, .g = 86, .b = 111 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_blueish;
 const tinted_scheme base16_blueish = {
     .name = "Blueish",
     .slug = "blueish",
+    .author = "Ben Mayoras",
     .base = {
         { .r = 24, .g = 36, .b = 48 },
         { .r = 36, .g = 60, .b = 84 },

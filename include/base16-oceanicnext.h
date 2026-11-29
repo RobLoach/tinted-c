@@ -50,6 +50,7 @@ extern const tinted_scheme base16_oceanicnext;
 const tinted_scheme base16_oceanicnext = {
     .name = "OceanicNext",
     .slug = "oceanicnext",
+    .author = "https://github.com/voronianski/oceanic-next-color-scheme",
     .base = {
         { .r = 27, .g = 43, .b = 52 },
         { .r = 52, .g = 61, .b = 70 },

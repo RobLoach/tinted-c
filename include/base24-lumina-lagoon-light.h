@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_lagoon_light;
 const tinted_scheme base24_lumina_lagoon_light = {
     .name = "Lumina Lagoon Light",
     .slug = "lumina-lagoon-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 233, .g = 250, .b = 250 },
         { .r = 225, .g = 244, .b = 244 },

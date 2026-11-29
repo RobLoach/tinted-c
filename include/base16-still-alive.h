@@ -50,6 +50,7 @@ extern const tinted_scheme base16_still_alive;
 const tinted_scheme base16_still_alive = {
     .name = "Still Alive",
     .slug = "still-alive",
+    .author = "Derrick McKee (derrick.mckee@gmail.com), Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 240, .g = 240, .b = 240 },
         { .r = 214, .g = 214, .b = 214 },

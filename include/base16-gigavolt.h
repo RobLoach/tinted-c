@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gigavolt;
 const tinted_scheme base16_gigavolt = {
     .name = "Gigavolt",
     .slug = "gigavolt",
+    .author = "Aidan Swope (http://github.com/Whillikers)",
     .base = {
         { .r = 32, .g = 33, .b = 38 },
         { .r = 45, .g = 48, .b = 61 },

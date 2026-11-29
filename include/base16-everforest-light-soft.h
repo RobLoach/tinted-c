@@ -50,6 +50,7 @@ extern const tinted_scheme base16_everforest_light_soft;
 const tinted_scheme base16_everforest_light_soft = {
     .name = "Everforest Light (Soft)",
     .slug = "everforest-light-soft",
+    .author = "Márcio Sobel (https://github.com/marciosobel)",
     .base = {
         { .r = 243, .g = 234, .b = 211 },
         { .r = 234, .g = 228, .b = 202 },

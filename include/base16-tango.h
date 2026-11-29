@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tango;
 const tinted_scheme base16_tango = {
     .name = "Tango",
     .slug = "tango",
+    .author = "@Schnouki, based on the Tango Desktop Project",
     .base = {
         { .r = 46, .g = 52, .b = 54 },
         { .r = 138, .g = 226, .b = 52 },

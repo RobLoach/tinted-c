@@ -50,6 +50,7 @@ extern const tinted_scheme base16_danqing_light;
 const tinted_scheme base16_danqing_light = {
     .name = "DanQing Light",
     .slug = "danqing-light",
+    .author = "Wenhan Zhu (Cosmos) (zhuwenhan950913@gmail.com)",
     .base = {
         { .r = 252, .g = 254, .b = 253 },
         { .r = 236, .g = 246, .b = 242 },

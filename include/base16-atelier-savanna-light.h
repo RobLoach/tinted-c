@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_savanna_light;
 const tinted_scheme base16_atelier_savanna_light = {
     .name = "Atelier Savanna Light",
     .slug = "atelier-savanna-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 236, .g = 244, .b = 238 },
         { .r = 223, .g = 231, .b = 226 },

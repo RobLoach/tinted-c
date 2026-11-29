@@ -50,6 +50,7 @@ extern const tinted_scheme base24_laser;
 const tinted_scheme base24_laser = {
     .name = "Laser",
     .slug = "laser",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 3, .g = 13, .b = 24 },
         { .r = 97, .g = 97, .b = 97 },

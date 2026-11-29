@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_heath_light;
 const tinted_scheme base16_atelier_heath_light = {
     .name = "Atelier Heath Light",
     .slug = "atelier-heath-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 247, .g = 243, .b = 247 },
         { .r = 216, .g = 202, .b = 216 },

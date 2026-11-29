@@ -50,6 +50,7 @@ extern const tinted_scheme base16_brewer;
 const tinted_scheme base16_brewer = {
     .name = "Brewer",
     .slug = "brewer",
+    .author = "Timothée Poisot (http://github.com/tpoisot)",
     .base = {
         { .r = 12, .g = 13, .b = 14 },
         { .r = 46, .g = 47, .b = 48 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_greenscreen;
 const tinted_scheme base16_greenscreen = {
     .name = "Green Screen",
     .slug = "greenscreen",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 0, .g = 17, .b = 0 },
         { .r = 0, .g = 51, .b = 0 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_shaman;
 const tinted_scheme base24_shaman = {
     .name = "Shaman",
     .slug = "shaman",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 16, .b = 20 },
         { .r = 1, .g = 32, .b = 38 },

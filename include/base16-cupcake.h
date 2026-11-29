@@ -50,6 +50,7 @@ extern const tinted_scheme base16_cupcake;
 const tinted_scheme base16_cupcake = {
     .name = "Cupcake",
     .slug = "cupcake",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 251, .g = 241, .b = 242 },
         { .r = 242, .g = 241, .b = 244 },

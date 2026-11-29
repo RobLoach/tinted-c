@@ -50,6 +50,7 @@ extern const tinted_scheme base16_flexoki_dark;
 const tinted_scheme base16_flexoki_dark = {
     .name = "Flexoki Dark",
     .slug = "flexoki-dark",
+    .author = "Steph Ango (https://github.com/kepano/flexoki)",
     .base = {
         { .r = 16, .g = 15, .b = 15 },
         { .r = 28, .g = 27, .b = 26 },

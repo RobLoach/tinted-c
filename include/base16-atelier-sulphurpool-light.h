@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_sulphurpool_light;
 const tinted_scheme base16_atelier_sulphurpool_light = {
     .name = "Atelier Sulphurpool Light",
     .slug = "atelier-sulphurpool-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 245, .g = 247, .b = 255 },
         { .r = 223, .g = 226, .b = 241 },

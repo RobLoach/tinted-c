@@ -50,6 +50,7 @@ extern const tinted_scheme base16_windows_highcontrast;
 const tinted_scheme base16_windows_highcontrast = {
     .name = "Windows High Contrast",
     .slug = "windows-highcontrast",
+    .author = "Fergus Collins (https://github.com/ferguscollins)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 28, .g = 28, .b = 28 },

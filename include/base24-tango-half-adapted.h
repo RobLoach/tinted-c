@@ -50,6 +50,7 @@ extern const tinted_scheme base24_tango_half_adapted;
 const tinted_scheme base24_tango_half_adapted = {
     .name = "Tango Half Adapted",
     .slug = "tango-half-adapted",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 254, .g = 255, .b = 255 },
         { .r = 241, .g = 241, .b = 241 },

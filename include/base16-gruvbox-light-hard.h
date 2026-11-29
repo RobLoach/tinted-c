@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gruvbox_light_hard;
 const tinted_scheme base16_gruvbox_light_hard = {
     .name = "Gruvbox light, hard",
     .slug = "gruvbox-light-hard",
+    .author = "Dawid Kurek (dawikur@gmail.com), morhetz (https://github.com/morhetz/gruvbox)",
     .base = {
         { .r = 249, .g = 245, .b = 215 },
         { .r = 235, .g = 219, .b = 178 },

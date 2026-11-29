@@ -50,6 +50,7 @@ extern const tinted_scheme base16_qualia;
 const tinted_scheme base16_qualia = {
     .name = "Qualia",
     .slug = "qualia",
+    .author = "isaacwhanson",
     .base = {
         { .r = 16, .g = 16, .b = 16 },
         { .r = 69, .g = 69, .b = 69 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_stella;
 const tinted_scheme base16_stella = {
     .name = "Stella",
     .slug = "stella",
+    .author = "Shrimpram",
     .base = {
         { .r = 43, .g = 33, .b = 60 },
         { .r = 54, .g = 43, .b = 72 },

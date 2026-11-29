@@ -50,6 +50,7 @@ extern const tinted_scheme base16_primer_light;
 const tinted_scheme base16_primer_light = {
     .name = "Primer Light",
     .slug = "primer-light",
+    .author = "Jimmy Lin",
     .base = {
         { .r = 250, .g = 251, .b = 252 },
         { .r = 225, .g = 228, .b = 232 },

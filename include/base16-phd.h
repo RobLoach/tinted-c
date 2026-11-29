@@ -50,6 +50,7 @@ extern const tinted_scheme base16_phd;
 const tinted_scheme base16_phd = {
     .name = "PhD",
     .slug = "phd",
+    .author = "Hennig Hasemann (http://leetless.de/vim.html)",
     .base = {
         { .r = 6, .g = 18, .b = 41 },
         { .r = 42, .g = 52, .b = 72 },

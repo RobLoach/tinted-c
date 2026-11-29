@@ -50,6 +50,7 @@ extern const tinted_scheme base16_darcula;
 const tinted_scheme base16_darcula = {
     .name = "Darcula",
     .slug = "darcula",
+    .author = "jetbrains",
     .base = {
         { .r = 43, .g = 43, .b = 43 },
         { .r = 50, .g = 50, .b = 50 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_jet_brains_darcula;
 const tinted_scheme base24_jet_brains_darcula = {
     .name = "Jet Brains Darcula",
     .slug = "jet-brains-darcula",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 32, .g = 32, .b = 32 },
         { .r = 0, .g = 0, .b = 0 },

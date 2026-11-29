@@ -50,6 +50,7 @@ extern const tinted_scheme base16_deep_oceanic_next;
 const tinted_scheme base16_deep_oceanic_next = {
     .name = "Deep Oceanic Next",
     .slug = "deep-oceanic-next",
+    .author = "spearkkk (https://github.com/spearkkk)",
     .base = {
         { .r = 0, .g = 28, .b = 31 },
         { .r = 0, .g = 41, .b = 49 },

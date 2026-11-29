@@ -50,6 +50,7 @@ extern const tinted_scheme base16_katy;
 const tinted_scheme base16_katy = {
     .name = "Katy",
     .slug = "katy",
+    .author = "George Essig (https://github.com/gessig)",
     .base = {
         { .r = 41, .g = 45, .b = 62 },
         { .r = 68, .g = 66, .b = 103 },

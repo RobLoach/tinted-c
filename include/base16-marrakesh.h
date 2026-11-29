@@ -50,6 +50,7 @@ extern const tinted_scheme base16_marrakesh;
 const tinted_scheme base16_marrakesh = {
     .name = "Marrakesh",
     .slug = "marrakesh",
+    .author = "Alexandre Gavioli (http://github.com/Alexx2/)",
     .base = {
         { .r = 32, .g = 22, .b = 2 },
         { .r = 48, .g = 46, .b = 0 },

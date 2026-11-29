@@ -50,6 +50,7 @@ extern const tinted_scheme base16_classic_dark;
 const tinted_scheme base16_classic_dark = {
     .name = "Classic Dark",
     .slug = "classic-dark",
+    .author = "Jason Heeris (http://heeris.id.au)",
     .base = {
         { .r = 21, .g = 21, .b = 21 },
         { .r = 32, .g = 32, .b = 32 },

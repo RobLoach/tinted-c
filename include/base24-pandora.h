@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pandora;
 const tinted_scheme base24_pandora = {
     .name = "Pandora",
     .slug = "pandora",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 19, .g = 29, .b = 66 },
         { .r = 0, .g = 0, .b = 0 },

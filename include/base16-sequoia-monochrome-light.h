@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sequoia_monochrome_light;
 const tinted_scheme base16_sequoia_monochrome_light = {
     .name = "Sequoia Monochrome Light",
     .slug = "sequoia-monochrome-light",
+    .author = "Micheal Andreuzza (https://michaelandreuzza.com/)",
     .base = {
         { .r = 237, .g = 238, .b = 242 },
         { .r = 226, .g = 227, .b = 232 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_one_dark;
 const tinted_scheme base24_one_dark = {
     .name = "One Dark",
     .slug = "one-dark",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 40, .g = 44, .b = 52 },
         { .r = 63, .g = 68, .b = 81 },

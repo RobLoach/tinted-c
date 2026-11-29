@@ -50,6 +50,7 @@ extern const tinted_scheme base24_thayer_bright;
 const tinted_scheme base24_thayer_bright = {
     .name = "Thayer Bright",
     .slug = "thayer-bright",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 27, .g = 29, .b = 30 },
         { .r = 27, .g = 29, .b = 30 },

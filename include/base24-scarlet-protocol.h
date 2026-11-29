@@ -50,6 +50,7 @@ extern const tinted_scheme base24_scarlet_protocol;
 const tinted_scheme base24_scarlet_protocol = {
     .name = "Scarlet Protocol",
     .slug = "scarlet-protocol",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 27, .g = 21, .b = 60 },
         { .r = 16, .g = 17, .b = 22 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_ashes;
 const tinted_scheme base16_ashes = {
     .name = "Ashes",
     .slug = "ashes",
+    .author = "Jannik Siebert (https://github.com/janniks)",
     .base = {
         { .r = 28, .g = 32, .b = 35 },
         { .r = 57, .g = 63, .b = 69 },

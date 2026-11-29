@@ -50,6 +50,7 @@ extern const tinted_scheme base16_dirtysea;
 const tinted_scheme base16_dirtysea = {
     .name = "dirtysea",
     .slug = "dirtysea",
+    .author = "Kahlil (Kal) Hodgson",
     .base = {
         { .r = 224, .g = 224, .b = 224 },
         { .r = 208, .g = 218, .b = 208 },

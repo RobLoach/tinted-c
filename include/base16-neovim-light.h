@@ -50,6 +50,7 @@ extern const tinted_scheme base16_neovim_light;
 const tinted_scheme base16_neovim_light = {
     .name = "Neovim Light",
     .slug = "neovim-light",
+    .author = "https://github.com/neovim/neovim/blob/master/src/nvim/highlight_group.c",
     .base = {
         { .r = 224, .g = 226, .b = 234 },
         { .r = 238, .g = 241, .b = 248 },

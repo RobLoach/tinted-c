@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sagelight;
 const tinted_scheme base16_sagelight = {
     .name = "Sagelight",
     .slug = "sagelight",
+    .author = "Carter Veldhuizen",
     .base = {
         { .r = 248, .g = 248, .b = 248 },
         { .r = 232, .g = 232, .b = 232 },

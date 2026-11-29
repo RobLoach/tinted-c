@@ -50,6 +50,7 @@ extern const tinted_scheme base16_kanagawa;
 const tinted_scheme base16_kanagawa = {
     .name = "Kanagawa",
     .slug = "kanagawa",
+    .author = "Tommaso Laurenzi (https://github.com/rebelot)",
     .base = {
         { .r = 31, .g = 31, .b = 40 },
         { .r = 22, .g = 22, .b = 29 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_solarized_light;
 const tinted_scheme base16_solarized_light = {
     .name = "Solarized Light",
     .slug = "solarized-light",
+    .author = "Ethan Schoonover (modified by aramisgithub)",
     .base = {
         { .r = 253, .g = 246, .b = 227 },
         { .r = 238, .g = 232, .b = 213 },

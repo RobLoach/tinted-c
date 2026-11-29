@@ -50,6 +50,7 @@ extern const tinted_scheme base16_nova;
 const tinted_scheme base16_nova = {
     .name = "Nova",
     .slug = "nova",
+    .author = "George Essig (https://github.com/gessig), Trevor D. Miller (https://trevordmiller.com)",
     .base = {
         { .r = 60, .g = 76, .b = 85 },
         { .r = 85, .g = 104, .b = 115 },

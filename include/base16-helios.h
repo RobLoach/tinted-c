@@ -50,6 +50,7 @@ extern const tinted_scheme base16_helios;
 const tinted_scheme base16_helios = {
     .name = "Helios",
     .slug = "helios",
+    .author = "Alex Meyer (https://github.com/reyemxela)",
     .base = {
         { .r = 29, .g = 32, .b = 33 },
         { .r = 56, .g = 60, .b = 62 },

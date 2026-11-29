@@ -50,6 +50,7 @@ extern const tinted_scheme base24_sleepy_hollow;
 const tinted_scheme base24_sleepy_hollow = {
     .name = "Sleepy Hollow",
     .slug = "sleepy-hollow",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 18, .g = 18, .b = 19 },
         { .r = 87, .g = 32, .b = 0 },

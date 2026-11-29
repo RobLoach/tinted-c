@@ -50,6 +50,7 @@ extern const tinted_scheme base16_shades_of_purple;
 const tinted_scheme base16_shades_of_purple = {
     .name = "Shades of Purple",
     .slug = "shades-of-purple",
+    .author = "Iolar Demartini Junior (http://github.com/demartini), based on Shades of Purple Theme (https://github.com/ahmadawais/shades-of-purple-vscode)",
     .base = {
         { .r = 30, .g = 30, .b = 63 },
         { .r = 67, .g = 212, .b = 38 },

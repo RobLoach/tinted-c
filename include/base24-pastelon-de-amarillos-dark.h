@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pastelon_de_amarillos_dark;
 const tinted_scheme base24_pastelon_de_amarillos_dark = {
     .name = "Pastelón de Amarillos Dark",
     .slug = "pastelon-de-amarillos-dark",
+    .author = "Richard Martinez (https://sonofmartinus.com)",
     .base = {
         { .r = 24, .g = 13, .b = 24 },
         { .r = 42, .g = 20, .b = 36 },

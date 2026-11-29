@@ -50,6 +50,7 @@ extern const tinted_scheme base24_floraverse;
 const tinted_scheme base24_floraverse = {
     .name = "Floraverse",
     .slug = "floraverse",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 14, .g = 12, .b = 21 },
         { .r = 8, .g = 0, .b = 46 },

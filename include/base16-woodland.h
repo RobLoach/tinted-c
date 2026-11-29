@@ -50,6 +50,7 @@ extern const tinted_scheme base16_woodland;
 const tinted_scheme base16_woodland = {
     .name = "Woodland",
     .slug = "woodland",
+    .author = "Jay Cornwall (https://jcornwall.com)",
     .base = {
         { .r = 35, .g = 30, .b = 24 },
         { .r = 48, .g = 43, .b = 37 },

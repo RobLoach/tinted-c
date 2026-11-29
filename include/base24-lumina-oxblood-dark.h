@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_oxblood_dark;
 const tinted_scheme base24_lumina_oxblood_dark = {
     .name = "Lumina Oxblood Dark",
     .slug = "lumina-oxblood-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 32, .g = 15, .b = 22 },
         { .r = 38, .g = 19, .b = 27 },

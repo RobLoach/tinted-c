@@ -50,6 +50,7 @@ extern const tinted_scheme base16_everforest_dark_medium;
 const tinted_scheme base16_everforest_dark_medium = {
     .name = "Everforest Dark Medium",
     .slug = "everforest-dark-medium",
+    .author = "Sainnhe Park (https://github.com/sainnhe)",
     .base = {
         { .r = 45, .g = 53, .b = 59 },
         { .r = 52, .g = 63, .b = 68 },

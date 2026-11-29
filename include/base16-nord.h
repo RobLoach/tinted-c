@@ -50,6 +50,7 @@ extern const tinted_scheme base16_nord;
 const tinted_scheme base16_nord = {
     .name = "Nord",
     .slug = "nord",
+    .author = "arcticicestudio",
     .base = {
         { .r = 46, .g = 52, .b = 64 },
         { .r = 59, .g = 66, .b = 82 },

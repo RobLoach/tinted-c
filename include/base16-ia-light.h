@@ -50,6 +50,7 @@ extern const tinted_scheme base16_ia_light;
 const tinted_scheme base16_ia_light = {
     .name = "iA Light",
     .slug = "ia-light",
+    .author = "iA Inc. (modified by aramisgithub)",
     .base = {
         { .r = 246, .g = 246, .b = 246 },
         { .r = 222, .g = 222, .b = 222 },

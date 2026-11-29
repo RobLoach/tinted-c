@@ -50,6 +50,7 @@ extern const tinted_scheme base24_catppuccin_mocha;
 const tinted_scheme base24_catppuccin_mocha = {
     .name = "Catppuccin Mocha",
     .slug = "catppuccin-mocha",
+    .author = "https://github.com/catppuccin/catppuccin",
     .base = {
         { .r = 30, .g = 30, .b = 46 },
         { .r = 24, .g = 24, .b = 37 },

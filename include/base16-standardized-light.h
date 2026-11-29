@@ -50,6 +50,7 @@ extern const tinted_scheme base16_standardized_light;
 const tinted_scheme base16_standardized_light = {
     .name = "standardized-light",
     .slug = "standardized-light",
+    .author = "ali (https://github.com/ali-githb/base16-standardized-scheme)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 238, .g = 238, .b = 238 },

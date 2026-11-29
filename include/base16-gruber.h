@@ -1,7 +1,7 @@
 /**
  * Base16 Gruber 
  *
- * @author Patel, Nimai &lt;nimai.m.patel@gmail.com&gt;, colors from www.github.com/rexim/gruber-darker-theme
+ * @author Patel, Nimai <nimai.m.patel@gmail.com>, colors from www.github.com/rexim/gruber-darker-theme
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Gruber scheme.
  *
- * @author Patel, Nimai &lt;nimai.m.patel@gmail.com&gt;, colors from www.github.com/rexim/gruber-darker-theme
+ * @author Patel, Nimai <nimai.m.patel@gmail.com>, colors from www.github.com/rexim/gruber-darker-theme
  */
 extern const tinted_scheme base16_gruber;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gruber;
 const tinted_scheme base16_gruber = {
     .name = "Gruber",
     .slug = "gruber",
+    .author = "Patel, Nimai <nimai.m.patel@gmail.com>, colors from www.github.com/rexim/gruber-darker-theme",
     .base = {
         { .r = 24, .g = 24, .b = 24 },
         { .r = 69, .g = 61, .b = 65 },

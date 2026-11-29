@@ -50,6 +50,7 @@ extern const tinted_scheme base24_0x96f;
 const tinted_scheme base24_0x96f = {
     .name = "0x96f",
     .slug = "0x96f",
+    .author = "Filip Janevski (https://0x96f.dev/theme)",
     .base = {
         { .r = 38, .g = 36, .b = 39 },
         { .r = 59, .g = 57, .b = 60 },

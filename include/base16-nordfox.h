@@ -50,6 +50,7 @@ extern const tinted_scheme base16_nordfox;
 const tinted_scheme base16_nordfox = {
     .name = "nordfox",
     .slug = "nordfox",
+    .author = "EdenEast (https://github.com/EdenEast)",
     .base = {
         { .r = 46, .g = 52, .b = 64 },
         { .r = 57, .g = 64, .b = 79 },

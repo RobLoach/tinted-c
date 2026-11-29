@@ -50,6 +50,7 @@ extern const tinted_scheme base16_flat;
 const tinted_scheme base16_flat = {
     .name = "Flat",
     .slug = "flat",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 44, .g = 62, .b = 80 },
         { .r = 52, .g = 73, .b = 94 },

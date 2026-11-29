@@ -50,6 +50,7 @@ extern const tinted_scheme base24_broadcast;
 const tinted_scheme base24_broadcast = {
     .name = "Broadcast",
     .slug = "broadcast",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 43, .g = 43, .b = 43 },
         { .r = 0, .g = 0, .b = 0 },

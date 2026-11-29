@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gruvbox_material_light_medium;
 const tinted_scheme base16_gruvbox_material_light_medium = {
     .name = "Gruvbox Material Light, Medium",
     .slug = "gruvbox-material-light-medium",
+    .author = "Mayush Kumar (https://github.com/MayushKumar), sainnhe (https://github.com/sainnhe/gruvbox-material-vscode)",
     .base = {
         { .r = 251, .g = 241, .b = 199 },
         { .r = 242, .g = 229, .b = 188 },

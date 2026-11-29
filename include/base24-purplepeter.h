@@ -50,6 +50,7 @@ extern const tinted_scheme base24_purplepeter;
 const tinted_scheme base24_purplepeter = {
     .name = "Purplepeter",
     .slug = "purplepeter",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 42, .g = 26, .b = 74 },
         { .r = 10, .g = 4, .b = 31 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_jellybeans;
 const tinted_scheme base16_jellybeans = {
     .name = "Jellybeans",
     .slug = "jellybeans",
+    .author = "FredHappyface (https://github.com/fredHappyface), converted to Base16 by https://github.com/nonetrix",
     .base = {
         { .r = 18, .g = 18, .b = 18 },
         { .r = 146, .g = 146, .b = 146 },

@@ -1,7 +1,7 @@
 /**
  * Base16 Lavense 
  *
- * @author Madeline Hashcube &lt;hashcube.dev&gt;
+ * @author Madeline Hashcube <hashcube.dev>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Lavense scheme.
  *
- * @author Madeline Hashcube &lt;hashcube.dev&gt;
+ * @author Madeline Hashcube <hashcube.dev>
  */
 extern const tinted_scheme base16_lavense;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_lavense;
 const tinted_scheme base16_lavense = {
     .name = "Lavense",
     .slug = "lavense",
+    .author = "Madeline Hashcube <hashcube.dev>",
     .base = {
         { .r = 76, .g = 20, .b = 62 },
         { .r = 91, .g = 31, .b = 75 },

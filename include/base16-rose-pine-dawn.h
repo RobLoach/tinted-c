@@ -1,7 +1,7 @@
 /**
  * Base16 Rosé Pine Dawn 
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Rosé Pine Dawn scheme.
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  */
 extern const tinted_scheme base16_rose_pine_dawn;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_rose_pine_dawn;
 const tinted_scheme base16_rose_pine_dawn = {
     .name = "Rosé Pine Dawn",
     .slug = "rose-pine-dawn",
+    .author = "Emilia Dunfelt <edun@dunfelt.se>",
     .base = {
         { .r = 250, .g = 244, .b = 237 },
         { .r = 255, .g = 250, .b = 243 },

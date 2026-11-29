@@ -50,6 +50,7 @@ extern const tinted_scheme base16_black_metal_gorgoroth;
 const tinted_scheme base16_black_metal_gorgoroth = {
     .name = "Black Metal (Gorgoroth)",
     .slug = "black-metal-gorgoroth",
+    .author = "metalelf0 (https://github.com/metalelf0)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 18, .g = 18, .b = 18 },

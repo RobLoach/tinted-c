@@ -50,6 +50,7 @@ extern const tinted_scheme base24_borland;
 const tinted_scheme base24_borland = {
     .name = "Borland",
     .slug = "borland",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 164 },
         { .r = 78, .g = 78, .b = 78 },

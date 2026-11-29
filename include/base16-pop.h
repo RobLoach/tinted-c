@@ -50,6 +50,7 @@ extern const tinted_scheme base16_pop;
 const tinted_scheme base16_pop = {
     .name = "Pop",
     .slug = "pop",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 32, .g = 32, .b = 32 },

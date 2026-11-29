@@ -50,6 +50,7 @@ extern const tinted_scheme base16_jabuti;
 const tinted_scheme base16_jabuti = {
     .name = "Jabuti",
     .slug = "jabuti",
+    .author = "https://github.com/notusknot",
     .base = {
         { .r = 41, .g = 42, .b = 55 },
         { .r = 52, .g = 53, .b = 69 },

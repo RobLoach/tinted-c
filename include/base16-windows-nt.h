@@ -50,6 +50,7 @@ extern const tinted_scheme base16_windows_nt;
 const tinted_scheme base16_windows_nt = {
     .name = "Windows NT",
     .slug = "windows-nt",
+    .author = "Fergus Collins (https://github.com/ferguscollins)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 42, .g = 42, .b = 42 },

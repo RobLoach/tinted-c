@@ -50,6 +50,7 @@ extern const tinted_scheme base24_challenger_deep;
 const tinted_scheme base24_challenger_deep = {
     .name = "Challenger Deep",
     .slug = "challenger-deep",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 30, .g = 28, .b = 49 },
         { .r = 20, .g = 17, .b = 39 },

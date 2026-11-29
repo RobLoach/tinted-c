@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sparky;
 const tinted_scheme base16_sparky = {
     .name = "Sparky",
     .slug = "sparky",
+    .author = "Leila Sother (https://github.com/mixcoac)",
     .base = {
         { .r = 7, .g = 43, .b = 49 },
         { .r = 0, .g = 49, .b = 60 },

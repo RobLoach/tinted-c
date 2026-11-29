@@ -50,6 +50,7 @@ extern const tinted_scheme base24_desert;
 const tinted_scheme base24_desert = {
     .name = "Desert",
     .slug = "desert",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 51, .g = 51, .b = 51 },
         { .r = 77, .g = 77, .b = 77 },

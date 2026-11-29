@@ -1,7 +1,7 @@
 /**
  * Base16 Brush Trees 
  *
- * @author Abraham White &lt;abelincoln.white@gmail.com&gt;
+ * @author Abraham White <abelincoln.white@gmail.com>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Brush Trees scheme.
  *
- * @author Abraham White &lt;abelincoln.white@gmail.com&gt;
+ * @author Abraham White <abelincoln.white@gmail.com>
  */
 extern const tinted_scheme base16_brushtrees;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_brushtrees;
 const tinted_scheme base16_brushtrees = {
     .name = "Brush Trees",
     .slug = "brushtrees",
+    .author = "Abraham White <abelincoln.white@gmail.com>",
     .base = {
         { .r = 227, .g = 239, .b = 239 },
         { .r = 201, .g = 219, .b = 220 },

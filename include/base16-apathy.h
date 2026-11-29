@@ -50,6 +50,7 @@ extern const tinted_scheme base16_apathy;
 const tinted_scheme base16_apathy = {
     .name = "Apathy",
     .slug = "apathy",
+    .author = "Jannik Siebert (https://github.com/janniks)",
     .base = {
         { .r = 3, .g = 26, .b = 22 },
         { .r = 11, .g = 52, .b = 45 },

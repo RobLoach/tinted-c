@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lab_fox;
 const tinted_scheme base24_lab_fox = {
     .name = "Lab Fox",
     .slug = "lab-fox",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 46, .g = 46, .b = 46 },
         { .r = 46, .g = 46, .b = 46 },

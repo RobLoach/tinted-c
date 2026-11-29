@@ -50,6 +50,7 @@ extern const tinted_scheme base24_mona_lisa;
 const tinted_scheme base24_mona_lisa = {
     .name = "Mona Lisa",
     .slug = "mona-lisa",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 17, .g = 11, .b = 13 },
         { .r = 52, .g = 26, .b = 13 },

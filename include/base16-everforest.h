@@ -50,6 +50,7 @@ extern const tinted_scheme base16_everforest;
 const tinted_scheme base16_everforest = {
     .name = "Everforest",
     .slug = "everforest",
+    .author = "Sainnhe Park (https://github.com/sainnhe)",
     .base = {
         { .r = 45, .g = 53, .b = 59 },
         { .r = 52, .g = 63, .b = 68 },

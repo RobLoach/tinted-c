@@ -50,6 +50,7 @@ extern const tinted_scheme base16_valua;
 const tinted_scheme base16_valua = {
     .name = "Valua",
     .slug = "valua",
+    .author = "Nonetrix (https://github.com/nonetrix)",
     .base = {
         { .r = 19, .g = 31, .b = 31 },
         { .r = 33, .g = 49, .b = 50 },

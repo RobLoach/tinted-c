@@ -50,6 +50,7 @@ extern const tinted_scheme base16_hardcore;
 const tinted_scheme base16_hardcore = {
     .name = "Hardcore",
     .slug = "hardcore",
+    .author = "Chris Caller",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 48, .g = 48, .b = 48 },

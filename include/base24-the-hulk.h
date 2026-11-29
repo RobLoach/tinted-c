@@ -50,6 +50,7 @@ extern const tinted_scheme base24_the_hulk;
 const tinted_scheme base24_the_hulk = {
     .name = "The Hulk",
     .slug = "the-hulk",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 27, .g = 29, .b = 30 },
         { .r = 27, .g = 29, .b = 30 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lavandula;
 const tinted_scheme base24_lavandula = {
     .name = "Lavandula",
     .slug = "lavandula",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 5, .g = 0, .b = 20 },
         { .r = 35, .g = 0, .b = 69 },

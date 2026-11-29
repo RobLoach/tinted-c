@@ -50,6 +50,7 @@ extern const tinted_scheme base24_molokai;
 const tinted_scheme base24_molokai = {
     .name = "Molokai",
     .slug = "molokai",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 18, .g = 18, .b = 18 },
         { .r = 18, .g = 18, .b = 18 },

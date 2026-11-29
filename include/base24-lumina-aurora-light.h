@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_aurora_light;
 const tinted_scheme base24_lumina_aurora_light = {
     .name = "Lumina Aurora Light",
     .slug = "lumina-aurora-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 242, .g = 250, .b = 249 },
         { .r = 233, .g = 244, .b = 243 },

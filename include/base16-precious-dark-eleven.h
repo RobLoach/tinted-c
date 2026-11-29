@@ -1,7 +1,7 @@
 /**
  * Base16 Precious Dark Eleven 
  *
- * @author 4lex4 &lt;4lex49@zoho.com&gt;
+ * @author 4lex4 <4lex49@zoho.com>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Precious Dark Eleven scheme.
  *
- * @author 4lex4 &lt;4lex49@zoho.com&gt;
+ * @author 4lex4 <4lex49@zoho.com>
  */
 extern const tinted_scheme base16_precious_dark_eleven;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_precious_dark_eleven;
 const tinted_scheme base16_precious_dark_eleven = {
     .name = "Precious Dark Eleven",
     .slug = "precious-dark-eleven",
+    .author = "4lex4 <4lex49@zoho.com>",
     .base = {
         { .r = 28, .g = 30, .b = 32 },
         { .r = 41, .g = 43, .b = 45 },

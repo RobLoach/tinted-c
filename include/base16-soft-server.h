@@ -50,6 +50,7 @@ extern const tinted_scheme base16_soft_server;
 const tinted_scheme base16_soft_server = {
     .name = "Soft Server",
     .slug = "soft-server",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 30, .b = 42 },
         { .r = 44, .g = 39, .b = 55 },

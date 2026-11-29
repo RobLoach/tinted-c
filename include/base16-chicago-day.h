@@ -1,7 +1,7 @@
 /**
  * Base16 Chicago Day 
  *
- * @author Wendell, Ryan &lt;ryanjwendell@gmail.com&gt;
+ * @author Wendell, Ryan <ryanjwendell@gmail.com>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Chicago Day scheme.
  *
- * @author Wendell, Ryan &lt;ryanjwendell@gmail.com&gt;
+ * @author Wendell, Ryan <ryanjwendell@gmail.com>
  */
 extern const tinted_scheme base16_chicago_day;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_chicago_day;
 const tinted_scheme base16_chicago_day = {
     .name = "Chicago Day",
     .slug = "chicago-day",
+    .author = "Wendell, Ryan <ryanjwendell@gmail.com>",
     .base = {
         { .r = 232, .g = 240, .b = 234 },
         { .r = 209, .g = 224, .b = 215 },

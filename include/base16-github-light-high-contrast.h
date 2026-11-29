@@ -50,6 +50,7 @@ extern const tinted_scheme base16_github_light_high_contrast;
 const tinted_scheme base16_github_light_high_contrast = {
     .name = "Github Light High Contrast",
     .slug = "github-light-high-contrast",
+    .author = "Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 246, .g = 248, .b = 250 },

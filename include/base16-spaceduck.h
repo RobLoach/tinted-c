@@ -50,6 +50,7 @@ extern const tinted_scheme base16_spaceduck;
 const tinted_scheme base16_spaceduck = {
     .name = "Spaceduck",
     .slug = "spaceduck",
+    .author = "Guillermo Rodriguez (https://github.com/pineapplegiant), packaged by Gabriel Fontes (https://github.com/Misterio77)",
     .base = {
         { .r = 22, .g = 23, .b = 45 },
         { .r = 27, .g = 28, .b = 54 },

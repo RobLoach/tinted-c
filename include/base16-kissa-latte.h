@@ -50,6 +50,7 @@ extern const tinted_scheme base16_kissa_latte;
 const tinted_scheme base16_kissa_latte = {
     .name = "Kissa Latte",
     .slug = "kissa-latte",
+    .author = "rwendell (https://github.com/rwendell/kissa)",
     .base = {
         { .r = 245, .g = 244, .b = 240 },
         { .r = 232, .g = 231, .b = 227 },

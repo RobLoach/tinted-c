@@ -50,6 +50,7 @@ extern const tinted_scheme base16_material_vivid;
 const tinted_scheme base16_material_vivid = {
     .name = "Material Vivid",
     .slug = "material-vivid",
+    .author = "joshyrobot",
     .base = {
         { .r = 32, .g = 33, .b = 36 },
         { .r = 39, .g = 41, .b = 44 },

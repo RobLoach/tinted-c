@@ -50,6 +50,7 @@ extern const tinted_scheme base16_fruit_soda;
 const tinted_scheme base16_fruit_soda = {
     .name = "Fruit Soda",
     .slug = "fruit-soda",
+    .author = "jozip",
     .base = {
         { .r = 241, .g = 236, .b = 241 },
         { .r = 224, .g = 222, .b = 224 },

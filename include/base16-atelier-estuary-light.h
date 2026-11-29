@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_estuary_light;
 const tinted_scheme base16_atelier_estuary_light = {
     .name = "Atelier Estuary Light",
     .slug = "atelier-estuary-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 244, .g = 243, .b = 236 },
         { .r = 231, .g = 230, .b = 223 },

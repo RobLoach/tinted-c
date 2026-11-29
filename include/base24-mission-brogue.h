@@ -50,6 +50,7 @@ extern const tinted_scheme base24_mission_brogue;
 const tinted_scheme base24_mission_brogue = {
     .name = "Mission Brogue",
     .slug = "mission-brogue",
+    .author = "Thomas Leon Highbaugh",
     .base = {
         { .r = 40, .g = 49, .b = 57 },
         { .r = 59, .g = 73, .b = 84 },

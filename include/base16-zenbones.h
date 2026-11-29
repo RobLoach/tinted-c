@@ -50,6 +50,7 @@ extern const tinted_scheme base16_zenbones;
 const tinted_scheme base16_zenbones = {
     .name = "Zenbones",
     .slug = "zenbones",
+    .author = "mcchrish",
     .base = {
         { .r = 25, .g = 25, .b = 25 },
         { .r = 222, .g = 110, .b = 124 },

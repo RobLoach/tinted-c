@@ -50,6 +50,7 @@ extern const tinted_scheme base16_default_dark;
 const tinted_scheme base16_default_dark = {
     .name = "Default Dark",
     .slug = "default-dark",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 24, .g = 24, .b = 24 },
         { .r = 40, .g = 40, .b = 40 },

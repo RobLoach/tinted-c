@@ -50,6 +50,7 @@ extern const tinted_scheme base24_red_planet;
 const tinted_scheme base24_red_planet = {
     .name = "Red Planet",
     .slug = "red-planet",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 34, .g = 34, .b = 34 },
         { .r = 32, .g = 31, .b = 31 },

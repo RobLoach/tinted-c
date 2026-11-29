@@ -50,6 +50,7 @@ extern const tinted_scheme base16_x;
 const tinted_scheme base16_x = {
     .name = "X",
     .slug = "x",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 5, .g = 5, .b = 5 },
         { .r = 22, .g = 22, .b = 22 },

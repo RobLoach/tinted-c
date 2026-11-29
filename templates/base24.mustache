@@ -1,7 +1,7 @@
 /**
- * Base24 {{scheme-name}} {{scheme-description}}
+ * Base24 {{{scheme-name}}} {{{scheme-description}}}
  *
- * @author {{scheme-author}}
+ * @author {{{scheme-author}}}
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -35,9 +35,9 @@
 #define BASE24_{{scheme-slug-underscored}}_H__
 
 /**
- * The Base24 {{scheme-name}} scheme.
+ * The Base24 {{{scheme-name}}} scheme.
  *
- * @author {{scheme-author}}
+ * @author {{{scheme-author}}}
  */
 extern const tinted_scheme base24_{{scheme-slug-underscored}};
 
@@ -48,8 +48,9 @@ extern const tinted_scheme base24_{{scheme-slug-underscored}};
 #define BASE24_{{scheme-slug-underscored}}_IMPLEMENTATION_ONCE
 
 const tinted_scheme base24_{{scheme-slug-underscored}} = {
-    .name = "{{scheme-name}}",
+    .name = "{{{scheme-name}}}",
     .slug = "{{scheme-slug}}",
+    .author = "{{{scheme-author}}}",
     .base = {
         { .r = {{base00-rgb-r}}, .g = {{base00-rgb-g}}, .b = {{base00-rgb-b}} },
         { .r = {{base01-rgb-r}}, .g = {{base01-rgb-g}}, .b = {{base01-rgb-b}} },

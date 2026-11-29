@@ -50,6 +50,7 @@ extern const tinted_scheme base16_kanagawa_dragon;
 const tinted_scheme base16_kanagawa_dragon = {
     .name = "Kanagawa Dragon",
     .slug = "kanagawa-dragon",
+    .author = "Stefan Weigl-Bosker (https://github.com/sweiglbosker), Tommaso Laurenzi (https://github.com/rebelot/kanagawa.nvim)",
     .base = {
         { .r = 24, .g = 22, .b = 22 },
         { .r = 40, .g = 39, .b = 39 },

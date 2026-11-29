@@ -50,6 +50,7 @@ extern const tinted_scheme base16_google_dark;
 const tinted_scheme base16_google_dark = {
     .name = "Google Dark",
     .slug = "google-dark",
+    .author = "Seth Wright (http://sethawright.com)",
     .base = {
         { .r = 29, .g = 31, .b = 33 },
         { .r = 40, .g = 42, .b = 46 },

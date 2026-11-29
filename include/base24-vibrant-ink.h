@@ -50,6 +50,7 @@ extern const tinted_scheme base24_vibrant_ink;
 const tinted_scheme base24_vibrant_ink = {
     .name = "Vibrant Ink",
     .slug = "vibrant-ink",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 135, .g = 135, .b = 135 },

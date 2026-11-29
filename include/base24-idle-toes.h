@@ -50,6 +50,7 @@ extern const tinted_scheme base24_idle_toes;
 const tinted_scheme base24_idle_toes = {
     .name = "Idle Toes",
     .slug = "idle-toes",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 50, .g = 50, .b = 50 },
         { .r = 50, .g = 50, .b = 50 },

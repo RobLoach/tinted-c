@@ -50,6 +50,7 @@ extern const tinted_scheme base16_material_palenight;
 const tinted_scheme base16_material_palenight = {
     .name = "Material Palenight",
     .slug = "material-palenight",
+    .author = "Nate Peterson",
     .base = {
         { .r = 41, .g = 45, .b = 62 },
         { .r = 68, .g = 66, .b = 103 },

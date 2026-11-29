@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_plateau_light;
 const tinted_scheme base16_atelier_plateau_light = {
     .name = "Atelier Plateau Light",
     .slug = "atelier-plateau-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 244, .g = 236, .b = 236 },
         { .r = 231, .g = 223, .b = 223 },

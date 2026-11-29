@@ -50,6 +50,7 @@ extern const tinted_scheme base16_hopscotch;
 const tinted_scheme base16_hopscotch = {
     .name = "Hopscotch",
     .slug = "hopscotch",
+    .author = "Jan T. Sott",
     .base = {
         { .r = 50, .g = 41, .b = 49 },
         { .r = 67, .g = 59, .b = 66 },

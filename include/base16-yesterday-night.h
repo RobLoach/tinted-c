@@ -50,6 +50,7 @@ extern const tinted_scheme base16_yesterday_night;
 const tinted_scheme base16_yesterday_night = {
     .name = "Yesterday Night",
     .slug = "yesterday-night",
+    .author = "FroZnShiva (https://github.com/FroZnShiva)",
     .base = {
         { .r = 52, .g = 61, .b = 70 },
         { .r = 79, .g = 91, .b = 102 },

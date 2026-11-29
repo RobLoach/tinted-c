@@ -50,6 +50,7 @@ extern const tinted_scheme base16_materia;
 const tinted_scheme base16_materia = {
     .name = "Materia",
     .slug = "materia",
+    .author = "Defman21",
     .base = {
         { .r = 38, .g = 50, .b = 56 },
         { .r = 44, .g = 57, .b = 63 },

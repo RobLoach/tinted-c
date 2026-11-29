@@ -50,6 +50,7 @@ extern const tinted_scheme base16_unikitty_reversible;
 const tinted_scheme base16_unikitty_reversible = {
     .name = "Unikitty Reversible",
     .slug = "unikitty-reversible",
+    .author = "Josh W Lewis (@joshwlewis)",
     .base = {
         { .r = 46, .g = 42, .b = 49 },
         { .r = 75, .g = 72, .b = 78 },

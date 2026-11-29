@@ -50,6 +50,7 @@ extern const tinted_scheme base16_silk_dark;
 const tinted_scheme base16_silk_dark = {
     .name = "Silk Dark",
     .slug = "silk-dark",
+    .author = "Gabriel Fontes (https://github.com/Misterio77)",
     .base = {
         { .r = 14, .g = 60, .b = 70 },
         { .r = 29, .g = 73, .b = 78 },

@@ -19,6 +19,9 @@ int main(void) {
     assert(color_sum(&base16_dracula) == 40 + 42 + 54);
     assert(tinted8_catppuccin_mocha.name != NULL);
 
+    /* The author, without HTML escaping. */
+    assert(strcmp(base16_dracula.author, "clach04 (https://github.com/clach04)") == 0);
+
     /* The slug and variant. */
     assert(strcmp(base16_dracula.slug, "dracula") == 0);
     assert(base16_dracula.variant == TINTED_VARIANT_DARK);

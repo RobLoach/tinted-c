@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tokyo_night_storm;
 const tinted_scheme base16_tokyo_night_storm = {
     .name = "Tokyo Night Storm",
     .slug = "tokyo-night-storm",
+    .author = "Michaël Ball",
     .base = {
         { .r = 36, .g = 40, .b = 59 },
         { .r = 22, .g = 22, .b = 30 },

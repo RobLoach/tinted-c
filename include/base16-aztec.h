@@ -50,6 +50,7 @@ extern const tinted_scheme base16_aztec;
 const tinted_scheme base16_aztec = {
     .name = "Aztec",
     .slug = "aztec",
+    .author = "TheNeverMan (github.com/TheNeverMan)",
     .base = {
         { .r = 16, .g = 22, .b = 0 },
         { .r = 26, .g = 30, .b = 1 },

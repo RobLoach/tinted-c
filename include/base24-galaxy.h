@@ -50,6 +50,7 @@ extern const tinted_scheme base24_galaxy;
 const tinted_scheme base24_galaxy = {
     .name = "Galaxy",
     .slug = "galaxy",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 28, .g = 40, .b = 54 },
         { .r = 0, .g = 0, .b = 0 },

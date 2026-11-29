@@ -50,6 +50,7 @@ extern const tinted_scheme base24_japanesque;
 const tinted_scheme base24_japanesque = {
     .name = "Japanesque",
     .slug = "japanesque",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 29, .g = 29, .b = 29 },
         { .r = 52, .g = 56, .b = 53 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_tomorrow_night;
 const tinted_scheme base24_tomorrow_night = {
     .name = "Tomorrow Night",
     .slug = "tomorrow-night",
+    .author = "Cody Buell (https://github.com/codybuell)",
     .base = {
         { .r = 29, .g = 31, .b = 33 },
         { .r = 40, .g = 42, .b = 46 },

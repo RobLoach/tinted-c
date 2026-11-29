@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ataerm;
 const tinted_scheme base24_ataerm = {
     .name = "Aftertaerm",
     .slug = "ataerm",
+    .author = "Radek Polasek (https://github.com/radekp31), based on Taerminal by cozywigwam",
     .base = {
         { .r = 38, .g = 40, .b = 42 },
         { .r = 48, .g = 50, .b = 52 },

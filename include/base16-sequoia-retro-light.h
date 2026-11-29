@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sequoia_retro_light;
 const tinted_scheme base16_sequoia_retro_light = {
     .name = "Sequoia Retro Light",
     .slug = "sequoia-retro-light",
+    .author = "Micheal Andreuzza (https://michaelandreuzza.com/)",
     .base = {
         { .r = 237, .g = 238, .b = 242 },
         { .r = 226, .g = 227, .b = 232 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_adventure_time;
 const tinted_scheme base24_adventure_time = {
     .name = "Adventure Time",
     .slug = "adventure-time",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 30, .g = 28, .b = 68 },
         { .r = 5, .g = 4, .b = 4 },

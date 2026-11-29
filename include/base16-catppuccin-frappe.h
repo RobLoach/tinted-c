@@ -50,6 +50,7 @@ extern const tinted_scheme base16_catppuccin_frappe;
 const tinted_scheme base16_catppuccin_frappe = {
     .name = "Catppuccin Frappe",
     .slug = "catppuccin-frappe",
+    .author = "https://github.com/catppuccin/catppuccin",
     .base = {
         { .r = 48, .g = 52, .b = 70 },
         { .r = 41, .g = 44, .b = 60 },

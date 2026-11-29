@@ -50,6 +50,7 @@ extern const tinted_scheme base16_helsinki;
 const tinted_scheme base16_helsinki = {
     .name = "Helsinki",
     .slug = "helsinki",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 248, .g = 250, .b = 254 },
         { .r = 237, .g = 238, .b = 241 },

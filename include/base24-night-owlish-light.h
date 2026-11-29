@@ -50,6 +50,7 @@ extern const tinted_scheme base24_night_owlish_light;
 const tinted_scheme base24_night_owlish_light = {
     .name = "Night Owlish Light",
     .slug = "night-owlish-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 229, .g = 230, .b = 230 },

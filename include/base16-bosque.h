@@ -50,6 +50,7 @@ extern const tinted_scheme base16_bosque;
 const tinted_scheme base16_bosque = {
     .name = "Bosque",
     .slug = "bosque",
+    .author = "Teshre",
     .base = {
         { .r = 14, .g = 20, .b = 16 },
         { .r = 22, .g = 33, .b = 26 },

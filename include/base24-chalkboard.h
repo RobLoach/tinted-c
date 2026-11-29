@@ -50,6 +50,7 @@ extern const tinted_scheme base24_chalkboard;
 const tinted_scheme base24_chalkboard = {
     .name = "Chalkboard",
     .slug = "chalkboard",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 41, .g = 38, .b = 47 },
         { .r = 0, .g = 0, .b = 0 },

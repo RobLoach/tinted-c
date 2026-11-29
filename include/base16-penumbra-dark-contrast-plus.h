@@ -50,6 +50,7 @@ extern const tinted_scheme base16_penumbra_dark_contrast_plus;
 const tinted_scheme base16_penumbra_dark_contrast_plus = {
     .name = "Penumbra Dark Contrast Plus",
     .slug = "penumbra-dark-contrast-plus",
+    .author = "Neal McKee (https://github.com/nealmckee/penumbra)",
     .base = {
         { .r = 29, .g = 32, .b = 36 },
         { .r = 41, .g = 43, .b = 48 },

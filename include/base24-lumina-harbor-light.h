@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_harbor_light;
 const tinted_scheme base24_lumina_harbor_light = {
     .name = "Lumina Harbor Light",
     .slug = "lumina-harbor-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 251, .g = 245, .b = 236 },
         { .r = 246, .g = 238, .b = 225 },

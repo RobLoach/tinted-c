@@ -50,6 +50,7 @@ extern const tinted_scheme base16_stranger_theme_the_lab;
 const tinted_scheme base16_stranger_theme_the_lab = {
     .name = "Stranger Theme The Lab",
     .slug = "stranger-theme-the-lab",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 26, .g = 29, .b = 38 },
         { .r = 46, .g = 49, .b = 58 },

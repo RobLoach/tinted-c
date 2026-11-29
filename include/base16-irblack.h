@@ -50,6 +50,7 @@ extern const tinted_scheme base16_irblack;
 const tinted_scheme base16_irblack = {
     .name = "IR Black",
     .slug = "irblack",
+    .author = "Timothée Poisot (http://timotheepoisot.fr)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 36, .g = 36, .b = 34 },

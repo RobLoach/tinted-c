@@ -50,6 +50,7 @@ extern const tinted_scheme base16_purpledream;
 const tinted_scheme base16_purpledream = {
     .name = "Purpledream",
     .slug = "purpledream",
+    .author = "malet",
     .base = {
         { .r = 16, .g = 5, .b = 16 },
         { .r = 48, .g = 32, .b = 48 },

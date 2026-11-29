@@ -50,6 +50,7 @@ extern const tinted_scheme base24_wez;
 const tinted_scheme base24_wez = {
     .name = "Wez",
     .slug = "wez",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 0, .g = 0, .b = 0 },

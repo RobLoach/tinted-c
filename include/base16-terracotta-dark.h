@@ -50,6 +50,7 @@ extern const tinted_scheme base16_terracotta_dark;
 const tinted_scheme base16_terracotta_dark = {
     .name = "Terracotta Dark",
     .slug = "terracotta-dark",
+    .author = "Alexander Rossell Hayes (https://github.com/rossellhayes)",
     .base = {
         { .r = 36, .g = 29, .b = 26 },
         { .r = 54, .g = 43, .b = 39 },

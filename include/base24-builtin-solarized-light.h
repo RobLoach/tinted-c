@@ -50,6 +50,7 @@ extern const tinted_scheme base24_builtin_solarized_light;
 const tinted_scheme base24_builtin_solarized_light = {
     .name = "Builtin Solarized Light",
     .slug = "builtin-solarized-light",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 253, .g = 246, .b = 227 },
         { .r = 7, .g = 54, .b = 66 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_pico;
 const tinted_scheme base16_pico = {
     .name = "Pico",
     .slug = "pico",
+    .author = "PICO-8 (http://www.lexaloffle.com/pico-8.php)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 29, .g = 43, .b = 83 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_railscasts;
 const tinted_scheme base16_railscasts = {
     .name = "Railscasts",
     .slug = "railscasts",
+    .author = "Ryan Bates (http://railscasts.com)",
     .base = {
         { .r = 43, .g = 43, .b = 43 },
         { .r = 39, .g = 41, .b = 53 },

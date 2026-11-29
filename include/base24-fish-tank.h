@@ -50,6 +50,7 @@ extern const tinted_scheme base24_fish_tank;
 const tinted_scheme base24_fish_tank = {
     .name = "Fish Tank",
     .slug = "fish-tank",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 34, .g = 36, .b = 54 },
         { .r = 3, .g = 6, .b = 60 },

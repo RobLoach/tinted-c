@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_olive_light;
 const tinted_scheme base24_lumina_olive_light = {
     .name = "Lumina Olive Light",
     .slug = "lumina-olive-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 247, .g = 246, .b = 229 },
         { .r = 240, .g = 239, .b = 224 },

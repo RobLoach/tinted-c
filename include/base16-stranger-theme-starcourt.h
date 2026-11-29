@@ -50,6 +50,7 @@ extern const tinted_scheme base16_stranger_theme_starcourt;
 const tinted_scheme base16_stranger_theme_starcourt = {
     .name = "Stranger Theme Starcourt",
     .slug = "stranger-theme-starcourt",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 26, .g = 26, .b = 46 },
         { .r = 46, .g = 46, .b = 66 },

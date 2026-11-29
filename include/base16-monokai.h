@@ -50,6 +50,7 @@ extern const tinted_scheme base16_monokai;
 const tinted_scheme base16_monokai = {
     .name = "Monokai",
     .slug = "monokai",
+    .author = "Wimer Hazenberg (http://www.monokai.nl)",
     .base = {
         { .r = 39, .g = 40, .b = 34 },
         { .r = 56, .g = 56, .b = 48 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_summerfruit_light;
 const tinted_scheme base16_summerfruit_light = {
     .name = "Summerfruit Light",
     .slug = "summerfruit-light",
+    .author = "Christopher Corley (http://christop.club/)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 224, .g = 224, .b = 224 },

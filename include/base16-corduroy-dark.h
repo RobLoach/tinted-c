@@ -50,6 +50,7 @@ extern const tinted_scheme base16_corduroy_dark;
 const tinted_scheme base16_corduroy_dark = {
     .name = "Corduroy Dark",
     .slug = "corduroy-dark",
+    .author = "taysatte (https://github.com/taysatte)",
     .base = {
         { .r = 20, .g = 16, .b = 22 },
         { .r = 27, .g = 21, .b = 30 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tomorrow;
 const tinted_scheme base16_tomorrow = {
     .name = "Tomorrow",
     .slug = "tomorrow",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 224, .g = 224, .b = 224 },

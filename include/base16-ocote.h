@@ -50,6 +50,7 @@ extern const tinted_scheme base16_ocote;
 const tinted_scheme base16_ocote = {
     .name = "Ocote",
     .slug = "ocote",
+    .author = "Teshre",
     .base = {
         { .r = 20, .g = 16, .b = 12 },
         { .r = 33, .g = 27, .b = 19 },

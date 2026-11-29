@@ -50,6 +50,7 @@ extern const tinted_scheme base24_alien_blood;
 const tinted_scheme base24_alien_blood = {
     .name = "Alien Blood",
     .slug = "alien-blood",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 15, .g = 22, .b = 15 },
         { .r = 17, .g = 38, .b = 21 },

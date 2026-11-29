@@ -50,6 +50,7 @@ extern const tinted_scheme base16_moonlight;
 const tinted_scheme base16_moonlight = {
     .name = "Moonlight",
     .slug = "moonlight",
+    .author = "Jeremy Swinarton (https://github.com/jswinarton)",
     .base = {
         { .r = 33, .g = 35, .b = 55 },
         { .r = 64, .g = 60, .b = 100 },

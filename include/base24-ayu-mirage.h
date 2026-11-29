@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ayu_mirage;
 const tinted_scheme base24_ayu_mirage = {
     .name = "Ayu Mirage",
     .slug = "ayu-mirage",
+    .author = "Tinted Theming (https://github.com/tinted-theming), Ayu Theme (https://github.com/ayu-theme)",
     .base = {
         { .r = 31, .g = 36, .b = 48 },
         { .r = 36, .g = 41, .b = 54 },

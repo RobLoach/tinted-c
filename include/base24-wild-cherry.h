@@ -50,6 +50,7 @@ extern const tinted_scheme base24_wild_cherry;
 const tinted_scheme base24_wild_cherry = {
     .name = "Wild Cherry",
     .slug = "wild-cherry",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 31, .g = 22, .b = 38 },
         { .r = 0, .g = 5, .b = 6 },

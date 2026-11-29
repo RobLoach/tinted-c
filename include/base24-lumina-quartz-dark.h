@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_quartz_dark;
 const tinted_scheme base24_lumina_quartz_dark = {
     .name = "Lumina Quartz Dark",
     .slug = "lumina-quartz-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 22, .g = 23, .b = 25 },
         { .r = 26, .g = 28, .b = 30 },

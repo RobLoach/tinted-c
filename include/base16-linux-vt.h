@@ -50,6 +50,7 @@ extern const tinted_scheme base16_linux_vt;
 const tinted_scheme base16_linux_vt = {
     .name = "Linux VT",
     .slug = "linux-vt",
+    .author = "j-c-m (https://github.com/j-c-m/)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 51, .g = 51, .b = 51 },

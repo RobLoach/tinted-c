@@ -50,6 +50,7 @@ extern const tinted_scheme base16_equilibrium_dark;
 const tinted_scheme base16_equilibrium_dark = {
     .name = "Equilibrium Dark",
     .slug = "equilibrium-dark",
+    .author = "Carlo Abelli",
     .base = {
         { .r = 12, .g = 17, .b = 24 },
         { .r = 24, .g = 28, .b = 34 },

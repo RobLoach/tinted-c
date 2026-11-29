@@ -50,6 +50,7 @@ extern const tinted_scheme base24_alucard;
 const tinted_scheme base24_alucard = {
     .name = "Alucard",
     .slug = "alucard",
+    .author = "clach04 (https://github.com/clach04)",
     .base = {
         { .r = 255, .g = 251, .b = 235 },
         { .r = 206, .g = 204, .b = 192 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_charcoal_dark;
 const tinted_scheme base16_charcoal_dark = {
     .name = "Charcoal Dark",
     .slug = "charcoal-dark",
+    .author = "Mubin Muhammad (https://github.com/mubin6th)",
     .base = {
         { .r = 15, .g = 11, .b = 5 },
         { .r = 35, .g = 27, .b = 14 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_eldritch;
 const tinted_scheme base16_eldritch = {
     .name = "Eldritch",
     .slug = "eldritch",
+    .author = "https://github.com/eldritch-theme",
     .base = {
         { .r = 33, .g = 35, .b = 55 },
         { .r = 50, .g = 52, .b = 73 },

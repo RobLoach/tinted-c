@@ -50,6 +50,7 @@ extern const tinted_scheme base16_vice;
 const tinted_scheme base16_vice = {
     .name = "vice",
     .slug = "vice",
+    .author = "Thomas Leon Highbaugh thighbaugh@zoho.com",
     .base = {
         { .r = 23, .g = 25, .b = 30 },
         { .r = 34, .g = 38, .b = 45 },

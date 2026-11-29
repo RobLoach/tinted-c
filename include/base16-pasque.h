@@ -50,6 +50,7 @@ extern const tinted_scheme base16_pasque;
 const tinted_scheme base16_pasque = {
     .name = "Pasque",
     .slug = "pasque",
+    .author = "Gabriel Fontes (https://github.com/Misterio77)",
     .base = {
         { .r = 39, .g = 28, .b = 58 },
         { .r = 16, .g = 3, .b = 35 },

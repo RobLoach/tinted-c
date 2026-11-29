@@ -50,6 +50,7 @@ extern const tinted_scheme base24_argonaut;
 const tinted_scheme base24_argonaut = {
     .name = "Argonaut",
     .slug = "argonaut",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 13, .g = 15, .b = 24 },
         { .r = 34, .g = 34, .b = 34 },

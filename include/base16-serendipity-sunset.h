@@ -50,6 +50,7 @@ extern const tinted_scheme base16_serendipity_sunset;
 const tinted_scheme base16_serendipity_sunset = {
     .name = "Serendipity Sunset",
     .slug = "serendipity-sunset",
+    .author = "Micheal Andreuzza (https://michaelandreuzza.com/)",
     .base = {
         { .r = 32, .g = 34, .b = 49 },
         { .r = 39, .g = 41, .b = 56 },

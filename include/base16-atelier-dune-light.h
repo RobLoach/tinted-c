@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_dune_light;
 const tinted_scheme base16_atelier_dune_light = {
     .name = "Atelier Dune Light",
     .slug = "atelier-dune-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 254, .g = 251, .b = 236 },
         { .r = 232, .g = 228, .b = 207 },

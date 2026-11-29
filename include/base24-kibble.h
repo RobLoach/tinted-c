@@ -50,6 +50,7 @@ extern const tinted_scheme base24_kibble;
 const tinted_scheme base24_kibble = {
     .name = "Kibble",
     .slug = "kibble",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 14, .g = 16, .b = 10 },
         { .r = 77, .g = 77, .b = 77 },

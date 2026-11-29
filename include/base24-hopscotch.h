@@ -50,6 +50,7 @@ extern const tinted_scheme base24_hopscotch;
 const tinted_scheme base24_hopscotch = {
     .name = "Hopscotch",
     .slug = "hopscotch",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 50, .g = 41, .b = 49 },
         { .r = 50, .g = 41, .b = 49 },

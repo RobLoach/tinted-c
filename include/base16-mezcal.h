@@ -50,6 +50,7 @@ extern const tinted_scheme base16_mezcal;
 const tinted_scheme base16_mezcal = {
     .name = "Mezcal",
     .slug = "mezcal",
+    .author = "Teshre",
     .base = {
         { .r = 19, .g = 17, .b = 14 },
         { .r = 34, .g = 31, .b = 20 },

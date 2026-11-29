@@ -44,6 +44,7 @@ int main() {
         assert(tinted_schemes[i]->name != NULL);
         assert(tinted_schemes[i]->system == 16 || tinted_schemes[i]->system == 24);
         assert(tinted_schemes[i]->slug != NULL && tinted_schemes[i]->slug[0] != 0);
+        assert(tinted_schemes[i]->author != NULL);
         assert(tinted_schemes[i]->variant == TINTED_VARIANT_DARK || tinted_schemes[i]->variant == TINTED_VARIANT_LIGHT);
     }
     printf("Schemes: %d\n", TINTED_COUNT);

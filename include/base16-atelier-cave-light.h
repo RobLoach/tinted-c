@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_cave_light;
 const tinted_scheme base16_atelier_cave_light = {
     .name = "Atelier Cave Light",
     .slug = "atelier-cave-light",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 239, .g = 236, .b = 244 },
         { .r = 226, .g = 223, .b = 231 },

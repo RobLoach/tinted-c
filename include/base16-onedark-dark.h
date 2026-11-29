@@ -50,6 +50,7 @@ extern const tinted_scheme base16_onedark_dark;
 const tinted_scheme base16_onedark_dark = {
     .name = "OneDark Dark",
     .slug = "onedark-dark",
+    .author = "olimorris (https://github.com/olimorris)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 28, .g = 31, .b = 36 },

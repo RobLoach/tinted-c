@@ -1,7 +1,7 @@
 /**
  * Base16 Rosé Pine Moon 
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Rosé Pine Moon scheme.
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  */
 extern const tinted_scheme base16_rose_pine_moon;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_rose_pine_moon;
 const tinted_scheme base16_rose_pine_moon = {
     .name = "Rosé Pine Moon",
     .slug = "rose-pine-moon",
+    .author = "Emilia Dunfelt <edun@dunfelt.se>",
     .base = {
         { .r = 35, .g = 33, .b = 54 },
         { .r = 42, .g = 39, .b = 63 },

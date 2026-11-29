@@ -50,6 +50,7 @@ extern const tinted_scheme base16_oxocarbon_dark;
 const tinted_scheme base16_oxocarbon_dark = {
     .name = "Oxocarbon Dark",
     .slug = "oxocarbon-dark",
+    .author = "shaunsingh/IBM, Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 22, .g = 22, .b = 22 },
         { .r = 38, .g = 38, .b = 38 },

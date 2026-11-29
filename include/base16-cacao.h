@@ -50,6 +50,7 @@ extern const tinted_scheme base16_cacao;
 const tinted_scheme base16_cacao = {
     .name = "Cacao",
     .slug = "cacao",
+    .author = "Teshre",
     .base = {
         { .r = 22, .g = 15, .b = 12 },
         { .r = 36, .g = 25, .b = 19 },

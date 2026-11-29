@@ -50,6 +50,7 @@ extern const tinted_scheme base24_firefox_dev;
 const tinted_scheme base24_firefox_dev = {
     .name = "Firefox Dev",
     .slug = "firefox-dev",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 14, .g = 16, .b = 17 },
         { .r = 0, .g = 39, .b = 49 },

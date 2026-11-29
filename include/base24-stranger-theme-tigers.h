@@ -50,6 +50,7 @@ extern const tinted_scheme base24_stranger_theme_tigers;
 const tinted_scheme base24_stranger_theme_tigers = {
     .name = "Stranger Theme Tigers",
     .slug = "stranger-theme-tigers",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 24, .g = 30, .b = 24 },
         { .r = 44, .g = 50, .b = 44 },

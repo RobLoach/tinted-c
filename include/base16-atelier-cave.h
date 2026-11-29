@@ -50,6 +50,7 @@ extern const tinted_scheme base16_atelier_cave;
 const tinted_scheme base16_atelier_cave = {
     .name = "Atelier Cave",
     .slug = "atelier-cave",
+    .author = "Bram de Haan (http://atelierbramdehaan.nl)",
     .base = {
         { .r = 25, .g = 23, .b = 28 },
         { .r = 38, .g = 35, .b = 42 },

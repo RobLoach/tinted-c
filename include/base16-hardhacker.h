@@ -50,6 +50,7 @@ extern const tinted_scheme base16_hardhacker;
 const tinted_scheme base16_hardhacker = {
     .name = "Hardhacker",
     .slug = "hardhacker",
+    .author = "fe2-Nyxar, based on the https://github.com/hardhackerlabs",
     .base = {
         { .r = 33, .g = 30, .b = 42 },
         { .r = 44, .g = 39, .b = 55 },

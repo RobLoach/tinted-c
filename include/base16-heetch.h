@@ -50,6 +50,7 @@ extern const tinted_scheme base16_heetch;
 const tinted_scheme base16_heetch = {
     .name = "Heetch Dark",
     .slug = "heetch",
+    .author = "Geoffrey Teale (tealeg@gmail.com)",
     .base = {
         { .r = 25, .g = 1, .b = 52 },
         { .r = 57, .g = 37, .b = 81 },

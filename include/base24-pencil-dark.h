@@ -50,6 +50,7 @@ extern const tinted_scheme base24_pencil_dark;
 const tinted_scheme base24_pencil_dark = {
     .name = "Pencil Dark",
     .slug = "pencil-dark",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 33, .g = 33, .b = 33 },

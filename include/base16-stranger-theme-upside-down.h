@@ -50,6 +50,7 @@ extern const tinted_scheme base16_stranger_theme_upside_down;
 const tinted_scheme base16_stranger_theme_upside_down = {
     .name = "Stranger Theme Upside Down",
     .slug = "stranger-theme-upside-down",
+    .author = "Stranger Theme (https://github.com/stranger-theme/stranger-theme)",
     .base = {
         { .r = 13, .g = 17, .b = 23 },
         { .r = 33, .g = 37, .b = 43 },

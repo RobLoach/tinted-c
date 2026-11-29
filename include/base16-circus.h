@@ -50,6 +50,7 @@ extern const tinted_scheme base16_circus;
 const tinted_scheme base16_circus = {
     .name = "Circus",
     .slug = "circus",
+    .author = "Stephan Boyer (https://github.com/stepchowfun) and Esther Wang (https://github.com/ewang12)",
     .base = {
         { .r = 25, .g = 25, .b = 25 },
         { .r = 32, .g = 32, .b = 32 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_treehouse;
 const tinted_scheme base24_treehouse = {
     .name = "Treehouse",
     .slug = "treehouse",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 25, .g = 25, .b = 25 },
         { .r = 50, .g = 18, .b = 0 },

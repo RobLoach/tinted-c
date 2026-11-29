@@ -50,6 +50,7 @@ extern const tinted_scheme base16_shapeshifter;
 const tinted_scheme base16_shapeshifter = {
     .name = "Shapeshifter",
     .slug = "shapeshifter",
+    .author = "Tyler Benziger (http://tybenz.com)",
     .base = {
         { .r = 249, .g = 249, .b = 249 },
         { .r = 224, .g = 224, .b = 224 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_dusk_light;
 const tinted_scheme base24_lumina_dusk_light = {
     .name = "Lumina Dusk Light",
     .slug = "lumina-dusk-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 246, .g = 243, .b = 254 },
         { .r = 240, .g = 236, .b = 250 },

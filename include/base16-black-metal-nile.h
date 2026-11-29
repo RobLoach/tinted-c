@@ -50,6 +50,7 @@ extern const tinted_scheme base16_black_metal_nile;
 const tinted_scheme base16_black_metal_nile = {
     .name = "Black Metal (Nile)",
     .slug = "black-metal-nile",
+    .author = "metalelf0 (https://github.com/metalelf0)",
     .base = {
         { .r = 0, .g = 0, .b = 0 },
         { .r = 18, .g = 18, .b = 18 },

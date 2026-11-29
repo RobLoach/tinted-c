@@ -50,6 +50,7 @@ extern const tinted_scheme base16_ia_dark;
 const tinted_scheme base16_ia_dark = {
     .name = "iA Dark",
     .slug = "ia-dark",
+    .author = "iA Inc. (modified by aramisgithub)",
     .base = {
         { .r = 26, .g = 26, .b = 26 },
         { .r = 34, .g = 34, .b = 34 },

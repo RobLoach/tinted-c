@@ -50,6 +50,7 @@ extern const tinted_scheme base24_solarized_dark_higher_contrast;
 const tinted_scheme base24_solarized_dark_higher_contrast = {
     .name = "Solarized Dark Higher Contrast",
     .slug = "solarized-dark-higher-contrast",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 0, .g = 30, .b = 38 },
         { .r = 0, .g = 39, .b = 49 },

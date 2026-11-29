@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sequoia_retro_dark;
 const tinted_scheme base16_sequoia_retro_dark = {
     .name = "Sequoia Retro Dark",
     .slug = "sequoia-retro-dark",
+    .author = "Micheal Andreuzza (https://michaelandreuzza.com/)",
     .base = {
         { .r = 15, .g = 16, .b = 20 },
         { .r = 17, .g = 18, .b = 22 },

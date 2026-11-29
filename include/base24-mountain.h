@@ -50,6 +50,7 @@ extern const tinted_scheme base24_mountain;
 const tinted_scheme base24_mountain = {
     .name = "Mountain",
     .slug = "mountain",
+    .author = "Stefan Weigl-Bosker (https://github.com/sweiglbosker), based on Mountain Theme (https://github.com/mountain-theme/Mountain)",
     .base = {
         { .r = 15, .g = 15, .b = 15 },
         { .r = 25, .g = 25, .b = 25 },

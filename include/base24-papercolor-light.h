@@ -50,6 +50,7 @@ extern const tinted_scheme base24_papercolor_light;
 const tinted_scheme base24_papercolor_light = {
     .name = "PaperColor Light",
     .slug = "papercolor-light",
+    .author = "Nguyen Nguyen (https://github.com/NLKNguyen/papercolor-theme)",
     .base = {
         { .r = 238, .g = 238, .b = 238 },
         { .r = 228, .g = 228, .b = 228 },

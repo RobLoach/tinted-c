@@ -50,6 +50,7 @@ extern const tinted_scheme base16_rebecca;
 const tinted_scheme base16_rebecca = {
     .name = "Rebecca",
     .slug = "rebecca",
+    .author = "Victor Borja (http://github.com/vic) based on Rebecca Theme (http://github.com/vic/rebecca-theme)",
     .base = {
         { .r = 41, .g = 42, .b = 68 },
         { .r = 102, .g = 51, .b = 153 },

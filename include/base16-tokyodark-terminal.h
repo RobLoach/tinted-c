@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tokyodark_terminal;
 const tinted_scheme base16_tokyodark_terminal = {
     .name = "Tokyodark Terminal",
     .slug = "tokyodark-terminal",
+    .author = "Tiagovla (https://github.com/tiagovla/)",
     .base = {
         { .r = 17, .g = 18, .b = 29 },
         { .r = 26, .g = 27, .b = 42 },

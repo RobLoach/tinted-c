@@ -50,6 +50,7 @@ extern const tinted_scheme base24_nocturnal_winter;
 const tinted_scheme base24_nocturnal_winter = {
     .name = "Nocturnal Winter",
     .slug = "nocturnal-winter",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 13, .g = 13, .b = 23 },
         { .r = 76, .g = 76, .b = 76 },

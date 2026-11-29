@@ -50,6 +50,7 @@ extern const tinted_scheme base24_dracula;
 const tinted_scheme base24_dracula = {
     .name = "Dracula",
     .slug = "dracula",
+    .author = "clach04 (https://github.com/clach04)",
     .base = {
         { .r = 40, .g = 42, .b = 54 },
         { .r = 33, .g = 34, .b = 44 },

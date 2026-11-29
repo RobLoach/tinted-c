@@ -50,6 +50,7 @@ extern const tinted_scheme base16_edge_dark;
 const tinted_scheme base16_edge_dark = {
     .name = "Edge Dark",
     .slug = "edge-dark",
+    .author = "cjayross (https://github.com/cjayross), Tinted Theming (https://github.com/tinted-theming)",
     .base = {
         { .r = 38, .g = 39, .b = 41 },
         { .r = 49, .g = 50, .b = 53 },

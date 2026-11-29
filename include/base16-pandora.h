@@ -50,6 +50,7 @@ extern const tinted_scheme base16_pandora;
 const tinted_scheme base16_pandora = {
     .name = "pandora",
     .slug = "pandora",
+    .author = "Cassandra Fox",
     .base = {
         { .r = 19, .g = 18, .b = 19 },
         { .r = 47, .g = 24, .b = 35 },

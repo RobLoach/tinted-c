@@ -50,6 +50,7 @@ extern const tinted_scheme base16_swamp_dark;
 const tinted_scheme base16_swamp_dark = {
     .name = "Swamp Dark",
     .slug = "swamp-dark",
+    .author = "Masroof Maindak (https://github.com/masroof-maindak)",
     .base = {
         { .r = 36, .g = 32, .b = 21 },
         { .r = 58, .g = 49, .b = 36 },

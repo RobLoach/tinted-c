@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_canopy_dark;
 const tinted_scheme base24_lumina_canopy_dark = {
     .name = "Lumina Canopy Dark",
     .slug = "lumina-canopy-dark",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 12, .g = 27, .b = 16 },
         { .r = 15, .g = 32, .b = 20 },

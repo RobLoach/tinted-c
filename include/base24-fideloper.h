@@ -50,6 +50,7 @@ extern const tinted_scheme base24_fideloper;
 const tinted_scheme base24_fideloper = {
     .name = "Fideloper",
     .slug = "fideloper",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 40, .g = 47, .b = 50 },
         { .r = 40, .g = 47, .b = 50 },

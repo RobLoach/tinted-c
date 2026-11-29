@@ -50,6 +50,7 @@ extern const tinted_scheme base16_cerulean_signal_light;
 const tinted_scheme base16_cerulean_signal_light = {
     .name = "Cerulean Signal Light",
     .slug = "cerulean-signal-light",
+    .author = "Aaron Colichia (https://aaron.colichia.org/)",
     .base = {
         { .r = 247, .g = 249, .b = 252 },
         { .r = 238, .g = 244, .b = 251 },

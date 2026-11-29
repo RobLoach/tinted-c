@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gruvbox_dark;
 const tinted_scheme base16_gruvbox_dark = {
     .name = "Gruvbox dark",
     .slug = "gruvbox-dark",
+    .author = "Tinted Theming (https://github.com/tinted-theming), morhetz (https://github.com/morhetz/gruvbox)",
     .base = {
         { .r = 40, .g = 40, .b = 40 },
         { .r = 60, .g = 56, .b = 54 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_windows_95_light;
 const tinted_scheme base16_windows_95_light = {
     .name = "Windows 95 Light",
     .slug = "windows-95-light",
+    .author = "Fergus Collins (https://github.com/ferguscollins)",
     .base = {
         { .r = 252, .g = 252, .b = 252 },
         { .r = 224, .g = 224, .b = 224 },

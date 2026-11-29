@@ -1,7 +1,7 @@
 /**
  * Base16 Precious Light White 
  *
- * @author 4lex4 &lt;4lex49@zoho.com&gt;
+ * @author 4lex4 <4lex49@zoho.com>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Precious Light White scheme.
  *
- * @author 4lex4 &lt;4lex49@zoho.com&gt;
+ * @author 4lex4 <4lex49@zoho.com>
  */
 extern const tinted_scheme base16_precious_light_white;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_precious_light_white;
 const tinted_scheme base16_precious_light_white = {
     .name = "Precious Light White",
     .slug = "precious-light-white",
+    .author = "4lex4 <4lex49@zoho.com>",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 237, .g = 237, .b = 237 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_charcoal_light;
 const tinted_scheme base16_charcoal_light = {
     .name = "Charcoal Light",
     .slug = "charcoal-light",
+    .author = "Mubin Muhammad (https://github.com/mubin6th)",
     .base = {
         { .r = 202, .g = 189, .b = 160 },
         { .r = 188, .g = 173, .b = 140 },

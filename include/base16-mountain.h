@@ -50,6 +50,7 @@ extern const tinted_scheme base16_mountain;
 const tinted_scheme base16_mountain = {
     .name = "Mountain",
     .slug = "mountain",
+    .author = "gnsfujiwara (https://github.com/gnsfujiwara)",
     .base = {
         { .r = 15, .g = 15, .b = 15 },
         { .r = 25, .g = 25, .b = 25 },

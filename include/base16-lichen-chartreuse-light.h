@@ -50,6 +50,7 @@ extern const tinted_scheme base16_lichen_chartreuse_light;
 const tinted_scheme base16_lichen_chartreuse_light = {
     .name = "Lichen Chartreuse Light",
     .slug = "lichen-chartreuse-light",
+    .author = "Aaron Colichia (https://aaron.colichia.org/)",
     .base = {
         { .r = 245, .g = 247, .b = 242 },
         { .r = 236, .g = 239, .b = 231 },

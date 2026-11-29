@@ -50,6 +50,7 @@ extern const tinted_scheme base24_jackie_brown;
 const tinted_scheme base24_jackie_brown = {
     .name = "Jackie Brown",
     .slug = "jackie-brown",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 44, .g = 28, .b = 21 },
         { .r = 44, .g = 29, .b = 22 },

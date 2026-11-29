@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lahabana;
 const tinted_scheme base24_lahabana = {
     .name = "Lahabana",
     .slug = "lahabana",
+    .author = "xscriptor (https://github.com/xscriptor)",
     .base = {
         { .r = 25, .g = 25, .b = 26 },
         { .r = 41, .g = 40, .b = 42 },

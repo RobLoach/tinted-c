@@ -50,6 +50,7 @@ extern const tinted_scheme base24_later_this_evening;
 const tinted_scheme base24_later_this_evening = {
     .name = "Later This Evening",
     .slug = "later-this-evening",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 33, .b = 33 },
         { .r = 49, .g = 49, .b = 49 },

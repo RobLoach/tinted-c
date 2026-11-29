@@ -50,6 +50,7 @@ extern const tinted_scheme base24_framer;
 const tinted_scheme base24_framer = {
     .name = "Framer",
     .slug = "framer",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 17, .g = 17, .b = 17 },
         { .r = 20, .g = 20, .b = 20 },

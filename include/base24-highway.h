@@ -50,6 +50,7 @@ extern const tinted_scheme base24_highway;
 const tinted_scheme base24_highway = {
     .name = "Highway",
     .slug = "highway",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 33, .g = 34, .b = 36 },
         { .r = 0, .g = 0, .b = 0 },

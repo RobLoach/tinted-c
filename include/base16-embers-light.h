@@ -50,6 +50,7 @@ extern const tinted_scheme base16_embers_light;
 const tinted_scheme base16_embers_light = {
     .name = "Embers Light",
     .slug = "embers-light",
+    .author = "Jannik Siebert (https://github.com/janniks)",
     .base = {
         { .r = 219, .g = 214, .b = 209 },
         { .r = 190, .g = 182, .b = 174 },

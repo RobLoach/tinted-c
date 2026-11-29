@@ -50,6 +50,7 @@ extern const tinted_scheme base16_boo_shnickle;
 const tinted_scheme base16_boo_shnickle = {
     .name = "boo-shnickle",
     .slug = "boo-shnickle",
+    .author = "boo-shnickle (@boo_shnickle)",
     .base = {
         { .r = 25, .g = 25, .b = 20 },
         { .r = 58, .g = 58, .b = 46 },

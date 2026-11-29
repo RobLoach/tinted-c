@@ -50,6 +50,7 @@ extern const tinted_scheme base16_nebula;
 const tinted_scheme base16_nebula = {
     .name = "Nebula",
     .slug = "nebula",
+    .author = "Gabriel Fontes (https://github.com/Misterio77)",
     .base = {
         { .r = 34, .g = 39, .b = 59 },
         { .r = 65, .g = 79, .b = 96 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_porple;
 const tinted_scheme base16_porple = {
     .name = "Porple",
     .slug = "porple",
+    .author = "Niek den Breeje (https://github.com/AuditeMarlow)",
     .base = {
         { .r = 41, .g = 44, .b = 54 },
         { .r = 51, .g = 51, .b = 68 },

@@ -54,6 +54,7 @@ extern const tinted_scheme base16_ascendancy;
 const tinted_scheme base16_ascendancy = {
     .name = "Ascendancy",
     .slug = "ascendancy",
+    .author = "EmergentMind (https://github.com/emergentmind/ascendancy-scheme)",
     .base = {
         { .r = 40, .g = 40, .b = 40 },
         { .r = 33, .g = 47, .b = 61 },

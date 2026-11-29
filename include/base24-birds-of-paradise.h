@@ -50,6 +50,7 @@ extern const tinted_scheme base24_birds_of_paradise;
 const tinted_scheme base24_birds_of_paradise = {
     .name = "Birds Of Paradise",
     .slug = "birds-of-paradise",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 42, .g = 30, .b = 29 },
         { .r = 87, .g = 61, .b = 37 },

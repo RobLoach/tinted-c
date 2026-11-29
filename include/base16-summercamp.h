@@ -50,6 +50,7 @@ extern const tinted_scheme base16_summercamp;
 const tinted_scheme base16_summercamp = {
     .name = "summercamp",
     .slug = "summercamp",
+    .author = "zoe firi (zoefiri.github.io)",
     .base = {
         { .r = 28, .g = 24, .b = 16 },
         { .r = 42, .g = 38, .b = 28 },

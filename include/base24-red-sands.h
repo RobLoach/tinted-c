@@ -50,6 +50,7 @@ extern const tinted_scheme base24_red_sands;
 const tinted_scheme base24_red_sands = {
     .name = "Red Sands",
     .slug = "red-sands",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 121, .g = 36, .b = 30 },
         { .r = 0, .g = 0, .b = 0 },

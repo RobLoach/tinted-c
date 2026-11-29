@@ -50,6 +50,7 @@ extern const tinted_scheme base16_darktooth;
 const tinted_scheme base16_darktooth = {
     .name = "Darktooth",
     .slug = "darktooth",
+    .author = "Jason Milkins (https://github.com/jasonm23)",
     .base = {
         { .r = 29, .g = 32, .b = 33 },
         { .r = 50, .g = 48, .b = 47 },

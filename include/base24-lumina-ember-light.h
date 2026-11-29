@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_ember_light;
 const tinted_scheme base24_lumina_ember_light = {
     .name = "Lumina Ember Light",
     .slug = "lumina-ember-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 249, .g = 244, .b = 234 },
         { .r = 244, .g = 237, .b = 223 },

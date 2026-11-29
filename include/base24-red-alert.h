@@ -50,6 +50,7 @@ extern const tinted_scheme base24_red_alert;
 const tinted_scheme base24_red_alert = {
     .name = "Red Alert",
     .slug = "red-alert",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 118, .g = 36, .b = 35 },
         { .r = 0, .g = 0, .b = 0 },

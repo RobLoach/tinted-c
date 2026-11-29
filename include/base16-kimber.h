@@ -50,6 +50,7 @@ extern const tinted_scheme base16_kimber;
 const tinted_scheme base16_kimber = {
     .name = "Kimber",
     .slug = "kimber",
+    .author = "Mishka Nguyen (https://github.com/akhsiM)",
     .base = {
         { .r = 34, .g = 34, .b = 34 },
         { .r = 49, .g = 49, .b = 49 },

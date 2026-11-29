@@ -50,6 +50,7 @@ extern const tinted_scheme base16_mexico_light;
 const tinted_scheme base16_mexico_light = {
     .name = "Mexico Light",
     .slug = "mexico-light",
+    .author = "Sheldon Johnson",
     .base = {
         { .r = 248, .g = 248, .b = 248 },
         { .r = 232, .g = 232, .b = 232 },

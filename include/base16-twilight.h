@@ -50,6 +50,7 @@ extern const tinted_scheme base16_twilight;
 const tinted_scheme base16_twilight = {
     .name = "Twilight",
     .slug = "twilight",
+    .author = "David Hart (https://github.com/hartbit)",
     .base = {
         { .r = 30, .g = 30, .b = 30 },
         { .r = 50, .g = 53, .b = 55 },

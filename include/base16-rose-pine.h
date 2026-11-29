@@ -1,7 +1,7 @@
 /**
  * Base16 Rosé Pine 
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Rosé Pine scheme.
  *
- * @author Emilia Dunfelt &lt;edun@dunfelt.se&gt;
+ * @author Emilia Dunfelt <edun@dunfelt.se>
  */
 extern const tinted_scheme base16_rose_pine;
 
@@ -50,6 +50,7 @@ extern const tinted_scheme base16_rose_pine;
 const tinted_scheme base16_rose_pine = {
     .name = "Rosé Pine",
     .slug = "rose-pine",
+    .author = "Emilia Dunfelt <edun@dunfelt.se>",
     .base = {
         { .r = 25, .g = 23, .b = 36 },
         { .r = 31, .g = 29, .b = 46 },

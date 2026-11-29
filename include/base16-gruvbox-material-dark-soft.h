@@ -50,6 +50,7 @@ extern const tinted_scheme base16_gruvbox_material_dark_soft;
 const tinted_scheme base16_gruvbox_material_dark_soft = {
     .name = "Gruvbox Material Dark, Soft",
     .slug = "gruvbox-material-dark-soft",
+    .author = "Mayush Kumar (https://github.com/MayushKumar), sainnhe (https://github.com/sainnhe/gruvbox-material-vscode)",
     .base = {
         { .r = 50, .g = 48, .b = 47 },
         { .r = 60, .g = 56, .b = 54 },

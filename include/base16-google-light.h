@@ -50,6 +50,7 @@ extern const tinted_scheme base16_google_light;
 const tinted_scheme base16_google_light = {
     .name = "Google Light",
     .slug = "google-light",
+    .author = "Seth Wright (http://sethawright.com)",
     .base = {
         { .r = 255, .g = 255, .b = 255 },
         { .r = 224, .g = 224, .b = 224 },

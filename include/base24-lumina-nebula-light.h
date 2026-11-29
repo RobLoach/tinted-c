@@ -50,6 +50,7 @@ extern const tinted_scheme base24_lumina_nebula_light;
 const tinted_scheme base24_lumina_nebula_light = {
     .name = "Lumina Nebula Light",
     .slug = "lumina-nebula-light",
+    .author = "Razik Ikhlef (https://github.com/RazikSF)",
     .base = {
         { .r = 248, .g = 244, .b = 255 },
         { .r = 242, .g = 237, .b = 251 },

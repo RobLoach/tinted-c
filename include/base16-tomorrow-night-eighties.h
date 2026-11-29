@@ -50,6 +50,7 @@ extern const tinted_scheme base16_tomorrow_night_eighties;
 const tinted_scheme base16_tomorrow_night_eighties = {
     .name = "Tomorrow Night Eighties",
     .slug = "tomorrow-night-eighties",
+    .author = "Chris Kempson (http://chriskempson.com)",
     .base = {
         { .r = 45, .g = 45, .b = 45 },
         { .r = 57, .g = 57, .b = 57 },

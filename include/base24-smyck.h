@@ -50,6 +50,7 @@ extern const tinted_scheme base24_smyck;
 const tinted_scheme base24_smyck = {
     .name = "Smyck",
     .slug = "smyck",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 27, .g = 27, .b = 27 },
         { .r = 0, .g = 0, .b = 0 },

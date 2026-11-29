@@ -50,6 +50,7 @@ extern const tinted_scheme base24_front_end_delight;
 const tinted_scheme base24_front_end_delight = {
     .name = "Front End Delight",
     .slug = "front-end-delight",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 27, .g = 27, .b = 29 },
         { .r = 36, .g = 36, .b = 38 },

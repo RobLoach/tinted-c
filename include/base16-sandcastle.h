@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sandcastle;
 const tinted_scheme base16_sandcastle = {
     .name = "Sandcastle",
     .slug = "sandcastle",
+    .author = "George Essig (https://github.com/gessig)",
     .base = {
         { .r = 40, .g = 44, .b = 52 },
         { .r = 44, .g = 50, .b = 59 },

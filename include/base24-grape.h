@@ -50,6 +50,7 @@ extern const tinted_scheme base24_grape;
 const tinted_scheme base24_grape = {
     .name = "Grape",
     .slug = "grape",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 22, .g = 20, .b = 35 },
         { .r = 45, .g = 40, .b = 62 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_da_one_sea;
 const tinted_scheme base16_da_one_sea = {
     .name = "Da One Sea",
     .slug = "da-one-sea",
+    .author = "NNB (https://github.com/NNBnh)",
     .base = {
         { .r = 34, .g = 39, .b = 61 },
         { .r = 55, .g = 64, .b = 89 },

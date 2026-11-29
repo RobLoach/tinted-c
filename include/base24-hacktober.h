@@ -50,6 +50,7 @@ extern const tinted_scheme base24_hacktober;
 const tinted_scheme base24_hacktober = {
     .name = "Hacktober",
     .slug = "hacktober",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 20, .g = 20, .b = 20 },
         { .r = 25, .g = 25, .b = 24 },

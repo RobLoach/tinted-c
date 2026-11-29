@@ -50,6 +50,7 @@ extern const tinted_scheme base16_sakura;
 const tinted_scheme base16_sakura = {
     .name = "Sakura",
     .slug = "sakura",
+    .author = "Misterio77 (http://github.com/Misterio77)",
     .base = {
         { .r = 254, .g = 237, .b = 243 },
         { .r = 248, .g = 226, .b = 231 },

@@ -50,6 +50,7 @@ extern const tinted_scheme base16_apprentice;
 const tinted_scheme base16_apprentice = {
     .name = "Apprentice",
     .slug = "apprentice",
+    .author = "Romain Lafourcade (https://github.com/romainl)",
     .base = {
         { .r = 38, .g = 38, .b = 38 },
         { .r = 48, .g = 48, .b = 48 },

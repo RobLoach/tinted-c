@@ -50,6 +50,7 @@ extern const tinted_scheme base24_ubuntu;
 const tinted_scheme base24_ubuntu = {
     .name = "Ubuntu",
     .slug = "ubuntu",
+    .author = "FredHappyface (https://github.com/fredHappyface)",
     .base = {
         { .r = 48, .g = 10, .b = 36 },
         { .r = 46, .g = 52, .b = 54 },
