@@ -1,6 +1,6 @@
 cmake_minimum_required(VERSION 3.11)
 project (tinted_c
-    VERSION 0.0.1
+    VERSION 0.1.0
     DESCRIPTION "C Headers for Base16, Base24 and Tinted8 Color Schemes"
     HOMEPAGE_URL "https://github.com/RobLoach/tinted-c"
     LANGUAGES C
