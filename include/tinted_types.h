@@ -1,5 +1,5 @@
 /**
- * tinted-c: The Base16, Base24 and Tinted8 scheme types, without any schemes.
+ * tinted-c: The Base16, Base24 and Tinted8 scheme types and lookups, without any schemes.
  * https://github.com/RobLoach/tinted-c
  *
  * Every scheme header includes this. Include it directly to use the types
@@ -187,3 +187,71 @@ typedef struct tinted8_scheme {
 } tinted8_scheme;
 
 #endif  /* TINTED_C_TINTED8_SCHEME_H__ */
+
+#ifndef TINTED_C_FIND_H__
+#define TINTED_C_FIND_H__
+
+/**
+ * Finds a scheme in a list of schemes by its system and slug.
+ *
+ * Use it to look up a scheme by slug among only the schemes you include;
+ * tinted_find_scheme() searches every scheme in tinted.h.
+ *
+ * @param schemes The schemes to search.
+ * @param count The number of schemes.
+ * @param system Either 16 or 24, or 0 for whichever comes first.
+ * @param slug The scheme's slug, such as "catppuccin-mocha".
+ *
+ * @return The scheme, or NULL when there's no match.
+ */
+const tinted_scheme* tinted_find_scheme_in(const tinted_scheme* const* schemes, int count, unsigned char system, const char* slug);
+
+/**
+ * Finds a Tinted8 scheme in a list of schemes by its slug.
+ *
+ * @return The scheme, or NULL when there's no match.
+ */
+const tinted8_scheme* tinted8_find_scheme_in(const tinted8_scheme* const* schemes, int count, const char* slug);
+
+#endif  /* TINTED_C_FIND_H__ */
+
+#if (defined(TINTED_IMPLEMENTATION) || defined(BASE16_IMPLEMENTATION)) && !defined(TINTED_HEADER_ONLY)
+#ifndef TINTED_C_FIND_IMPLEMENTATION_ONCE
+#define TINTED_C_FIND_IMPLEMENTATION_ONCE
+
+/* Whether two slugs match, without needing string.h. */
+static int tinted_slug_equal(const char* a, const char* b) {
+    int i;
+    for (i = 0; a[i] != 0 && a[i] == b[i]; i++) {
+    }
+    return a[i] == b[i];
+}
+
+const tinted_scheme* tinted_find_scheme_in(const tinted_scheme* const* schemes, int count, unsigned char system, const char* slug) {
+    int i;
+    if (schemes == 0 || slug == 0) {
+        return 0;
+    }
+    for (i = 0; i < count; i++) {
+        if ((system == 0 || schemes[i]->system == system) && tinted_slug_equal(schemes[i]->slug, slug)) {
+            return schemes[i];
+        }
+    }
+    return 0;
+}
+
+const tinted8_scheme* tinted8_find_scheme_in(const tinted8_scheme* const* schemes, int count, const char* slug) {
+    int i;
+    if (schemes == 0 || slug == 0) {
+        return 0;
+    }
+    for (i = 0; i < count; i++) {
+        if (tinted_slug_equal(schemes[i]->slug, slug)) {
+            return schemes[i];
+        }
+    }
+    return 0;
+}
+
+#endif  /* TINTED_C_FIND_IMPLEMENTATION_ONCE */
+#endif  /* TINTED_IMPLEMENTATION */

@@ -19,6 +19,19 @@ int main(void) {
     assert(color_sum(&base16_dracula) == 40 + 42 + 54);
     assert(tinted8_catppuccin_mocha.name != NULL);
 
+    /* Find schemes by slug among just the ones included here. */
+    {
+        static const tinted_scheme* const schemes[] = {&base16_dracula, &base24_catppuccin_latte};
+        static const tinted8_scheme* const schemes8[] = {&tinted8_catppuccin_mocha, &tinted8_nord};
+        assert(tinted_find_scheme_in(schemes, 2, 24, "catppuccin-latte") == &base24_catppuccin_latte);
+        assert(tinted_find_scheme_in(schemes, 2, 0, "dracula") == &base16_dracula);
+        assert(tinted_find_scheme_in(schemes, 2, 24, "dracula") == NULL);
+        assert(tinted_find_scheme_in(schemes, 2, 16, "drac") == NULL);
+        assert(tinted_find_scheme_in(NULL, 2, 16, "dracula") == NULL);
+        assert(tinted8_find_scheme_in(schemes8, 2, "nord") == &tinted8_nord);
+        assert(tinted8_find_scheme_in(schemes8, 2, "gruvbox-dark") == NULL);
+    }
+
     /* The slug and variant. */
     assert(strcmp(base16_dracula.slug, "dracula") == 0);
     assert(base16_dracula.variant == TINTED_VARIANT_DARK);

@@ -1963,22 +1963,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
 };
 
 const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug) {
-    int i, j;
-    if (slug == 0) {
-        return 0;
-    }
-    for (i = 0; i < TINTED_COUNT; i++) {
-        const char* other = tinted_schemes[i]->slug;
-        if (system != 0 && tinted_schemes[i]->system != system) {
-            continue;
-        }
-        for (j = 0; other[j] != 0 && other[j] == slug[j]; j++) {
-        }
-        if (other[j] == slug[j]) {
-            return tinted_schemes[i];
-        }
-    }
-    return 0;
+    return tinted_find_scheme_in(tinted_schemes, TINTED_COUNT, system, slug);
 }
 
 #endif /* TINTED_LIST_IMPLEMENTATION_ONCE */
