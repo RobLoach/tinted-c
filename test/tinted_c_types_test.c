@@ -19,6 +19,10 @@ int main(void) {
     assert(color_sum(&base16_dracula) == 40 + 42 + 54);
     assert(tinted8_catppuccin_mocha.name != NULL);
 
+    /* The base colors by name: base0D is Dracula's purple, base17 Latte's bright magenta. */
+    assert(TINTED_BASE0D == 13 && TINTED_BASE17 == 23);
+    assert(base16_dracula.base[TINTED_BASE0D].r == 189 && base16_dracula.base[TINTED_BASE0D].g == 147 && base16_dracula.base[TINTED_BASE0D].b == 249);
+
     /* Find schemes by slug among just the ones included here. */
     {
         static const tinted_scheme* const schemes[] = {&base16_dracula, &base24_catppuccin_latte};
