@@ -161,8 +161,8 @@ const tinted8_scheme tinted8_github_dark_high_contrast = {
         },
         .highlight = {
             .button = {
-                .background = { .r = 101, .g = 108, .b = 118 },
-                .foreground = { .r = 240, .g = 246, .b = 252 }
+                .background = { .r = 38, .g = 44, .b = 54 },
+                .foreground = { .r = 255, .g = 255, .b = 255 }
             },
             .line = {
                 .background = { .r = 72, .g = 78, .b = 85 },
