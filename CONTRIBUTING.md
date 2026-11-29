@@ -4,7 +4,17 @@
 
 ### Dependencies
 
-- [tinted-builder-rust] newer than 0.21.0, for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+- [tinted-builder-rust]'s `main` branch (`4f18805`) until 0.22.0 is released, for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+    ```sh
+    cargo install --locked --git https://github.com/tinted-theming/tinted-builder-rust tinted-builder-rust
+    ```
+
+### Scheme data
+
+The headers in `include/` are generated from [tinted-schemes] at `fde4a9b`, with
+[tinted-theming/schemes#137](https://github.com/tinted-theming/schemes/pull/137)
+and [#138](https://github.com/tinted-theming/schemes/pull/138) applied. Update
+this when regenerating, so the headers can be reproduced.
 
 ### Usage for template editing
 
