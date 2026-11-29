@@ -33,6 +33,13 @@
  */
 #include "tinted8-catppuccin-latte.h" /* light */
 #include "tinted8-catppuccin-mocha.h" /* dark */
+#include "tinted8-github-dark-colorblind.h" /* dark */
+#include "tinted8-github-dark-dimmed.h" /* dark */
+#include "tinted8-github-dark-high-contrast.h" /* dark */
+#include "tinted8-github-dark.h" /* dark */
+#include "tinted8-github-light-colorblind.h" /* light */
+#include "tinted8-github-light-high-contrast.h" /* light */
+#include "tinted8-github.h" /* light */
 #include "tinted8-gruvbox-dark.h" /* dark */
 #include "tinted8-nord.h" /* dark */
 
@@ -44,6 +51,13 @@
  */
 enum {
     TINTED8_COUNT = 0
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
     + 1
     + 1
     + 1
@@ -80,6 +94,13 @@ const tinted8_scheme* tinted8_find_scheme(const char* slug);
 const tinted8_scheme* const tinted8_schemes[TINTED8_COUNT] = {
     &tinted8_catppuccin_latte,
     &tinted8_catppuccin_mocha,
+    &tinted8_github_dark_colorblind,
+    &tinted8_github_dark_dimmed,
+    &tinted8_github_dark_high_contrast,
+    &tinted8_github_dark,
+    &tinted8_github_light_colorblind,
+    &tinted8_github_light_high_contrast,
+    &tinted8_github,
     &tinted8_gruvbox_dark,
     &tinted8_nord,
 };

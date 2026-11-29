@@ -1,0 +1,86 @@
+/**
+ * Base16 dawnfox 
+ *
+ * @author EdenEast (https://github.com/EdenEast)
+ *
+ * Template by Rob Loach (https://robloach.net)
+ * tinted-c: https://github.com/RobLoach/tinted-c
+ *
+ * License: MIT
+ *
+ * Copyright (c) 2024 Rob Loach (https://robloach.net)
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in all
+ * copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+
+#include "tinted_types.h"
+
+#ifndef BASE16_dawnfox_H__
+#define BASE16_dawnfox_H__
+
+/**
+ * The Base16 dawnfox scheme.
+ *
+ * @author EdenEast (https://github.com/EdenEast)
+ */
+extern const tinted_scheme base16_dawnfox;
+
+#endif  /* BASE16_dawnfox_H__ */
+
+#if (defined(TINTED_IMPLEMENTATION) || defined(BASE16_IMPLEMENTATION)) && !defined(TINTED_HEADER_ONLY)
+#ifndef BASE16_dawnfox_IMPLEMENTATION_ONCE
+#define BASE16_dawnfox_IMPLEMENTATION_ONCE
+
+const tinted_scheme base16_dawnfox = {
+    .name = "dawnfox",
+    .slug = "dawnfox",
+    .base = {
+        { .r = 250, .g = 244, .b = 237 },
+        { .r = 235, .g = 224, .b = 223 },
+        { .r = 235, .g = 223, .b = 228 },
+        { .r = 95, .g = 86, .b = 149 },
+        { .r = 168, .g = 163, .b = 179 },
+        { .r = 87, .g = 82, .b = 121 },
+        { .r = 98, .g = 92, .b = 135 },
+        { .r = 230, .g = 235, .b = 243 },
+        { .r = 180, .g = 99, .b = 122 },
+        { .r = 215, .g = 130, .b = 126 },
+        { .r = 234, .g = 157, .b = 52 },
+        { .r = 97, .g = 135, .b = 116 },
+        { .r = 86, .g = 148, .b = 159 },
+        { .r = 40, .g = 105, .b = 131 },
+        { .r = 144, .g = 122, .b = 169 },
+        { .r = 214, .g = 133, .b = 175 },
+
+        /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
+        { .r = 250, .g = 244, .b = 237 },
+        { .r = 250, .g = 244, .b = 237 },
+        { .r = 180, .g = 99, .b = 122 },
+        { .r = 234, .g = 157, .b = 52 },
+        { .r = 97, .g = 135, .b = 116 },
+        { .r = 86, .g = 148, .b = 159 },
+        { .r = 40, .g = 105, .b = 131 },
+        { .r = 144, .g = 122, .b = 169 }
+    },
+    .system = 16,
+    .variant = TINTED_VARIANT_LIGHT
+};
+
+#endif  /* BASE16_dawnfox_IMPLEMENTATION_ONCE */
+#endif  /* TINTED_IMPLEMENTATION */

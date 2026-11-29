@@ -39,6 +39,7 @@
 #include "base16-arroz-con-dulce.h" /* light */
 #include "base16-ascendancy.h" /* dark */
 #include "base16-ashes.h" /* dark */
+#include "base16-ataerm.h" /* dark */
 #include "base16-atelier-cave-light.h" /* light */
 #include "base16-atelier-cave.h" /* dark */
 #include "base16-atelier-dune-light.h" /* light */
@@ -64,6 +65,7 @@
 #include "base16-ayu-light.h" /* light */
 #include "base16-ayu-mirage.h" /* dark */
 #include "base16-aztec.h" /* dark */
+#include "base16-berlin.h" /* dark */
 #include "base16-bespin.h" /* dark */
 #include "base16-black-metal-bathory.h" /* dark */
 #include "base16-black-metal-burzum.h" /* dark */
@@ -78,6 +80,7 @@
 #include "base16-black-metal.h" /* dark */
 #include "base16-blueforest.h" /* dark */
 #include "base16-blueish.h" /* dark */
+#include "base16-bogota.h" /* dark */
 #include "base16-boo-shnickle.h" /* dark */
 #include "base16-boo-shnickle-light.h" /* light */
 #include "base16-bosque.h" /* dark */
@@ -88,6 +91,7 @@
 #include "base16-brushtrees-dark.h" /* dark */
 #include "base16-brushtrees.h" /* light */
 #include "base16-cacao.h" /* dark */
+#include "base16-carbonfox.h" /* dark */
 #include "base16-caroline.h" /* dark */
 #include "base16-catppuccin-frappe.h" /* dark */
 #include "base16-catppuccin-latte.h" /* light */
@@ -126,6 +130,8 @@
 #include "base16-darkmoss.h" /* dark */
 #include "base16-darktooth.h" /* dark */
 #include "base16-darkviolet.h" /* dark */
+#include "base16-dawnfox.h" /* light */
+#include "base16-dayfox.h" /* light */
 #include "base16-decaf.h" /* dark */
 #include "base16-deep-oceanic-next.h" /* dark */
 #include "base16-default-dark.h" /* dark */
@@ -133,6 +139,7 @@
 #include "base16-digital-rain.h" /* dark */
 #include "base16-dirtysea.h" /* light */
 #include "base16-dracula.h" /* dark */
+#include "base16-duskfox.h" /* dark */
 #include "base16-edge-dark.h" /* dark */
 #include "base16-edge-light.h" /* light */
 #include "base16-eighties.h" /* dark */
@@ -199,6 +206,7 @@
 #include "base16-heetch-light.h" /* light */
 #include "base16-heetch.h" /* dark */
 #include "base16-helios.h" /* dark */
+#include "base16-helsinki.h" /* light */
 #include "base16-hopscotch.h" /* dark */
 #include "base16-horizon-dark.h" /* dark */
 #include "base16-horizon-light.h" /* light */
@@ -219,11 +227,15 @@
 #include "base16-kimber.h" /* dark */
 #include "base16-kissa-latte.h" /* light */
 #include "base16-kissa-macchiato.h" /* dark */
+#include "base16-lahabana.h" /* dark */
+#include "base16-lavense.h" /* dark */
 #include "base16-lichen-chartreuse-dark.h" /* dark */
 #include "base16-lichen-chartreuse-light.h" /* light */
 #include "base16-lime.h" /* dark */
 #include "base16-linux-vt.h" /* dark */
+#include "base16-london.h" /* light */
 #include "base16-macintosh.h" /* dark */
+#include "base16-madrid.h" /* light */
 #include "base16-marrakesh.h" /* dark */
 #include "base16-materia.h" /* dark */
 #include "base16-material-darker.h" /* dark */
@@ -236,6 +248,7 @@
 #include "base16-mellow-purple.h" /* dark */
 #include "base16-mexico-light.h" /* light */
 #include "base16-mezcal.h" /* dark */
+#include "base16-miami.h" /* dark */
 #include "base16-mocha.h" /* dark */
 #include "base16-monokai.h" /* dark */
 #include "base16-moonlight.h" /* dark */
@@ -243,9 +256,11 @@
 #include "base16-nebula.h" /* dark */
 #include "base16-neovim-dark.h" /* dark */
 #include "base16-neovim-light.h" /* light */
+#include "base16-nightfox.h" /* dark */
 #include "base16-noche.h" /* dark */
 #include "base16-nord-light.h" /* light */
 #include "base16-nord.h" /* dark */
+#include "base16-nordfox.h" /* dark */
 #include "base16-nova.h" /* dark */
 #include "base16-ocean.h" /* dark */
 #include "base16-oceanicnext.h" /* dark */
@@ -253,6 +268,7 @@
 #include "base16-one-light.h" /* light */
 #include "base16-onedark-dark.h" /* dark */
 #include "base16-onedark.h" /* dark */
+#include "base16-oslo.h" /* dark */
 #include "base16-outrun-dark.h" /* dark */
 #include "base16-oxocarbon-dark.h" /* dark */
 #include "base16-oxocarbon-light.h" /* light */
@@ -261,20 +277,20 @@
 #include "base16-papercolor-dark.h" /* dark */
 #include "base16-papercolor-light.h" /* light */
 #include "base16-paraiso.h" /* dark */
+#include "base16-paris.h" /* dark */
 #include "base16-pasque.h" /* dark */
 #include "base16-pastelon-de-amarillos-dark.h" /* dark */
 #include "base16-pastelon-de-amarillos.h" /* light */
 #include "base16-penumbra-dark-contrast-plus-plus.h" /* dark */
 #include "base16-penumbra-dark-contrast-plus.h" /* dark */
 #include "base16-penumbra-dark.h" /* dark */
-#include "base16-penumbra-light-contrast-plus-plus.h" /* light */
-#include "base16-penumbra-light-contrast-plus.h" /* light */
 #include "base16-penumbra-light.h" /* light */
 #include "base16-phd.h" /* dark */
 #include "base16-pico.h" /* dark */
 #include "base16-pinky.h" /* dark */
 #include "base16-pop.h" /* dark */
 #include "base16-porple.h" /* dark */
+#include "base16-praha.h" /* dark */
 #include "base16-precious-dark-eleven.h" /* dark */
 #include "base16-precious-dark-fifteen.h" /* dark */
 #include "base16-precious-light-warm.h" /* light */
@@ -297,6 +313,15 @@
 #include "base16-selenized-dark.h" /* dark */
 #include "base16-selenized-light.h" /* light */
 #include "base16-selenized-white.h" /* light */
+#include "base16-sequoia-monochrome-dark.h" /* dark */
+#include "base16-sequoia-monochrome-light.h" /* light */
+#include "base16-sequoia-moonlight-dark.h" /* dark */
+#include "base16-sequoia-moonlight-light.h" /* light */
+#include "base16-sequoia-retro-dark.h" /* dark */
+#include "base16-sequoia-retro-light.h" /* light */
+#include "base16-serendipity-midnight.h" /* dark */
+#include "base16-serendipity-morning.h" /* light */
+#include "base16-serendipity-sunset.h" /* dark */
 #include "base16-seti.h" /* dark */
 #include "base16-shades-of-purple.h" /* dark */
 #include "base16-shadesmear-dark.h" /* dark */
@@ -317,6 +342,12 @@
 #include "base16-standardized-light.h" /* light */
 #include "base16-stella.h" /* dark */
 #include "base16-still-alive.h" /* light */
+#include "base16-stranger-theme-dimension-x.h" /* dark */
+#include "base16-stranger-theme-hawkins.h" /* dark */
+#include "base16-stranger-theme-starcourt.h" /* dark */
+#include "base16-stranger-theme-the-lab.h" /* dark */
+#include "base16-stranger-theme-tigers.h" /* dark */
+#include "base16-stranger-theme-upside-down.h" /* dark */
 #include "base16-summercamp.h" /* dark */
 #include "base16-summerfruit-dark.h" /* dark */
 #include "base16-summerfruit-light.h" /* light */
@@ -327,9 +358,11 @@
 #include "base16-tango.h" /* dark */
 #include "base16-tarot.h" /* dark */
 #include "base16-tender.h" /* dark */
+#include "base16-terafox.h" /* dark */
 #include "base16-terracotta-dark.h" /* dark */
 #include "base16-terracotta.h" /* light */
 #include "base16-tinta.h" /* dark */
+#include "base16-tokio.h" /* dark */
 #include "base16-tokyo-city-dark.h" /* dark */
 #include "base16-tokyo-city-light.h" /* light */
 #include "base16-tokyo-city-terminal-dark.h" /* dark */
@@ -365,6 +398,7 @@
 #include "base16-windows-nt-light.h" /* light */
 #include "base16-windows-nt.h" /* dark */
 #include "base16-woodland.h" /* dark */
+#include "base16-x.h" /* dark */
 #include "base16-xcode-dusk.h" /* dark */
 #include "base16-yesterday-bright.h" /* dark */
 #include "base16-yesterday-night.h" /* dark */
@@ -374,24 +408,28 @@
 #include "base24-0x96f.h" /* dark */
 #include "base24-3024-day.h" /* light */
 #include "base24-3024-night.h" /* dark */
+#include "base24-abyssal.h" /* dark */
 #include "base24-adventure-time.h" /* dark */
 #include "base24-alien-blood.h" /* dark */
 #include "base24-alucard.h" /* light */
 #include "base24-apprentice.h" /* dark */
 #include "base24-argonaut.h" /* dark */
 #include "base24-arthur.h" /* dark */
+#include "base24-ataerm.h" /* dark */
 #include "base24-atelier-sulphurpool.h" /* dark */
 #include "base24-ayu-dark.h" /* dark */
 #include "base24-ayu-light.h" /* light */
 #include "base24-ayu-mirage.h" /* dark */
 #include "base24-banana-blueberry.h" /* dark */
 #include "base24-batman.h" /* dark */
+#include "base24-berlin.h" /* dark */
 #include "base24-birds-of-paradise.h" /* dark */
 #include "base24-blazer.h" /* dark */
 #include "base24-blue-berry-pie.h" /* dark */
 #include "base24-blue-matrix.h" /* dark */
 #include "base24-bluloco-dark.h" /* dark */
 #include "base24-bluloco-light.h" /* light */
+#include "base24-bogota.h" /* dark */
 #include "base24-borland.h" /* dark */
 #include "base24-breeze.h" /* dark */
 #include "base24-broadcast.h" /* dark */
@@ -457,6 +495,7 @@
 #include "base24-gruvbox-light.h" /* light */
 #include "base24-hacktober.h" /* dark */
 #include "base24-hardcore.h" /* dark */
+#include "base24-helsinki.h" /* light */
 #include "base24-highway.h" /* dark */
 #include "base24-hipster-green.h" /* dark */
 #include "base24-hivacruz.h" /* dark */
@@ -475,17 +514,54 @@
 #include "base24-kanagawa-dragon.h" /* dark */
 #include "base24-kibble.h" /* dark */
 #include "base24-lab-fox.h" /* dark */
+#include "base24-lahabana.h" /* dark */
 #include "base24-laser.h" /* dark */
 #include "base24-later-this-evening.h" /* dark */
 #include "base24-lavandula.h" /* dark */
+#include "base24-lavense.h" /* dark */
 #include "base24-lichen-chartreuse-dark.h" /* dark */
 #include "base24-lichen-chartreuse-light.h" /* light */
+#include "base24-london.h" /* light */
 #include "base24-lovelace.h" /* dark */
+#include "base24-lumina-aurora-dark.h" /* dark */
+#include "base24-lumina-aurora-light.h" /* light */
+#include "base24-lumina-canopy-dark.h" /* dark */
+#include "base24-lumina-canopy-light.h" /* light */
+#include "base24-lumina-cherenkov-dark.h" /* dark */
+#include "base24-lumina-cherenkov-light.h" /* light */
+#include "base24-lumina-dusk-dark.h" /* dark */
+#include "base24-lumina-dusk-light.h" /* light */
+#include "base24-lumina-ember-dark.h" /* dark */
+#include "base24-lumina-ember-light.h" /* light */
+#include "base24-lumina-espresso-dark.h" /* dark */
+#include "base24-lumina-espresso-light.h" /* light */
+#include "base24-lumina-harbor-dark.h" /* dark */
+#include "base24-lumina-harbor-light.h" /* light */
+#include "base24-lumina-lagoon-dark.h" /* dark */
+#include "base24-lumina-lagoon-light.h" /* light */
+#include "base24-lumina-nebula-dark.h" /* dark */
+#include "base24-lumina-nebula-light.h" /* light */
+#include "base24-lumina-olive-dark.h" /* dark */
+#include "base24-lumina-olive-light.h" /* light */
+#include "base24-lumina-oxblood-dark.h" /* dark */
+#include "base24-lumina-oxblood-light.h" /* light */
+#include "base24-lumina-parchment-dark.h" /* dark */
+#include "base24-lumina-parchment-light.h" /* light */
+#include "base24-lumina-polaire-dark.h" /* dark */
+#include "base24-lumina-polaire-light.h" /* light */
+#include "base24-lumina-quartz-dark.h" /* dark */
+#include "base24-lumina-quartz-light.h" /* light */
+#include "base24-lumina-rayleigh-dark.h" /* dark */
+#include "base24-lumina-rayleigh-light.h" /* light */
+#include "base24-lumina-vitrail-dark.h" /* dark */
+#include "base24-lumina-vitrail-light.h" /* light */
+#include "base24-madrid.h" /* light */
 #include "base24-man-page.h" /* light */
 #include "base24-material-dark.h" /* dark */
 #include "base24-material.h" /* light */
 #include "base24-mathias.h" /* dark */
 #include "base24-medallion.h" /* dark */
+#include "base24-miami.h" /* dark */
 #include "base24-mission-brogue.h" /* dark */
 #include "base24-misterioso.h" /* dark */
 #include "base24-molokai.h" /* dark */
@@ -505,16 +581,23 @@
 #include "base24-one-half-light.h" /* dark */
 #include "base24-one-light.h" /* light */
 #include "base24-operator-mono-dark.h" /* dark */
+#include "base24-oslo.h" /* dark */
 #include "base24-pandora.h" /* dark */
 #include "base24-papercolor-dark.h" /* dark */
 #include "base24-papercolor-light.h" /* light */
+#include "base24-paris.h" /* dark */
 #include "base24-pastelon-de-amarillos-dark.h" /* dark */
 #include "base24-pastelon-de-amarillos.h" /* light */
 #include "base24-paul-millr.h" /* dark */
 #include "base24-pencil-dark.h" /* dark */
 #include "base24-pencil-light.h" /* light */
+#include "base24-penumbra-dark-contrast-plus-plus.h" /* dark */
+#include "base24-penumbra-dark-contrast-plus.h" /* dark */
+#include "base24-penumbra-dark.h" /* dark */
+#include "base24-penumbra-light.h" /* light */
 #include "base24-piatto-light.h" /* light */
 #include "base24-pnevma.h" /* dark */
+#include "base24-praha.h" /* dark */
 #include "base24-pro-light.h" /* light */
 #include "base24-pro.h" /* dark */
 #include "base24-purple-rain.h" /* dark */
@@ -541,12 +624,19 @@
 #include "base24-sparky.h" /* dark */
 #include "base24-spiderman.h" /* dark */
 #include "base24-square.h" /* dark */
+#include "base24-stranger-theme-dimension-x.h" /* dark */
+#include "base24-stranger-theme-hawkins.h" /* dark */
+#include "base24-stranger-theme-starcourt.h" /* dark */
+#include "base24-stranger-theme-the-lab.h" /* dark */
+#include "base24-stranger-theme-tigers.h" /* dark */
+#include "base24-stranger-theme-upside-down.h" /* dark */
 #include "base24-sundried.h" /* dark */
 #include "base24-tango-adapted.h" /* light */
 #include "base24-tango-half-adapted.h" /* light */
 #include "base24-terminal-basic.h" /* light */
 #include "base24-thayer-bright.h" /* dark */
 #include "base24-the-hulk.h" /* dark */
+#include "base24-tokio.h" /* dark */
 #include "base24-tokyo-night-dark.h" /* dark */
 #include "base24-tokyo-night-light.h" /* light */
 #include "base24-tokyo-night-moon.h" /* dark */
@@ -567,6 +657,7 @@
 #include "base24-wild-cherry.h" /* dark */
 #include "base24-wombat.h" /* dark */
 #include "base24-wryan.h" /* dark */
+#include "base24-x.h" /* dark */
 #include "base24-zenburn.h" /* dark */
 
 #ifndef TINTED_C_H__
@@ -577,6 +668,97 @@
  */
 enum {
     TINTED_COUNT = 0
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
+    + 1
     + 1
     + 1
     + 1
@@ -1158,6 +1340,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_arroz_con_dulce,
     &base16_ascendancy,
     &base16_ashes,
+    &base16_ataerm,
     &base16_atelier_cave_light,
     &base16_atelier_cave,
     &base16_atelier_dune_light,
@@ -1183,6 +1366,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_ayu_light,
     &base16_ayu_mirage,
     &base16_aztec,
+    &base16_berlin,
     &base16_bespin,
     &base16_black_metal_bathory,
     &base16_black_metal_burzum,
@@ -1197,6 +1381,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_black_metal,
     &base16_blueforest,
     &base16_blueish,
+    &base16_bogota,
     &base16_boo_shnickle,
     &base16_boo_shnickle_light,
     &base16_bosque,
@@ -1207,6 +1392,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_brushtrees_dark,
     &base16_brushtrees,
     &base16_cacao,
+    &base16_carbonfox,
     &base16_caroline,
     &base16_catppuccin_frappe,
     &base16_catppuccin_latte,
@@ -1245,6 +1431,8 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_darkmoss,
     &base16_darktooth,
     &base16_darkviolet,
+    &base16_dawnfox,
+    &base16_dayfox,
     &base16_decaf,
     &base16_deep_oceanic_next,
     &base16_default_dark,
@@ -1252,6 +1440,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_digital_rain,
     &base16_dirtysea,
     &base16_dracula,
+    &base16_duskfox,
     &base16_edge_dark,
     &base16_edge_light,
     &base16_eighties,
@@ -1318,6 +1507,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_heetch_light,
     &base16_heetch,
     &base16_helios,
+    &base16_helsinki,
     &base16_hopscotch,
     &base16_horizon_dark,
     &base16_horizon_light,
@@ -1338,11 +1528,15 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_kimber,
     &base16_kissa_latte,
     &base16_kissa_macchiato,
+    &base16_lahabana,
+    &base16_lavense,
     &base16_lichen_chartreuse_dark,
     &base16_lichen_chartreuse_light,
     &base16_lime,
     &base16_linux_vt,
+    &base16_london,
     &base16_macintosh,
+    &base16_madrid,
     &base16_marrakesh,
     &base16_materia,
     &base16_material_darker,
@@ -1355,6 +1549,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_mellow_purple,
     &base16_mexico_light,
     &base16_mezcal,
+    &base16_miami,
     &base16_mocha,
     &base16_monokai,
     &base16_moonlight,
@@ -1362,9 +1557,11 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_nebula,
     &base16_neovim_dark,
     &base16_neovim_light,
+    &base16_nightfox,
     &base16_noche,
     &base16_nord_light,
     &base16_nord,
+    &base16_nordfox,
     &base16_nova,
     &base16_ocean,
     &base16_oceanicnext,
@@ -1372,6 +1569,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_one_light,
     &base16_onedark_dark,
     &base16_onedark,
+    &base16_oslo,
     &base16_outrun_dark,
     &base16_oxocarbon_dark,
     &base16_oxocarbon_light,
@@ -1380,20 +1578,20 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_papercolor_dark,
     &base16_papercolor_light,
     &base16_paraiso,
+    &base16_paris,
     &base16_pasque,
     &base16_pastelon_de_amarillos_dark,
     &base16_pastelon_de_amarillos,
     &base16_penumbra_dark_contrast_plus_plus,
     &base16_penumbra_dark_contrast_plus,
     &base16_penumbra_dark,
-    &base16_penumbra_light_contrast_plus_plus,
-    &base16_penumbra_light_contrast_plus,
     &base16_penumbra_light,
     &base16_phd,
     &base16_pico,
     &base16_pinky,
     &base16_pop,
     &base16_porple,
+    &base16_praha,
     &base16_precious_dark_eleven,
     &base16_precious_dark_fifteen,
     &base16_precious_light_warm,
@@ -1416,6 +1614,15 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_selenized_dark,
     &base16_selenized_light,
     &base16_selenized_white,
+    &base16_sequoia_monochrome_dark,
+    &base16_sequoia_monochrome_light,
+    &base16_sequoia_moonlight_dark,
+    &base16_sequoia_moonlight_light,
+    &base16_sequoia_retro_dark,
+    &base16_sequoia_retro_light,
+    &base16_serendipity_midnight,
+    &base16_serendipity_morning,
+    &base16_serendipity_sunset,
     &base16_seti,
     &base16_shades_of_purple,
     &base16_shadesmear_dark,
@@ -1436,6 +1643,12 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_standardized_light,
     &base16_stella,
     &base16_still_alive,
+    &base16_stranger_theme_dimension_x,
+    &base16_stranger_theme_hawkins,
+    &base16_stranger_theme_starcourt,
+    &base16_stranger_theme_the_lab,
+    &base16_stranger_theme_tigers,
+    &base16_stranger_theme_upside_down,
     &base16_summercamp,
     &base16_summerfruit_dark,
     &base16_summerfruit_light,
@@ -1446,9 +1659,11 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_tango,
     &base16_tarot,
     &base16_tender,
+    &base16_terafox,
     &base16_terracotta_dark,
     &base16_terracotta,
     &base16_tinta,
+    &base16_tokio,
     &base16_tokyo_city_dark,
     &base16_tokyo_city_light,
     &base16_tokyo_city_terminal_dark,
@@ -1484,6 +1699,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base16_windows_nt_light,
     &base16_windows_nt,
     &base16_woodland,
+    &base16_x,
     &base16_xcode_dusk,
     &base16_yesterday_bright,
     &base16_yesterday_night,
@@ -1493,24 +1709,28 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_0x96f,
     &base24_3024_day,
     &base24_3024_night,
+    &base24_abyssal,
     &base24_adventure_time,
     &base24_alien_blood,
     &base24_alucard,
     &base24_apprentice,
     &base24_argonaut,
     &base24_arthur,
+    &base24_ataerm,
     &base24_atelier_sulphurpool,
     &base24_ayu_dark,
     &base24_ayu_light,
     &base24_ayu_mirage,
     &base24_banana_blueberry,
     &base24_batman,
+    &base24_berlin,
     &base24_birds_of_paradise,
     &base24_blazer,
     &base24_blue_berry_pie,
     &base24_blue_matrix,
     &base24_bluloco_dark,
     &base24_bluloco_light,
+    &base24_bogota,
     &base24_borland,
     &base24_breeze,
     &base24_broadcast,
@@ -1576,6 +1796,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_gruvbox_light,
     &base24_hacktober,
     &base24_hardcore,
+    &base24_helsinki,
     &base24_highway,
     &base24_hipster_green,
     &base24_hivacruz,
@@ -1594,17 +1815,54 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_kanagawa_dragon,
     &base24_kibble,
     &base24_lab_fox,
+    &base24_lahabana,
     &base24_laser,
     &base24_later_this_evening,
     &base24_lavandula,
+    &base24_lavense,
     &base24_lichen_chartreuse_dark,
     &base24_lichen_chartreuse_light,
+    &base24_london,
     &base24_lovelace,
+    &base24_lumina_aurora_dark,
+    &base24_lumina_aurora_light,
+    &base24_lumina_canopy_dark,
+    &base24_lumina_canopy_light,
+    &base24_lumina_cherenkov_dark,
+    &base24_lumina_cherenkov_light,
+    &base24_lumina_dusk_dark,
+    &base24_lumina_dusk_light,
+    &base24_lumina_ember_dark,
+    &base24_lumina_ember_light,
+    &base24_lumina_espresso_dark,
+    &base24_lumina_espresso_light,
+    &base24_lumina_harbor_dark,
+    &base24_lumina_harbor_light,
+    &base24_lumina_lagoon_dark,
+    &base24_lumina_lagoon_light,
+    &base24_lumina_nebula_dark,
+    &base24_lumina_nebula_light,
+    &base24_lumina_olive_dark,
+    &base24_lumina_olive_light,
+    &base24_lumina_oxblood_dark,
+    &base24_lumina_oxblood_light,
+    &base24_lumina_parchment_dark,
+    &base24_lumina_parchment_light,
+    &base24_lumina_polaire_dark,
+    &base24_lumina_polaire_light,
+    &base24_lumina_quartz_dark,
+    &base24_lumina_quartz_light,
+    &base24_lumina_rayleigh_dark,
+    &base24_lumina_rayleigh_light,
+    &base24_lumina_vitrail_dark,
+    &base24_lumina_vitrail_light,
+    &base24_madrid,
     &base24_man_page,
     &base24_material_dark,
     &base24_material,
     &base24_mathias,
     &base24_medallion,
+    &base24_miami,
     &base24_mission_brogue,
     &base24_misterioso,
     &base24_molokai,
@@ -1624,16 +1882,23 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_one_half_light,
     &base24_one_light,
     &base24_operator_mono_dark,
+    &base24_oslo,
     &base24_pandora,
     &base24_papercolor_dark,
     &base24_papercolor_light,
+    &base24_paris,
     &base24_pastelon_de_amarillos_dark,
     &base24_pastelon_de_amarillos,
     &base24_paul_millr,
     &base24_pencil_dark,
     &base24_pencil_light,
+    &base24_penumbra_dark_contrast_plus_plus,
+    &base24_penumbra_dark_contrast_plus,
+    &base24_penumbra_dark,
+    &base24_penumbra_light,
     &base24_piatto_light,
     &base24_pnevma,
+    &base24_praha,
     &base24_pro_light,
     &base24_pro,
     &base24_purple_rain,
@@ -1660,12 +1925,19 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_sparky,
     &base24_spiderman,
     &base24_square,
+    &base24_stranger_theme_dimension_x,
+    &base24_stranger_theme_hawkins,
+    &base24_stranger_theme_starcourt,
+    &base24_stranger_theme_the_lab,
+    &base24_stranger_theme_tigers,
+    &base24_stranger_theme_upside_down,
     &base24_sundried,
     &base24_tango_adapted,
     &base24_tango_half_adapted,
     &base24_terminal_basic,
     &base24_thayer_bright,
     &base24_the_hulk,
+    &base24_tokio,
     &base24_tokyo_night_dark,
     &base24_tokyo_night_light,
     &base24_tokyo_night_moon,
@@ -1686,6 +1958,7 @@ const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
     &base24_wild_cherry,
     &base24_wombat,
     &base24_wryan,
+    &base24_x,
     &base24_zenburn,
 };
 

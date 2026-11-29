@@ -1,7 +1,7 @@
 /**
- * Base16 Penumbra Dark Contrast Plus Plus A mathematically balanced colour scheme constructed in a perceptually uniform colour space, by Neal McKee. https://github.com/nealmckee/penumbra
+ * Base16 Penumbra Dark Contrast Plus Plus Perceptually uniform colour scheme modelled after natural sunlight and shade (Revised CAM16-UCS + H-K). https://github.com/nealmckee/penumbra
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  *
  * Template by Rob Loach (https://robloach.net)
  * tinted-c: https://github.com/RobLoach/tinted-c
@@ -37,7 +37,7 @@
 /**
  * The Base16 Penumbra Dark Contrast Plus Plus scheme.
  *
- * @author Zachary Weiss (https://github.com/zacharyweiss)
+ * @author Neal McKee (https://github.com/nealmckee/penumbra)
  */
 extern const tinted_scheme base16_penumbra_dark_contrast_plus_plus;
 
@@ -51,32 +51,32 @@ const tinted_scheme base16_penumbra_dark_contrast_plus_plus = {
     .name = "Penumbra Dark Contrast Plus Plus",
     .slug = "penumbra-dark-contrast-plus-plus",
     .base = {
-        { .r = 13, .g = 15, .b = 19 },
-        { .r = 24, .g = 27, .b = 31 },
-        { .r = 62, .g = 64, .b = 68 },
-        { .r = 99, .g = 99, .b = 99 },
-        { .r = 174, .g = 174, .b = 174 },
-        { .r = 222, .g = 222, .b = 222 },
-        { .r = 255, .g = 247, .b = 237 },
-        { .r = 255, .g = 253, .b = 251 },
-        { .r = 245, .g = 140, .b = 129 },
-        { .r = 224, .g = 159, .b = 71 },
-        { .r = 169, .g = 184, .b = 82 },
-        { .r = 84, .g = 199, .b = 148 },
-        { .r = 0, .g = 196, .b = 215 },
-        { .r = 110, .g = 178, .b = 253 },
-        { .r = 182, .g = 156, .b = 246 },
-        { .r = 229, .g = 140, .b = 197 },
+        { .r = 16, .g = 19, .b = 23 },
+        { .r = 27, .g = 30, .b = 35 },
+        { .r = 57, .g = 60, .b = 66 },
+        { .r = 87, .g = 91, .b = 98 },
+        { .r = 136, .g = 137, .b = 139 },
+        { .r = 169, .g = 169, .b = 169 },
+        { .r = 194, .g = 192, .b = 189 },
+        { .r = 238, .g = 232, .b = 221 },
+        { .r = 225, .g = 119, .b = 130 },
+        { .r = 216, .g = 143, .b = 76 },
+        { .r = 180, .g = 167, .b = 36 },
+        { .r = 98, .g = 176, .b = 108 },
+        { .r = 0, .g = 168, .b = 164 },
+        { .r = 0, .g = 158, .b = 219 },
+        { .r = 138, .g = 144, .b = 212 },
+        { .r = 190, .g = 127, .b = 196 },
 
         /* Base24, mapped from https://github.com/tinted-theming/base24/blob/master/styling.md */
-        { .r = 13, .g = 15, .b = 19 },
-        { .r = 13, .g = 15, .b = 19 },
-        { .r = 245, .g = 140, .b = 129 },
-        { .r = 169, .g = 184, .b = 82 },
-        { .r = 84, .g = 199, .b = 148 },
-        { .r = 0, .g = 196, .b = 215 },
-        { .r = 110, .g = 178, .b = 253 },
-        { .r = 182, .g = 156, .b = 246 }
+        { .r = 16, .g = 19, .b = 23 },
+        { .r = 16, .g = 19, .b = 23 },
+        { .r = 225, .g = 119, .b = 130 },
+        { .r = 180, .g = 167, .b = 36 },
+        { .r = 98, .g = 176, .b = 108 },
+        { .r = 0, .g = 168, .b = 164 },
+        { .r = 0, .g = 158, .b = 219 },
+        { .r = 138, .g = 144, .b = 212 }
     },
     .system = 16,
     .variant = TINTED_VARIANT_DARK
