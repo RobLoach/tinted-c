@@ -68,7 +68,14 @@ system tells them apart; pass `0` for whichever comes first:
 const tinted_scheme* scheme = tinted_find_scheme(16, "catppuccin-mocha");
 ```
 
-`tinted8_find_scheme()` does the same for Tinted8 schemes.
+`tinted8_find_scheme()` does the same for Tinted8 schemes. To search only the
+schemes you include, pass your own list to `tinted_find_scheme_in()` or
+`tinted8_find_scheme_in()`:
+
+``` c
+static const tinted_scheme* const schemes[] = {&base16_dracula, &base16_nord};
+const tinted_scheme* scheme = tinted_find_scheme_in(schemes, 2, 16, "nord");
+```
 
 ### Using only specific schemes
 

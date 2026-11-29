@@ -106,19 +106,7 @@ const tinted8_scheme* const tinted8_schemes[TINTED8_COUNT] = {
 };
 
 const tinted8_scheme* tinted8_find_scheme(const char* slug) {
-    int i, j;
-    if (slug == 0) {
-        return 0;
-    }
-    for (i = 0; i < TINTED8_COUNT; i++) {
-        const char* other = tinted8_schemes[i]->slug;
-        for (j = 0; other[j] != 0 && other[j] == slug[j]; j++) {
-        }
-        if (other[j] == slug[j]) {
-            return tinted8_schemes[i];
-        }
-    }
-    return 0;
+    return tinted8_find_scheme_in(tinted8_schemes, TINTED8_COUNT, slug);
 }
 
 #endif /* TINTED8_LIST_IMPLEMENTATION_ONCE */
