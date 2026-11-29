@@ -4,7 +4,14 @@
 
 ### Dependencies
 
-- [tinted-builder-rust] newer than 0.21.0, for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+- `>=0.22.0` [tinted-builder-rust], for the list templates' `slug-underscored` and the Tinted8 Styling spec's `ui` names
+
+### Scheme data
+
+The headers in `include/` are generated from [tinted-schemes] at `fde4a9b`, with
+[tinted-theming/schemes#137](https://github.com/tinted-theming/schemes/pull/137)
+and [#138](https://github.com/tinted-theming/schemes/pull/138) applied. Update
+this when regenerating, so the headers can be reproduced.
 
 ### Usage for template editing
 
