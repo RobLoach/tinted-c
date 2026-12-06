@@ -30,9 +30,23 @@
 /*
  * The scheme includes stay outside the include guard so that a later include
  * with TINTED_IMPLEMENTATION defined still compiles the scheme data.
+ *
+ * Define a scheme's variable name with a TINTED_ prefix, such as
+ * TINTED_base16_dracula, to include only those schemes. With none
+ * defined, every scheme is included.
  */
+#if !defined(TINTED_ALL_SCHEMES) && !(0 \
 {{#schemes}}
+    || defined(TINTED_{{system}}_{{slug-underscored}}) \
+{{/schemes}}
+    )
+#define TINTED_ALL_SCHEMES
+#endif
+
+{{#schemes}}
+#if defined(TINTED_ALL_SCHEMES) || defined(TINTED_{{system}}_{{slug-underscored}})
 #include "{{system}}-{{slug}}.h" /* {{variant}} */
+#endif
 {{/schemes}}
 
 #ifndef TINTED_C_H__
@@ -44,7 +58,9 @@
 enum {
     TINTED_COUNT = 0
 {{#schemes}}
+#if defined(TINTED_ALL_SCHEMES) || defined(TINTED_{{system}}_{{slug-underscored}})
     + 1
+#endif
 {{/schemes}}
 };
 
@@ -83,7 +99,9 @@ const tinted_scheme* tinted_find_scheme(unsigned char system, const char* slug);
 
 const tinted_scheme* const tinted_schemes[TINTED_COUNT] = {
 {{#schemes}}
+#if defined(TINTED_ALL_SCHEMES) || defined(TINTED_{{system}}_{{slug-underscored}})
     &{{system}}_{{slug-underscored}},
+#endif
 {{/schemes}}
 };
 

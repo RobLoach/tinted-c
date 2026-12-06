@@ -1,49 +1,12 @@
 # tinted-c
 
-C Headers for [Base16], [Base24] and [Tinted8] color schemes, for use in [C](https://en.wikipedia.org/wiki/C_(programming_language)) or [C++](https://en.wikipedia.org/wiki/C%2B%2B). The schemes use designated initializers, so they need C99 or C++20.
+C headers for [Base16], [Base24] and [Tinted8] color schemes. Needs C99 or
+C++20.
 
 ## Usage
 
-``` c
-#include <stdio.h>
-
-#define TINTED_IMPLEMENTATION
-#include "base24-dracula.h"
-
-int main() {
-    printf("Scheme: %s\n", base24_dracula.name);
-    printf("  R: %d\n", base24_dracula.base[2].r);
-    printf("  G: %d\n", base24_dracula.base[2].g);
-    printf("  B: %d\n", base24_dracula.base[2].b);
-
-    // Scheme: Dracula
-    //   R: 68
-    //   G: 71
-    //   B: 90
-
-    return 0;
-}
-```
-
-Every scheme provides a `tinted_scheme` structure, made up of `tinted_color`
-entries, along with its `name`, a stable `slug` like `"catppuccin-mocha"`, and
-its `variant`, either `TINTED_VARIANT_DARK` or `TINTED_VARIANT_LIGHT`. Index
-`base` with the `tinted_base` names, from `TINTED_BASE00` to `TINTED_BASE17`,
-such as `scheme->base[TINTED_BASE0D]`. Define `TINTED_IMPLEMENTATION` in one compilation unit before
-including the headers to compile the scheme data, or define
-`TINTED_HEADER_ONLY` to only have the declarations available.
-
-To include every Base16 and Base24 scheme at once, use the aggregate
-[`include/tinted.h`](include/tinted.h) header:
-
-``` c
-#define TINTED_IMPLEMENTATION
-#include "tinted.h"
-```
-
-`tinted.h` also provides `tinted_schemes`, an array of pointers to every
-scheme, along with a `TINTED_COUNT` constant, to allow iterating through all
-of the available schemes:
+Define `TINTED_IMPLEMENTATION` and include `tinted.h` to get every Base16 and
+Base24 scheme:
 
 ``` c
 #include <stdio.h>
@@ -52,56 +15,78 @@ of the available schemes:
 #include "tinted.h"
 
 int main() {
+    /* Use a scheme directly. */
+    tinted_color color = base24_dracula.base[TINTED_BASE02];
+    printf("%s: %d, %d, %d\n", base24_dracula.name, color.r, color.g, color.b);
+    /* Dracula: 68, 71, 90 */
+
+    /* Iterate through every scheme. */
     int i;
     for (i = 0; i < TINTED_COUNT; i++) {
-        const tinted_scheme* scheme = tinted_schemes[i];
-        printf("%s\n", scheme->name);
+        printf("%s\n", tinted_schemes[i]->name);
     }
+
+    /* Find a scheme by its system and slug. */
+    const tinted_scheme* scheme = tinted_find_scheme(16, "catppuccin-mocha");
+    printf("%s\n", scheme->slug);
 
     return 0;
 }
 ```
 
-To save a chosen scheme, keep its `system` and `slug`, and find it again with
-`tinted_find_scheme()`. Base16 and Base24 schemes can share a slug, so the
-system tells them apart; pass `0` for whichever comes first:
+Each `tinted_scheme` has:
+
+- `name`, such as `"Catppuccin Mocha"`
+- `slug`, such as `"catppuccin-mocha"`
+- `system`, either `16` or `24`
+- `variant`, either `TINTED_VARIANT_DARK` or `TINTED_VARIANT_LIGHT`
+- `base`, the colors, indexed from `TINTED_BASE00` to `TINTED_BASE17`
+
+Base16 schemes fill in the Base24 colors from their Base16 ones.
+
+To remember a user's choice, save its `system` and `slug`, and find it again
+with `tinted_find_scheme()`. Base16 and Base24 schemes can share a slug, so
+pass the system, or `0` for whichever comes first.
+
+## Choosing schemes
+
+To keep binary size down, define the schemes you want before including
+`tinted.h`. The name is `TINTED_` followed by the scheme's variable name:
 
 ``` c
-const tinted_scheme* scheme = tinted_find_scheme(16, "catppuccin-mocha");
+#define TINTED_IMPLEMENTATION
+#define TINTED_base16_dracula
+#define TINTED_base24_shaman
+#include "tinted.h"
 ```
 
-`tinted8_find_scheme()` does the same for Tinted8 schemes. To search only the
-schemes you include, pass your own list to `tinted_find_scheme_in()` or
-`tinted8_find_scheme_in()`:
+`tinted_schemes`, `TINTED_COUNT` and `tinted_find_scheme()` then cover only
+those schemes. With none defined, you get every scheme.
 
-``` c
-static const tinted_scheme* const schemes[] = {&base16_dracula, &base16_nord};
-const tinted_scheme* scheme = tinted_find_scheme_in(schemes, 2, 16, "nord");
-```
-
-### Using only specific schemes
-
-Scheme data is only compiled for the headers you actually include, so to keep
-binary size down, skip `tinted.h` and include just the schemes you want.
-`TINTED_IMPLEMENTATION` then only adds the implementation for those schemes —
-this compiles the color data for Dracula and Nord, and nothing else:
+You can also include a scheme's header on its own:
 
 ``` c
 #define TINTED_IMPLEMENTATION
 #include "base24-dracula.h"
-#include "base16-nord.h"
 ```
 
-In a project with multiple compilation units, define `TINTED_IMPLEMENTATION`
-before the includes in exactly one `.c` file; every other file includes the
-same headers without it and links against that one copy of the data.
+To search your own list of schemes, use `tinted_find_scheme_in()`:
 
-### Using only the types
+``` c
+static const tinted_scheme* const schemes[] = {&base16_dracula, &base24_shaman};
+const tinted_scheme* scheme = tinted_find_scheme_in(schemes, 2, 24, "shaman");
+```
 
-For a library that takes schemes from its caller, include
-[`include/tinted_types.h`](include/tinted_types.h) for the `tinted_scheme`,
-`tinted_color` and `tinted8_scheme` types, without any scheme data. Every
-scheme header includes it, so keep it alongside them.
+## Multiple files
+
+Define `TINTED_IMPLEMENTATION` in exactly one `.c` file. Other files include
+the same headers without it, and still get every declaration, including
+`tinted_schemes` and `TINTED_COUNT`. Use the same `TINTED_` scheme defines in
+every file, so they agree on `TINTED_COUNT`.
+
+To only ever get the declarations, define `TINTED_HEADER_ONLY`.
+
+For a library that takes schemes from its caller, include just the types:
 
 ``` c
 #include "tinted_types.h"
@@ -111,53 +96,32 @@ void apply_scheme(const tinted_scheme* scheme);
 
 ## Tinted8
 
-[Tinted8] is a newer scheme system from Tinted Theming, built around eight
-terminal colors, each with `normal`, `bright` and `dim` variants (plus derived
-`orange`, `gray` and `brown` groups). Every Tinted8 scheme provides a
-`tinted8_scheme` structure with named `tinted8_color_group` fields:
+[Tinted8] is a newer scheme system built around eight terminal colors, each
+with `normal`, `bright` and `dim` variants, plus derived `orange`, `gray` and
+`brown`. Only a handful of Tinted8 schemes exist upstream so far.
+
+`tinted8.h` works like `tinted.h`, with `tinted8_schemes`, `TINTED8_COUNT`,
+`tinted8_find_scheme()` and `tinted8_find_scheme_in()`. Choose schemes with
+defines like `TINTED_tinted8_nord`.
 
 ``` c
-#include <stdio.h>
-
 #define TINTED_IMPLEMENTATION
-#include "tinted8-gruvbox-dark.h"
+#include "tinted8.h"
 
-int main() {
-    printf("Scheme: %s\n", tinted8_gruvbox_dark.name);
-    printf("  R: %d\n", tinted8_gruvbox_dark.red.bright.r);
-    printf("  G: %d\n", tinted8_gruvbox_dark.red.bright.g);
-    printf("  B: %d\n", tinted8_gruvbox_dark.red.bright.b);
-
-    // Scheme: Gruvbox Dark
-    //   R: 251
-    //   G: 73
-    //   B: 52
-
-    return 0;
-}
-```
-
-Each scheme also has `ui`, the colors for every Tinted8 UI role, named after
-the [Styling spec](https://github.com/tinted-theming/home/blob/main/specs/tinted8/styling.md)'s
-`ui` keys. Each is the scheme's own color, or the builder's default for it:
-
-``` c
+tinted_color red = tinted8_gruvbox_dark.red.bright;           /* 251, 73, 52 */
 tinted_color background = tinted8_gruvbox_dark.ui.global.normal.background;
 tinted_color accent = tinted8_gruvbox_dark.ui.accent.normal;
 ```
 
-The aggregate [`include/tinted8.h`](include/tinted8.h) header includes every
-Tinted8 scheme, along with a `tinted8_schemes` array and a `TINTED8_COUNT`
-constant, mirroring `tinted.h`. Note that only a handful of Tinted8 schemes
-exist upstream so far.
+`ui` has a color for every UI role in the
+[Styling spec](https://github.com/tinted-theming/home/blob/main/specs/tinted8/styling.md),
+either the scheme's own or the builder's default.
 
 ## Contributing
 
-See [`CONTRIBUTING.md`], which contains building and contribution
-instructions.
+See [`CONTRIBUTING.md`] for how to build the headers.
 
 [base16]: https://github.com/tinted-theming/home
 [base24]: https://github.com/tinted-theming/base24/
 [tinted8]: https://github.com/tinted-theming/schemes/tree/spec-0.11/tinted8
-[xfce4-terminal]: https://docs.xfce.org/apps/terminal/start
 [`CONTRIBUTING.md`]: CONTRIBUTING.md
