@@ -41,8 +41,8 @@ To include every Base16 and Base24 scheme at once, use the aggregate
 #include "tinted.h"
 ```
 
-`tinted.h` also provides `tinted_schemes`, an array of pointers to every
-scheme, along with a `TINTED_COUNT` constant, to allow iterating through all
+`tinted.h` also provides `tinted_schemes`, an array of pointers to its
+schemes, along with a `TINTED_COUNT` constant, to allow iterating through all
 of the available schemes:
 
 ``` c
@@ -70,8 +70,8 @@ system tells them apart; pass `0` for whichever comes first:
 const tinted_scheme* scheme = tinted_find_scheme(16, "catppuccin-mocha");
 ```
 
-`tinted8_find_scheme()` does the same for Tinted8 schemes. To search only the
-schemes you include, pass your own list to `tinted_find_scheme_in()` or
+`tinted8_find_scheme()` does the same for Tinted8 schemes. To search a list of
+your own instead, pass it to `tinted_find_scheme_in()` or
 `tinted8_find_scheme_in()`:
 
 ``` c
@@ -159,8 +159,9 @@ tinted_color accent = tinted8_gruvbox_dark.ui.accent.normal;
 ```
 
 The aggregate [`include/tinted8.h`](include/tinted8.h) header includes every
-Tinted8 scheme, along with a `tinted8_schemes` array and a `TINTED8_COUNT`
-constant, mirroring `tinted.h`. Note that only a handful of Tinted8 schemes
+Tinted8 scheme, or only those you select with defines like
+`TINTED_tinted8_nord`, along with a `tinted8_schemes` array and a
+`TINTED8_COUNT` constant, mirroring `tinted.h`. Note that only a handful of Tinted8 schemes
 exist upstream so far.
 
 ## Contributing
@@ -171,5 +172,4 @@ instructions.
 [base16]: https://github.com/tinted-theming/home
 [base24]: https://github.com/tinted-theming/base24/
 [tinted8]: https://github.com/tinted-theming/schemes/tree/spec-0.11/tinted8
-[xfce4-terminal]: https://docs.xfce.org/apps/terminal/start
 [`CONTRIBUTING.md`]: CONTRIBUTING.md

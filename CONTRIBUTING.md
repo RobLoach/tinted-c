@@ -19,8 +19,9 @@ this when regenerating, so the headers can be reproduced.
 ### Usage for template editing
 
 1. Install [tinted-builder-rust]
-1. Syncronize the color schemes
-    ```
+1. Synchronize the color schemes, or check out [tinted-schemes] at the commit
+   above and pass its path to each `build` below with `-s <path>`
+    ```sh
     tinted-builder-rust sync
     ```
 1. Run `tinted-builder-rust` on this repository to generate the scheme headers

@@ -232,8 +232,8 @@ typedef struct tinted8_scheme {
 /**
  * Finds a scheme in a list of schemes by its system and slug.
  *
- * Use it to look up a scheme by slug among only the schemes you include;
- * tinted_find_scheme() searches every scheme in tinted.h.
+ * Use it to look up a scheme by slug in a list of your own;
+ * tinted_find_scheme() searches the schemes included by tinted.h.
  *
  * @param schemes The schemes to search.
  * @param count The number of schemes.
