@@ -81,10 +81,21 @@ const tinted_scheme* scheme = tinted_find_scheme_in(schemes, 2, 16, "nord");
 
 ### Using only specific schemes
 
-Scheme data is only compiled for the headers you actually include, so to keep
-binary size down, skip `tinted.h` and include just the schemes you want.
-`TINTED_IMPLEMENTATION` then only adds the implementation for those schemes —
-this compiles the color data for Dracula and Nord, and nothing else:
+Scheme data is only compiled for the schemes you include, so to keep binary
+size down, select the ones you want before including `tinted.h`. Define each
+scheme's variable name with a `TINTED_` prefix; `tinted_schemes` and
+`TINTED_COUNT` then cover only those schemes:
+
+``` c
+#define TINTED_IMPLEMENTATION
+#define TINTED_base16_dracula
+#define TINTED_base24_shaman
+#include "tinted.h"
+```
+
+With none defined, `tinted.h` includes every scheme. `tinted8.h` works the
+same way, such as with `TINTED_tinted8_nord`. You can also skip the aggregate
+headers and include the scheme headers directly:
 
 ``` c
 #define TINTED_IMPLEMENTATION
@@ -94,7 +105,8 @@ this compiles the color data for Dracula and Nord, and nothing else:
 
 In a project with multiple compilation units, define `TINTED_IMPLEMENTATION`
 before the includes in exactly one `.c` file; every other file includes the
-same headers without it and links against that one copy of the data.
+same headers without it and links against that one copy of the data. Keep
+the same `TINTED_` scheme defines in every file, so `TINTED_COUNT` matches.
 
 ### Using only the types
 

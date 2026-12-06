@@ -30,9 +30,23 @@
 /*
  * The scheme includes stay outside the include guard so that a later include
  * with TINTED_IMPLEMENTATION defined still compiles the scheme data.
+ *
+ * Define a scheme's variable name with a TINTED_ prefix, such as
+ * TINTED_tinted8_nord, to include only those schemes. With none
+ * defined, every scheme is included.
  */
+#if !defined(TINTED8_ALL_SCHEMES) && !(0 \
 {{#schemes}}
+    || defined(TINTED_tinted8_{{scheme.slug-underscored}}) \
+{{/schemes}}
+    )
+#define TINTED8_ALL_SCHEMES
+#endif
+
+{{#schemes}}
+#if defined(TINTED8_ALL_SCHEMES) || defined(TINTED_tinted8_{{scheme.slug-underscored}})
 #include "{{scheme.system}}-{{scheme.slug}}.h" /* {{variant}} */
+#endif
 {{/schemes}}
 
 #ifndef TINTED8_C_H__
@@ -44,7 +58,9 @@
 enum {
     TINTED8_COUNT = 0
 {{#schemes}}
+#if defined(TINTED8_ALL_SCHEMES) || defined(TINTED_tinted8_{{scheme.slug-underscored}})
     + 1
+#endif
 {{/schemes}}
 };
 
@@ -77,7 +93,9 @@ const tinted8_scheme* tinted8_find_scheme(const char* slug);
 
 const tinted8_scheme* const tinted8_schemes[TINTED8_COUNT] = {
 {{#schemes}}
+#if defined(TINTED8_ALL_SCHEMES) || defined(TINTED_tinted8_{{scheme.slug-underscored}})
     &tinted8_{{scheme.slug-underscored}},
+#endif
 {{/schemes}}
 };
 
