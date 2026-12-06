@@ -11,10 +11,9 @@
 
 ### Scheme data
 
-The headers in `include/` are generated from [tinted-schemes] at `fde4a9b`, with
+The headers in `include/` are generated from [tinted-schemes] at `6f92e2d`, with
 [tinted-theming/schemes#137](https://github.com/tinted-theming/schemes/pull/137)
-and [#138](https://github.com/tinted-theming/schemes/pull/138) applied. Update
-this when regenerating, so the headers can be reproduced.
+applied. Update this when regenerating, so the headers can be reproduced.
 
 ### Usage for template editing
 
