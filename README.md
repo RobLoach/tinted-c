@@ -1,12 +1,10 @@
 # tinted-c
 
-C headers for [Base16], [Base24] and [Tinted8] color schemes. Needs C99 or
-C++20.
+C headers for [Base16], [Base24] and [Tinted8] color schemes. Requires at least C99 or C++20.
 
 ## Usage
 
-Define `TINTED_IMPLEMENTATION` and include `tinted.h` to get every Base16 and
-Base24 scheme:
+Define `TINTED_IMPLEMENTATION` and include `tinted.h` to get every Base16 and Base24 scheme:
 
 ``` c
 #include <stdio.h>
@@ -42,16 +40,9 @@ Each `tinted_scheme` has:
 - `variant`, either `TINTED_VARIANT_DARK` or `TINTED_VARIANT_LIGHT`
 - `base`, the colors, indexed from `TINTED_BASE00` to `TINTED_BASE17`
 
-Base16 schemes fill in the Base24 colors from their Base16 ones.
+### Individual schemes
 
-To remember a user's choice, save its `system` and `slug`, and find it again
-with `tinted_find_scheme()`. Base16 and Base24 schemes can share a slug, so
-pass the system, or `0` for whichever comes first.
-
-## Choosing schemes
-
-To keep binary size down, define the schemes you want before including
-`tinted.h`. The name is `TINTED_` followed by the scheme's variable name:
+To include only specific schemes, define which ones you want before including `tinted.h`. The name is `TINTED_` followed by the scheme's variable name:
 
 ``` c
 #define TINTED_IMPLEMENTATION
@@ -77,14 +68,12 @@ static const tinted_scheme* const schemes[] = {&base16_dracula, &base24_shaman};
 const tinted_scheme* scheme = tinted_find_scheme_in(schemes, 2, 24, "shaman");
 ```
 
-## Multiple files
+### Multiple files
 
 Define `TINTED_IMPLEMENTATION` in exactly one `.c` file. Other files include
 the same headers without it, and still get every declaration, including
 `tinted_schemes` and `TINTED_COUNT`. Use the same `TINTED_` scheme defines in
-every file, so they agree on `TINTED_COUNT`.
-
-To only ever get the declarations, define `TINTED_HEADER_ONLY`.
+every file, so they agree on `TINTED_COUNT`. To only ever get the declarations, define `TINTED_HEADER_ONLY`.
 
 For a library that takes schemes from its caller, include just the types:
 
@@ -94,11 +83,11 @@ For a library that takes schemes from its caller, include just the types:
 void apply_scheme(const tinted_scheme* scheme);
 ```
 
-## Tinted8
+### Tinted8
 
-[Tinted8] is a newer scheme system built around eight terminal colors, each
+[Tinted8] is a scheme system built around eight terminal colors, each
 with `normal`, `bright` and `dim` variants, plus derived `orange`, `gray` and
-`brown`. Only a handful of Tinted8 schemes exist upstream so far.
+`brown`.
 
 `tinted8.h` works like `tinted.h`, with `tinted8_schemes`, `TINTED8_COUNT`,
 `tinted8_find_scheme()` and `tinted8_find_scheme_in()`. Choose schemes with
@@ -108,7 +97,7 @@ defines like `TINTED_tinted8_nord`.
 #define TINTED_IMPLEMENTATION
 #include "tinted8.h"
 
-tinted_color red = tinted8_gruvbox_dark.red.bright;           /* 251, 73, 52 */
+tinted_color red = tinted8_gruvbox_dark.red.bright; /* 251, 73, 52 */
 tinted_color background = tinted8_gruvbox_dark.ui.global.normal.background;
 tinted_color accent = tinted8_gruvbox_dark.ui.accent.normal;
 ```
